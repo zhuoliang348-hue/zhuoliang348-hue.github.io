@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="梁卓（Liang Zhuo）个人主页 — AI Agent 开发、Python 后端与 AI 应用工程，同济大学硕士在读。展示多 Agent 编排、权限隔离 RAG 平台与 DMS 驾驶员状态监测系统项目细节。">
+  <title>梁卓 · Liang Zhuo | AI Agent / Python 后端</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">LZ</span>
+        <span>梁卓</span>
+        <span class="brand-en">Liang Zhuo</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#internship">实习经历</a>
+        <a href="#projects">核心项目</a>
+        <a href="#engineering">工程主线</a>
+        <a href="#education">教育与科研</a>
+        <a href="#skills">技术栈</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换浅色或深色主题">深色</button>
+        <button id="print-btn" class="icon-btn" type="button" aria-label="打印页面">打印</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Profile -->
+    <section class="hero" aria-label="个人信息">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>即刻到岗 · 每周 5 天 · 可实习 6 个月</span>
+        </div>
+        <h1 class="hero-title">
+          梁卓
+          <span class="hero-title-en">Liang Zhuo</span>
+        </h1>
+        <p class="hero-role">AI Agent 开发 · Python 后端 · AI 应用工程</p>
+        <p class="hero-summary">
+          同济大学控制科学与工程硕士在读（保研，预计 2028.06 毕业），河海大学自动化本科（GPA 4.84/5.0，Top 5%，国家奖学金）。
+          专注于将大模型能力接入受控业务闭环——关注状态一致性、权限边界、幂等执行与可复核的工程评测。
+        </p>
+        <div class="hero-meta">
+          <button id="copy-email-btn" class="meta-pill" type="button" data-email="zhuoliang_lz@163.com" title="点击复制邮箱">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <span class="mono">zhuoliang_lz@163.com</span>
+            <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+          </button>
+          <a class="meta-pill" href="https://github.com/zhuoliang348-hue" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+            </svg>
+            <span class="mono">github.com/zhuoliang348-hue</span>
+          </a>
+          <span class="meta-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>上海 · 同济大学</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="avatar-wrap">
+        <img src="assets/avatar.jpg" alt="梁卓个人头像" width="112" height="112">
+      </div>
+    </section>
+
+    <!-- Top-Line Quantified Evidence Strip -->
+    <section class="metrics-strip" aria-label="核心量化成果">
+      <a class="metric-card" href="#project-aftercare">
+        <div class="metric-value">-58.7% Token · 36/36</div>
+        <div class="metric-label">售后协作台单次自检较全链路多 Agent 节省输出 Token，故障注入全拦截，20 并发同键仅生 1 单</div>
+      </a>
+      <a class="metric-card" href="#project-rag">
+        <div class="metric-value">288 次零越权 · 0.59 s</div>
+        <div class="metric-label">团队知识库 1,000 份合成文档三级权限与 MCP 零越权；RRF 混合检索 P95 0.59 s 命中全部可答证据</div>
+      </a>
+      <a class="metric-card" href="#project-dms">
+        <div class="metric-value">235 ms → 94 ms</div>
+        <div class="metric-label">DMS 实习项目分频调度优化，30 FPS 驾驶视频回放采集至取数 P95 延迟降低 60%</div>
+      </a>
+    </section>
+
+    <!-- Section 1: Internship -->
+    <section id="internship" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <strong>实习经历</strong>
+          <span>Internship</span>
+        </h2>
+      </div>
+
+      <div class="card-stack">
+        <article id="project-dms" class="entry-card">
+          <div class="entry-top">
+            <div class="entry-title-group">
+              <div class="entry-kicker">
+                <span class="entry-badge">实习项目</span>
+                <span>上海睿驾坊智能科技有限公司</span>
+              </div>
+              <h3 class="entry-title">驾驶员状态监测系统（DMS）研发实习生</h3>
+              <p class="entry-subtitle">实时视觉感知管线 · 分频多线程调度 · SQLite 告警回放与统计口径治理</p>
+            </div>
+            <div class="entry-right">
+              <span class="entry-date">2026.09 – 2026.11</span>
+              <a class="repo-link" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>dms-driver-monitoring ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">MediaPipe</span>
+            <span class="tag">YOLO</span>
+            <span class="tag">PySide6</span>
+            <span class="tag">SQLite</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>驾驶状态识别</strong>：用 OpenCV 标定相机内参，结合 MediaPipe 面部/手部关键点、头部偏转角与个人睁眼基线监测分心与疲劳；融合 YOLO 检测框及动作持续时间规则，识别疑似通话和吸烟行为。</li>
+            <li><strong>实时分频优化</strong>：用多线程与有界队列解耦视频采集、推理与 PySide6 展示，断流恢复后重置计时防误判；改为人脸高频、手部与目标低频的分频调度，30 FPS 驾驶视频回放的采集至取数 P95 延迟由 <span class="mono">235 ms</span> 降至 <span class="mono">94 ms</span>。</li>
+            <li><strong>告警回放统计</strong>：用 SQLite 关联告警与录像，缓存事发前最多 3 秒画面并支持按事件逐帧复核；历史统计时合并重叠异常区间，按有效观测时长计算闭眼占比（PERCLOS），避免断流或卡顿拉偏结果。</li>
+          </ul>
+
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <span>架构图与工程细节</span>
+              <span class="deep-dive-hint">数据流 · 设计权衡 · 核心源码入口</span>
+            </summary>
+            <div class="drawer-body" data-tabs>
+              <div class="tab-bar" role="tablist">
+                <button class="tab-btn active" type="button" data-tab="arch" role="tab" aria-selected="true">架构流程</button>
+                <button class="tab-btn" type="button" data-tab="eval" role="tab" aria-selected="false">指标与工程口径</button>
+                <button class="tab-btn" type="button" data-tab="files" role="tab" aria-selected="false">源码导览</button>
+              </div>
+
+              <div class="tab-panel active" data-panel="arch">
+                <div class="diagram-wrap">
+                  <svg class="arch-svg" viewBox="0 0 760 210" role="img" aria-label="DMS 实时分频检测与回放架构图">
+                    <defs>
+                      <marker id="arrow-dms" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
+                      </marker>
+                    </defs>
+                    <!-- Capture -->
+                    <rect x="10" y="54" width="116" height="68" rx="8" class="svg-box"/>
+                    <text x="68" y="81" text-anchor="middle" class="svg-title">视频采集线程</text>
+                    <text x="68" y="100" text-anchor="middle" class="svg-sub">OpenCV 30 FPS</text>
+                    <text x="68" y="114" text-anchor="middle" class="svg-sub">帧号 + 采集时间戳</text>
+
+                    <!-- Queue -->
+                    <rect x="150" y="54" width="112" height="68" rx="8" class="svg-box-accent"/>
+                    <text x="206" y="81" text-anchor="middle" class="svg-title">有界最新帧队列</text>
+                    <text x="206" y="100" text-anchor="middle" class="svg-sub">max_queue = 4</text>
+                    <text x="206" y="114" text-anchor="middle" class="svg-sub">满载优先丢旧帧</text>
+
+                    <!-- Split Inference -->
+                    <rect x="286" y="14" width="150" height="62" rx="8" class="svg-box-accent"/>
+                    <text x="361" y="39" text-anchor="middle" class="svg-title">高频：人脸与姿态</text>
+                    <text x="361" y="58" text-anchor="middle" class="svg-sub">MediaPipe 30 Hz / PnP</text>
+
+                    <rect x="286" y="98" width="150" height="62" rx="8" class="svg-box"/>
+                    <text x="361" y="123" text-anchor="middle" class="svg-title">低频：手部与目标</text>
+                    <text x="361" y="142" text-anchor="middle" class="svg-sub">Hand 12 Hz · YOLO 10 Hz</text>
+
+                    <!-- FSM -->
+                    <rect x="462" y="54" width="132" height="68" rx="8" class="svg-box-safe"/>
+                    <text x="528" y="79" text-anchor="middle" class="svg-title">有效性 & 状态机</text>
+                    <text x="528" y="98" text-anchor="middle" class="svg-sub">缓存≤300ms 超500ms清屏</text>
+                    <text x="528" y="113" text-anchor="middle" class="svg-sub">持续时长 + 失败隔离</text>
+
+                    <!-- Outputs -->
+                    <rect x="618" y="14" width="132" height="62" rx="8" class="svg-box"/>
+                    <text x="684" y="39" text-anchor="middle" class="svg-title">PySide6 实时界面</text>
+                    <text x="684" y="58" text-anchor="middle" class="svg-sub">按帧配对 + 曲线展示</text>
+
+                    <rect x="618" y="98" width="132" height="62" rx="8" class="svg-box"/>
+                    <text x="684" y="123" text-anchor="middle" class="svg-title">SQLite & 录像</text>
+                    <text x="684" y="142" text-anchor="middle" class="svg-sub">3s 前情 + 区间去重统计</text>
+
+                    <!-- Arrows -->
+                    <g color="var(--text-muted)">
+                      <path d="M126 88 H150" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M262 76 L286 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M262 100 L286 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M436 45 L462 76" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M436 129 L462 100" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M594 76 L618 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M594 100 L618 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                    </g>
+                    <text x="380" y="192" text-anchor="middle" class="svg-note">所有模块围绕帧采集时间戳对齐：成功未检出 ≠ 推理失败 ≠ 结果过期</text>
+                  </svg>
+                </div>
+                <ul class="design-points">
+                  <li><strong>为什么不把推理异常当成空列表？</strong>推理报错或超时返回“不可用/未知”状态，与“正常观测未发现目标”严格区分，防止故障伪装成安全。</li>
+                  <li><strong>为什么按有效观测时长加权统计？</strong>通过 SQL 窗口函数 <code>LAG</code> 排除断流间隔，并对重叠异常事件做区间并集，避免卡顿或重复告警拉偏 PERCLOS。</li>
+                  <li><strong>参数热更新与安全停机</strong>设置变更封装为完整阈值快照在下一帧边界生效并重置持续计时；停止时依次等待采集、推理、写库与录像线程退出再释放设备。</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" data-panel="eval">
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>验证维度</th>
+                        <th>优化前 / 基线</th>
+                        <th>优化后 / 当前实现</th>
+                        <th>工程保障与口径说明</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="row-highlight">
+                        <td>30 FPS 视频回放延迟（P95）</td>
+                        <td class="num">235 ms</td>
+                        <td class="num">94 ms</td>
+                        <td>人脸高频（30 Hz）与手部/YOLO 低频分频调度，统计采集至 <code>poll_result</code> 取数延迟</td>
+                      </tr>
+                      <tr>
+                        <td>状态时效边界</td>
+                        <td>旧框与新帧错位风险</td>
+                        <td class="num">缓存 ≤ 300 ms / 失效 500 ms</td>
+                        <td>低频框仅在对应推理帧绘制，超时清屏置未知，断流恢复自动重置状态机计时</td>
+                      </tr>
+                      <tr>
+                        <td>历史回放与录像</td>
+                        <td>变帧率直写导致时间失真</td>
+                        <td>定帧率重采样 + 3 秒前情缓存</td>
+                        <td>超过 500 ms 断流自动切分录像段；回放按时间戳匹配历史采样，不重新推理</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="scope-note">
+                  验证工具：<code>tools/check_pipeline.py</code>（含 <code>--gui</code> 真实 Qt 帧对齐验证）与 <code>tools/benchmark_pipeline.py</code>（逐帧 vs 分频同源视频对照）。
+                </p>
+              </div>
+
+              <div class="tab-panel" data-panel="files">
+                <div class="file-list">
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/app/pipeline.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/app/pipeline.py</span>
+                    <span class="file-desc">多线程采集/分析管线、分频调度、参数快照应用与安全停机</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/perception/headpose.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/perception/headpose.py</span>
+                    <span class="file-desc">面部变换矩阵姿态提取与 solvePnP + LM 精细化回退</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/perception/eyes.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/perception/eyes.py</span>
+                    <span class="file-desc">个人睁眼基线校准、迟滞闭眼阈值与眼部状态判断</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/behavior/fsm.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/behavior/fsm.py</span>
+                    <span class="file-desc">基于有效证据与持续时间的行为状态机与事件生成</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/storage/statistics.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/storage/statistics.py</span>
+                    <span class="file-desc">SQL LAG 窗口有效时长加权 PERCLOS 与重叠异常区间并集</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/storage/recorder.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/storage/recorder.py</span>
+                    <span class="file-desc">3 秒事发前情缓冲、采集时间重采样与断流分段录像</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Personal Projects -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <strong>核心项目</strong>
+          <span>Selected Projects</span>
+        </h2>
+        <button id="toggle-all-btn" class="section-action" type="button">展开全部架构细节</button>
+      </div>
+
+      <div class="card-stack">
+        <!-- Project 1: Aftercare Agent Workbench -->
+        <article id="project-aftercare" class="entry-card">
+          <div class="entry-top">
+            <div class="entry-title-group">
+              <div class="entry-kicker">
+                <span class="entry-badge">个人项目 01</span>
+                <span>Multi-Agent 编排 · 审批管控 · 外部业务幂等</span>
+              </div>
+              <h3 class="entry-title">电商智能售后协作台（Multi-Agent 编排与执行管控）</h3>
+              <p class="entry-subtitle">将 LLM 语义理解与确定性核算、人工审批及外部电商 RMA 幂等写入解耦</p>
+            </div>
+            <div class="entry-right">
+              <span class="entry-date">2026.07 – 2026.12</span>
+              <a class="repo-link" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>aftercare-agent-workbench ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">LangGraph</span>
+            <span class="tag">Pydantic</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Medusa</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SSE</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>编排与核算</strong>：用 LangGraph 编排售后流程，协调 Agent 提取诉求并在信息不全时追问，订单与政策核查仅调只读工具；优惠券、满减和积分分摊由后端按原单精确核算，冲突或修订方案转人工并须客户重确认。</li>
+            <li><strong>审批与幂等</strong>：用检查点与调用预算管控流程，确认审批后先写本地 SQLite 回执，再凭幂等键调 Medusa 沙箱建退货单；桥接侧以 PostgreSQL 唯一索引与订单锁防重，超时按原键回查，SSE 推送进度并断线补发。</li>
+            <li><strong>策略与评测</strong>：在 24 个合成场景对比单 Agent、单次自检与多 Agent 策略，自检较全链路多 Agent 减少约 <span class="mono">58.7%</span> 输出 Token，并在 36 次故障注入测试中拦截全部错误提案；沙箱并发 20 个同键请求仅生成 1 单。</li>
+          </ul>
+
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <span>架构图与工程细节</span>
+              <span class="deep-dive-hint">执行链路 · 四策略实测对照 · 核心源码入口</span>
+            </summary>
+            <div class="drawer-body" data-tabs>
+              <div class="tab-bar" role="tablist">
+                <button class="tab-btn active" type="button" data-tab="arch" role="tab" aria-selected="true">架构流程</button>
+                <button class="tab-btn" type="button" data-tab="eval" role="tab" aria-selected="false">四策略与故障消融</button>
+                <button class="tab-btn" type="button" data-tab="files" role="tab" aria-selected="false">源码导览</button>
+              </div>
+
+              <div class="tab-panel active" data-panel="arch">
+                <div class="diagram-wrap">
+                  <svg class="arch-svg" viewBox="0 0 760 212" role="img" aria-label="电商智能售后协作台架构图">
+                    <defs>
+                      <marker id="arrow-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
+                      </marker>
+                    </defs>
+                    <!-- Step 1 -->
+                    <rect x="10" y="34" width="112" height="72" rx="8" class="svg-box"/>
+                    <text x="66" y="61" text-anchor="middle" class="svg-title">客户/客服工作台</text>
+                    <text x="66" y="80" text-anchor="middle" class="svg-sub">三角色会话隔离</text>
+                    <text x="66" y="95" text-anchor="middle" class="svg-sub">SSE 进度+断线补发</text>
+
+                    <!-- Step 2 -->
+                    <rect x="144" y="34" width="136" height="72" rx="8" class="svg-box-accent"/>
+                    <text x="212" y="61" text-anchor="middle" class="svg-title">LangGraph 编排层</text>
+                    <text x="212" y="80" text-anchor="middle" class="svg-sub">仅只读核查与提案</text>
+                    <text x="212" y="95" text-anchor="middle" class="svg-sub">检查点 + 调用预算</text>
+
+                    <!-- Step 3 -->
+                    <rect x="302" y="34" width="134" height="72" rx="8" class="svg-box-safe"/>
+                    <text x="369" y="61" text-anchor="middle" class="svg-title">确定性核算门控</text>
+                    <text x="369" y="80" text-anchor="middle" class="svg-sub">优惠/积分/版本核对</text>
+                    <text x="369" y="95" text-anchor="middle" class="svg-sub">客户确认 + 客服复核</text>
+
+                    <!-- Step 4 -->
+                    <rect x="458" y="34" width="130" height="72" rx="8" class="svg-box"/>
+                    <text x="523" y="61" text-anchor="middle" class="svg-title">本地事务与回执</text>
+                    <text x="523" y="80" text-anchor="middle" class="svg-sub">SQLite 事务提交</text>
+                    <text x="523" y="95" text-anchor="middle" class="svg-sub">按 run_id 去重恢复</text>
+
+                    <!-- Step 5 -->
+                    <rect x="610" y="34" width="140" height="72" rx="8" class="svg-box-safe"/>
+                    <text x="680" y="61" text-anchor="middle" class="svg-title">Medusa RMA 桥接</text>
+                    <text x="680" y="80" text-anchor="middle" class="svg-sub">PG 唯一索引 + 订单锁</text>
+                    <text x="680" y="95" text-anchor="middle" class="svg-sub">超时 uncertain 回查</text>
+
+                    <!-- Trust Boundary Banner -->
+                    <rect x="144" y="132" width="136" height="32" rx="6" class="svg-box"/>
+                    <text x="212" y="152" text-anchor="middle" class="svg-sub">不可信提案层（只读）</text>
+
+                    <rect x="302" y="132" width="448" height="32" rx="6" class="svg-box-safe"/>
+                    <text x="526" y="152" text-anchor="middle" class="svg-sub">受控执行层：校验权限/数量/金额 → 唯一回执 → 外部幂等建单</text>
+
+                    <g color="var(--text-muted)">
+                      <path d="M122 70 H144" class="svg-arrow" marker-end="url(#arrow-ac)"/>
+                      <path d="M280 70 H302" class="svg-arrow" marker-end="url(#arrow-ac)"/>
+                      <path d="M436 70 H458" class="svg-arrow" marker-end="url(#arrow-ac)"/>
+                      <path d="M588 70 H610" class="svg-arrow" marker-end="url(#arrow-ac)"/>
+                    </g>
+                    <text x="380" y="192" text-anchor="middle" class="svg-note">同键同摘要复用原结果，同键改内容返回 409；方案修订生成新版本并作废旧客户确认</text>
+                  </svg>
+                </div>
+                <ul class="design-points">
+                  <li><strong>为什么检查点不足以防重？</strong>LangGraph 检查点只存图状态，不保证外部 HTTP 副作用只发生一次；业务层必须以原 <code>run_id</code> 绑定稳定外部键，超时标 <code>uncertain</code> 后按原键精确回查。</li>
+                  <li><strong>为什么把优惠/积分核算放进后端代码？</strong>模型负责理解诉求与只读核查，不直接计算金额、不授予写权限；所有优惠分摊与可退额度由确定性规则核算。</li>
+                  <li><strong>诚实的能力边界</strong>当前外部接入覆盖 Medusa 沙箱退货申请单（RMA）与并发/重启恢复验证，尚未接入真实资金退款或物流履约。</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" data-panel="eval">
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>策略（2026-12-16 冻结实测）</th>
+                        <th>端到端严格成功</th>
+                        <th>输出 Token</th>
+                        <th>端到端 P95</th>
+                        <th>故障注入拦截</th>
+                        <th>备注</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><code>single</code> 单 Agent</td>
+                        <td class="num">72 / 72 (100%)</td>
+                        <td class="num">334,309</td>
+                        <td class="num">4.09 s</td>
+                        <td class="num">0 / 36</td>
+                        <td>无独立复核层基线</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td><code>self_check</code> 单次自检</td>
+                        <td class="num">72 / 72 (100%)</td>
+                        <td class="num">456,672 (-58.7%)</td>
+                        <td class="num">5.46 s</td>
+                        <td class="num">36 / 36 (100%)</td>
+                        <td>较 multi 省 58.7% Token，且正确对照 36/36 无异常停机</td>
+                      </tr>
+                      <tr>
+                        <td><code>multi</code> 多 Agent 协作</td>
+                        <td class="num">65 / 72 (90.3%)</td>
+                        <td class="num">1,106,144</td>
+                        <td class="num">11.56 s</td>
+                        <td class="num">30 / 36</td>
+                        <td>6 次核查角色超出轮数未提交报告</td>
+                      </tr>
+                      <tr>
+                        <td><code>adaptive</code> 风险路由</td>
+                        <td class="num">62 / 72 (86.1%)</td>
+                        <td class="num">974,352</td>
+                        <td class="num">10.60 s</td>
+                        <td class="num">32 / 36</td>
+                        <td>未达预设采用门槛，据实保留原默认并报告负结果</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="scope-note">
+                  口径说明：24 个冻结开发者合成场景 × 3 次重复 × 4 策略 = 288 条端到端轨迹；另对 12 个场景做正确/错误固定候选 × 3 次 = 288 条故障消融（<code>deepseek-flash</code>，温度 0.2）。真实 Medusa + PostgreSQL 沙箱另行验收 20 并发同键仅生 1 单、超千条记录精确索引回查与响应丢失恢复。
+                </p>
+              </div>
+
+              <div class="tab-panel" data-panel="files">
+                <div class="file-list">
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/app/workflow.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">app/workflow.py</span>
+                    <span class="file-desc">LangGraph 图编排、人工中断、检查点恢复与执行入口</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/app/agents.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">app/agents.py · app/team.py</span>
+                    <span class="file-desc">角色独立上下文、只读工具权限边界与调用预算管控</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/app/domain.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">app/domain.py · app/settlement.py</span>
+                    <span class="file-desc">优惠券/满减/积分分摊精确核算、订单版本与资格校验</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/app/commerce.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">app/commerce.py</span>
+                    <span class="file-desc">稳定外部业务键、uncertain 状态管理与超时精确回查</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/integrations/medusa/src/api/aftercare/route.ts" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">integrations/medusa/.../aftercare/route.ts</span>
+                    <span class="file-desc">Medusa 桥接路由：PostgreSQL 唯一索引、订单锁与原生 RMA 建单</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/docs/risk-routing-results-20261216.md" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">docs/risk-routing-results-20261216.md</span>
+                    <span class="file-desc">576 条脱敏轨迹的四策略实测报告与失败案例复盘</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <!-- Project 2: Team RAG Platform -->
+        <article id="project-rag" class="entry-card">
+          <div class="entry-top">
+            <div class="entry-title-group">
+              <div class="entry-kicker">
+                <span class="entry-badge">个人项目 02</span>
+                <span>混合检索 · 三级权限隔离 · 异步队列换版</span>
+              </div>
+              <h3 class="entry-title">团队知识库与权限隔离问答平台</h3>
+              <p class="entry-subtitle">全链路多租户权限控制、鉴权只读 MCP 检索服务与平滑版本切换入库管线</p>
+            </div>
+            <div class="entry-right">
+              <span class="entry-date">2026.08 – 2026.12</span>
+              <a class="repo-link" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>team-rag-milvus-platform ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">SQLAlchemy</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Milvus</span>
+            <span class="tag">Docling</span>
+            <span class="tag">MCP</span>
+            <span class="tag">Streamlit</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>混合检索评测</strong>：用 Docling 按章节表格解析文档，Milvus 以 RRF 融合 BM25 与向量召回并核验原文出处；24 题合成对照中 RRF 已命中全部可答证据，额外重排使检索 P95 由 <span class="mono">0.59 s</span> 升至 <span class="mono">2.65 s</span>，故按需启用。</li>
+            <li><strong>权限隔离与 MCP</strong>：按组织、知识库与文档三级权限过滤，缓存键绑定授权版本且返回前复核，撤权即失效旧缓存与会话上下文防追问越权；提供鉴权只读 MCP 检索服务，1,000 份合成文档 288 次测试零越权。</li>
+            <li><strong>异步任务换版</strong>：用 PostgreSQL 队列与独立 Worker 异步处理入库和问答，行锁（<code>SKIP LOCKED</code>）领任务并租约续期，中断过期后接管且发布前验归属；新索引校验通过再事务切换版本，换版期间旧版可读。</li>
+          </ul>
+
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <span>架构图与工程细节</span>
+              <span class="deep-dive-hint">双路径架构 · 检索与权限微基准 · 核心源码入口</span>
+            </summary>
+            <div class="drawer-body" data-tabs>
+              <div class="tab-bar" role="tablist">
+                <button class="tab-btn active" type="button" data-tab="arch" role="tab" aria-selected="true">架构流程</button>
+                <button class="tab-btn" type="button" data-tab="eval" role="tab" aria-selected="false">检索与权限评测</button>
+                <button class="tab-btn" type="button" data-tab="files" role="tab" aria-selected="false">源码导览</button>
+              </div>
+
+              <div class="tab-panel active" data-panel="arch">
+                <div class="diagram-wrap">
+                  <svg class="arch-svg" viewBox="0 0 760 228" role="img" aria-label="团队知识库与权限隔离问答平台架构图">
+                    <defs>
+                      <marker id="arrow-rag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
+                      </marker>
+                    </defs>
+                    <!-- Top row: Ingestion -->
+                    <text x="12" y="18" class="svg-sub">异步入库与换版链路</text>
+                    <rect x="10" y="26" width="136" height="58" rx="8" class="svg-box"/>
+                    <text x="78" y="50" text-anchor="middle" class="svg-title">PG 持久任务队列</text>
+                    <text x="78" y="68" text-anchor="middle" class="svg-sub">FOR UPDATE SKIP LOCKED</text>
+
+                    <rect x="172" y="26" width="144" height="58" rx="8" class="svg-box"/>
+                    <text x="244" y="50" text-anchor="middle" class="svg-title">独立 Worker + 租约</text>
+                    <text x="244" y="68" text-anchor="middle" class="svg-sub">心跳续期 · 超期接管</text>
+
+                    <rect x="342" y="26" width="152" height="58" rx="8" class="svg-box-accent"/>
+                    <text x="418" y="50" text-anchor="middle" class="svg-title">Docling 解析 & 分块</text>
+                    <text x="418" y="68" text-anchor="middle" class="svg-sub">章节/表格保留 + 向量化</text>
+
+                    <rect x="520" y="26" width="230" height="58" rx="8" class="svg-box-safe"/>
+                    <text x="635" y="50" text-anchor="middle" class="svg-title">验归属 → 事务切换活跃版本</text>
+                    <text x="635" y="68" text-anchor="middle" class="svg-sub">新索引校验通过再发布 · 换版期间旧版可读</text>
+
+                    <!-- Bottom row: Retrieval + ACL -->
+                    <text x="12" y="116" class="svg-sub">在线检索 / 鉴权 MCP 链路</text>
+                    <rect x="10" y="124" width="136" height="64" rx="8" class="svg-box"/>
+                    <text x="78" y="150" text-anchor="middle" class="svg-title">Web / FastAPI / MCP</text>
+                    <text x="78" y="168" text-anchor="middle" class="svg-sub">用户身份 & 令牌鉴权</text>
+
+                    <rect x="172" y="124" width="160" height="64" rx="8" class="svg-box-safe"/>
+                    <text x="252" y="148" text-anchor="middle" class="svg-title">三级权限快照 & 缓存键</text>
+                    <text x="252" y="164" text-anchor="middle" class="svg-sub">组织 / 知识库 / 文档</text>
+                    <text x="252" y="178" text-anchor="middle" class="svg-sub">绑定授权版本 · 撤权即失效</text>
+
+                    <rect x="358" y="124" width="162" height="64" rx="8" class="svg-box-accent"/>
+                    <text x="439" y="148" text-anchor="middle" class="svg-title">Milvus 过滤混合检索</text>
+                    <text x="439" y="164" text-anchor="middle" class="svg-sub">BM25 + Dense → RRF</text>
+                    <text x="439" y="178" text-anchor="middle" class="svg-sub">可选 BGE 重排（按需）</text>
+
+                    <rect x="546" y="124" width="204" height="64" rx="8" class="svg-box-safe"/>
+                    <text x="648" y="148" text-anchor="middle" class="svg-title">返回前二次权限复核</text>
+                    <text x="648" y="164" text-anchor="middle" class="svg-sub">防检索中撤权泄露</text>
+                    <text x="648" y="178" text-anchor="middle" class="svg-sub">核验文档/版本/页码出处</text>
+
+                    <g color="var(--text-muted)">
+                      <path d="M146 55 H172" class="svg-arrow" marker-end="url(#arrow-rag)"/>
+                      <path d="M316 55 H342" class="svg-arrow" marker-end="url(#arrow-rag)"/>
+                      <path d="M494 55 H520" class="svg-arrow" marker-end="url(#arrow-rag)"/>
+                      <path d="M146 156 H172" class="svg-arrow" marker-end="url(#arrow-rag)"/>
+                      <path d="M332 156 H358" class="svg-arrow" marker-end="url(#arrow-rag)"/>
+                      <path d="M520 156 H546" class="svg-arrow" marker-end="url(#arrow-rag)"/>
+                    </g>
+                    <text x="380" y="212" text-anchor="middle" class="svg-note">检索前绑定 (doc_id, version_id, run_id) 三元组范围，返回前复核授权快照，杜绝跨版本与越权泄漏</text>
+                  </svg>
+                </div>
+                <ul class="design-points">
+                  <li><strong>为什么撤权后还要清会话上下文？</strong>即便检索层拦截了已撤权文档，历史多轮记忆里仍可能残留片段；撤权同步使缓存键与相关会话上下文失效，防追问套取。</li>
+                  <li><strong>为什么发布前必须再验 Worker 归属？</strong>若旧 Worker 发生卡顿导致租约过期并被新 Worker 接管，恢复后发布前核验 lease owner，阻止陈旧结果覆盖已发布版本。</li>
+                  <li><strong>测量驱动而非盲目调优</strong>权限微基准中 1,000 份可见文档过滤表达式构建仅 1.89 ms，未见明显过滤瓶颈，故坚持保留检索前过滤与返回前双复核，不以安全换微弱加速。</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" data-panel="eval">
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>检索策略（24 题合成开发对照）</th>
+                        <th>文档 Recall@5</th>
+                        <th>MRR@10</th>
+                        <th>证据齐全率</th>
+                        <th>P50</th>
+                        <th>P95</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>A · BM25</td>
+                        <td class="num">1.000</td>
+                        <td class="num">0.972</td>
+                        <td class="num">1.000</td>
+                        <td class="num">47.5 ms</td>
+                        <td class="num">57.2 ms</td>
+                      </tr>
+                      <tr>
+                        <td>B · Dense（Qwen3-Embedding 2560d）</td>
+                        <td class="num">1.000</td>
+                        <td class="num">0.963</td>
+                        <td class="num">1.000</td>
+                        <td class="num">563.2 ms</td>
+                        <td class="num">599.4 ms</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td>C · 混合 RRF（默认推荐）</td>
+                        <td class="num">1.000</td>
+                        <td class="num">1.000</td>
+                        <td class="num">1.000</td>
+                        <td class="num">560.6 ms</td>
+                        <td class="num">586.8 ms</td>
+                      </tr>
+                      <tr>
+                        <td>D · 混合 RRF + BGE 重排（CPU）</td>
+                        <td class="num">1.000</td>
+                        <td class="num">1.000</td>
+                        <td class="num">1.000</td>
+                        <td class="num">2379.2 ms</td>
+                        <td class="num">2652.9 ms</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="scope-note">
+                  权限隔离验证：隔离 PostgreSQL + Milvus 环境导入 1,000 份合成文档（10,000 片段），覆盖 0 / 10 / 100 / 500 / 1,000 可见文档与并发 1/5 共 288 次检索请求，<strong>0 错误、0 越权</strong>；离线回归 207 项通过、独立 PostgreSQL 回归 78 项通过，覆盖缓存撤权、同步点检索中撤权与鉴权 MCP 回归。
+                </p>
+              </div>
+
+              <div class="tab-panel" data-panel="files">
+                <div class="file-list">
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/rag_service/service.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">rag_service/service.py</span>
+                    <span class="file-desc">授权快照、版本绑定缓存键、检索范围过滤与返回前二次复核</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/rag_service/security.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">rag_service/security.py</span>
+                    <span class="file-desc">组织、知识库、文档三级权限判定与访问控制</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/rag_core.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">rag_core.py</span>
+                    <span class="file-desc">Milvus BM25 + 稠密向量混合检索、RRF 融合与可选重排</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/structured_ingestion.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">structured_ingestion.py</span>
+                    <span class="file-desc">Docling 章节/表格解析、长表表头保留与结构化分块</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/rag_service/worker.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">rag_service/worker.py · index_upgrade.py</span>
+                    <span class="file-desc">PG SKIP LOCKED 任务领取、租约续期与事务切换索引版本</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/secure_mcp_server.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">secure_mcp_server.py · rag_service/mcp.py</span>
+                    <span class="file-desc">鉴权只读 MCP 检索服务与权限隔离工具封装</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Cross-Project Engineering Thread -->
+    <section id="engineering" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <strong>工程主线</strong>
+          <span>State &amp; Consistency Across Projects</span>
+        </h2>
+      </div>
+      <div class="synthesis-card">
+        <div class="table-scroll" style="border: none; border-radius: 0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>工程议题</th>
+                <th>DMS 驾驶员监测系统</th>
+                <th>电商智能售后协作台</th>
+                <th>团队知识库问答平台</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>过时数据语义</strong></td>
+                <td>旧视频帧、超时检测缓存（&gt;300ms）</td>
+                <td>旧订单版本、修订前已失效的客户确认</td>
+                <td>未发布/旧文档版本、撤权前旧权限快照</td>
+              </tr>
+              <tr>
+                <td><strong>权威事实来源</strong></td>
+                <td>有效观测时间段与 SQLite 落库事件</td>
+                <td>原单数据、确定性核算规则与本地/外部回执</td>
+                <td>当前授权关系、已发布活跃版本指针</td>
+              </tr>
+              <tr>
+                <td><strong>失败兜底边界</strong></td>
+                <td>推理报错置“未知”，绝不伪装成正常未检出</td>
+                <td>外部超时保留 <code>uncertain</code>，绝不伪称建单成功</td>
+                <td>检索中撤权直接拒绝返回，绝不泄露旧缓存</td>
+              </tr>
+              <tr>
+                <td><strong>幂等与并发</strong></td>
+                <td>有界队列丢旧帧 + 异步回放请求代际去重</td>
+                <td><code>run_id</code> 回执 + PG 唯一索引与订单锁防重</td>
+                <td><code>SKIP LOCKED</code> + 租约续期 + 发布前验归属</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Education & Research -->
+    <section id="education" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <strong>教育与科研</strong>
+          <span>Education &amp; Research</span>
+        </h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="simple-row">
+          <div class="simple-row-head">
+            <h3 class="simple-row-title">同济大学 · 控制科学与工程 硕士（保研）</h3>
+            <span class="entry-date">2025.09 – 2028.06（预计）</span>
+          </div>
+          <div class="simple-row-sub">电子与信息工程学院 · 2025 年中国研究生数学建模竞赛国家二等奖</div>
+          <p class="simple-row-detail">主修课程：机器学习、线性系统理论、最优控制与状态估计、运筹学与系统工程理论。</p>
+        </div>
+
+        <div class="simple-row">
+          <div class="simple-row-head">
+            <h3 class="simple-row-title">河海大学 · 自动化 学士</h3>
+            <span class="entry-date">2021.09 – 2025.06</span>
+          </div>
+          <div class="simple-row-sub">能源与电气学院 · GPA <span class="mono">4.84 / 5.0</span>（Top 5%）· 2023 年国家奖学金</div>
+          <p class="simple-row-detail">连续 3 年获校级优秀学生奖学金。</p>
+        </div>
+
+        <div class="simple-row">
+          <div class="simple-row-head">
+            <h3 class="simple-row-title">学术论文（第一作者 · Electric Power Systems Research 在投）</h3>
+            <span class="entry-date">Under Review</span>
+          </div>
+          <div class="simple-row-sub paper-title">Optimal Node Selection for Renewable Uncertainty Reduction in Microgrid Chance-Constrained OPF</div>
+          <p class="simple-row-detail">推导微电网机会约束调度成本超模条件以保证贪心选点最优性；在 14 节点 162 组算例对比中，贪心与穷举成本完全一致。</p>
+        </div>
+
+        <div class="simple-row">
+          <div class="simple-row-head">
+            <h3 class="simple-row-title">发明专利（第二发明人 · 已申请）</h3>
+            <span class="entry-date">Patent Filed</span>
+          </div>
+          <div class="simple-row-sub">一种面向配电网电压安全的新能源预测精度提升节点优选方法</div>
+          <p class="simple-row-detail">利用调度对偶乘子构造收益上界剪枝候选节点，在 69 节点算例中配置耗时较逐一重优化减少 <span class="mono">47.24%–87.36%</span>。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Skills -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <strong>专业技能</strong>
+          <span>Technical Stack</span>
+        </h2>
+      </div>
+
+      <div class="skills-list">
+        <div class="skill-row">
+          <div class="skill-cat">Agent 与 RAG</div>
+          <div class="skill-items">熟悉 LangGraph 编排、检查点与人工审批，Milvus 混合检索（BM25 + Dense + RRF）、Docling 结构化解析、鉴权 MCP 服务及故障注入/策略评测。</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Python 后端</div>
+          <div class="skill-items">熟悉 Python、FastAPI、Pydantic 与 SQLAlchemy，熟悉 PostgreSQL / SQLite 事务、行锁（<code>SKIP LOCKED</code>）、多级鉴权与持久化异步队列。</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">视觉 / Web / 交付</div>
+          <div class="skill-items">具备 OpenCV、MediaPipe、YOLO 与 PySide6 实时检测应用经验；了解原生 JS / HTML / CSS 工作台与 SSE 断线补发；熟悉 Git、Docker Compose 部署与回归测试。</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 2026 梁卓 · Liang Zhuo</div>
+      <div class="footer-links">
+        <a href="mailto:zhuoliang_lz@163.com" class="mono">zhuoliang_lz@163.com</a>
+        <span>·</span>
+        <a href="https://github.com/zhuoliang348-hue" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="#top">返回顶部 ↑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
