@@ -190,29 +190,29 @@
                     <text x="361" y="142" text-anchor="middle" class="svg-sub">Hand 12 Hz · YOLO 10 Hz</text>
 
                     <!-- FSM -->
-                    <rect x="462" y="54" width="132" height="68" rx="8" class="svg-box-safe"/>
+                    <rect x="456" y="54" width="144" height="68" rx="8" class="svg-box-safe"/>
                     <text x="528" y="79" text-anchor="middle" class="svg-title">有效性 & 状态机</text>
-                    <text x="528" y="98" text-anchor="middle" class="svg-sub">缓存≤300ms 超500ms清屏</text>
+                    <text x="528" y="98" text-anchor="middle" class="svg-sub">300ms 缓存 / 500ms 清屏</text>
                     <text x="528" y="113" text-anchor="middle" class="svg-sub">持续时长 + 失败隔离</text>
 
                     <!-- Outputs -->
-                    <rect x="618" y="14" width="132" height="62" rx="8" class="svg-box"/>
-                    <text x="684" y="39" text-anchor="middle" class="svg-title">PySide6 实时界面</text>
-                    <text x="684" y="58" text-anchor="middle" class="svg-sub">按帧配对 + 曲线展示</text>
+                    <rect x="622" y="14" width="128" height="62" rx="8" class="svg-box"/>
+                    <text x="686" y="39" text-anchor="middle" class="svg-title">PySide6 实时界面</text>
+                    <text x="686" y="58" text-anchor="middle" class="svg-sub">按帧配对 + 曲线展示</text>
 
-                    <rect x="618" y="98" width="132" height="62" rx="8" class="svg-box"/>
-                    <text x="684" y="123" text-anchor="middle" class="svg-title">SQLite & 录像</text>
-                    <text x="684" y="142" text-anchor="middle" class="svg-sub">3s 前情 + 区间去重统计</text>
+                    <rect x="622" y="98" width="128" height="62" rx="8" class="svg-box"/>
+                    <text x="686" y="123" text-anchor="middle" class="svg-title">SQLite & 录像</text>
+                    <text x="686" y="142" text-anchor="middle" class="svg-sub">3s 前情 + 区间去重统计</text>
 
                     <!-- Arrows -->
                     <g color="var(--text-muted)">
                       <path d="M126 88 H150" class="svg-arrow" marker-end="url(#arrow-dms)"/>
                       <path d="M262 76 L286 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
                       <path d="M262 100 L286 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M436 45 L462 76" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M436 129 L462 100" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M594 76 L618 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M594 100 L618 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M436 45 L456 76" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M436 129 L456 100" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M600 76 L622 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M600 100 L622 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
                     </g>
                     <text x="380" y="192" text-anchor="middle" class="svg-note">所有模块围绕帧采集时间戳对齐：成功未检出 ≠ 推理失败 ≠ 结果过期</text>
                   </svg>
@@ -421,49 +421,49 @@
 
               <div class="tab-panel" data-panel="eval">
                 <div class="table-scroll">
-                  <table class="data-table">
+                  <table class="data-table eval-table">
                     <thead>
                       <tr>
-                        <th>策略（2026-12-16 冻结实测）</th>
-                        <th>端到端严格成功</th>
+                        <th>策略</th>
+                        <th>端到端成功</th>
                         <th>输出 Token</th>
-                        <th>端到端 P95</th>
-                        <th>故障注入拦截</th>
-                        <th>备注</th>
+                        <th>P95</th>
+                        <th>故障拦截</th>
+                        <th class="col-note">结论说明</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr>
-                        <td><code>single</code> 单 Agent</td>
+                        <td class="num"><code>single</code></td>
                         <td class="num">72 / 72 (100%)</td>
                         <td class="num">334,309</td>
                         <td class="num">4.09 s</td>
                         <td class="num">0 / 36</td>
-                        <td>无独立复核层基线</td>
+                        <td class="col-note">无独立复核层基线</td>
                       </tr>
                       <tr class="row-highlight">
-                        <td><code>self_check</code> 单次自检</td>
+                        <td class="num"><code>self_check</code></td>
                         <td class="num">72 / 72 (100%)</td>
                         <td class="num">456,672 (-58.7%)</td>
                         <td class="num">5.46 s</td>
-                        <td class="num">36 / 36 (100%)</td>
-                        <td>较 multi 省 58.7% Token，且正确对照 36/36 无异常停机</td>
+                        <td class="num">36 / 36</td>
+                        <td class="col-note">省 58.7% Token，正确对照 36/36 无停机</td>
                       </tr>
                       <tr>
-                        <td><code>multi</code> 多 Agent 协作</td>
+                        <td class="num"><code>multi</code></td>
                         <td class="num">65 / 72 (90.3%)</td>
                         <td class="num">1,106,144</td>
                         <td class="num">11.56 s</td>
                         <td class="num">30 / 36</td>
-                        <td>6 次核查角色超出轮数未提交报告</td>
+                        <td class="col-note">6 次核查角色超出轮数未提交报告</td>
                       </tr>
                       <tr>
-                        <td><code>adaptive</code> 风险路由</td>
+                        <td class="num"><code>adaptive</code></td>
                         <td class="num">62 / 72 (86.1%)</td>
                         <td class="num">974,352</td>
                         <td class="num">10.60 s</td>
                         <td class="num">32 / 36</td>
-                        <td>未达预设采用门槛，据实保留原默认并报告负结果</td>
+                        <td class="col-note">未达门槛，保留原默认并报告负结果</td>
                       </tr>
                     </tbody>
                   </table>

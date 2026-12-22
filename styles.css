@@ -881,6 +881,15 @@ button.meta-pill {
   border: none;
 }
 
+.synthesis-card .data-table td:first-child {
+  white-space: nowrap;
+  width: 112px;
+}
+
+.eval-table .col-note {
+  min-width: 185px;
+}
+
 /* ---------- Education & Research ---------- */
 
 .edu-grid {
