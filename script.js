@@ -76,23 +76,49 @@
     });
   }
 
-  // 4. Tabs inside each project's deep-dive drawer
-  var tabContainers = document.querySelectorAll('[data-tabs]');
+  // 4. Project tabs support mouse and keyboard navigation.
+  var tabContainers = document.querySelectorAll('[role="tablist"]');
   tabContainers.forEach(function (container) {
-    var buttons = container.querySelectorAll('.tab-btn');
-    var panels = container.querySelectorAll('.tab-panel');
+    var tabs = Array.from(container.querySelectorAll('[role="tab"]'));
 
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var target = btn.getAttribute('data-tab');
-        buttons.forEach(function (b) {
-          var active = b === btn;
-          b.classList.toggle('active', active);
-          b.setAttribute('aria-selected', String(active));
-        });
-        panels.forEach(function (p) {
-          p.classList.toggle('active', p.getAttribute('data-panel') === target);
-        });
+    function selectTab(selected) {
+      tabs.forEach(function (tab) {
+        var active = tab === selected;
+        var panel = document.getElementById(tab.getAttribute('aria-controls'));
+        tab.classList.toggle('active', active);
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+        panel.classList.toggle('active', active);
+        panel.hidden = !active;
+      });
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function () {
+        selectTab(tab);
+      });
+      tab.addEventListener('keydown', function (event) {
+        var targetIndex;
+        switch (event.key) {
+          case 'ArrowLeft':
+            targetIndex = (index + tabs.length - 1) % tabs.length;
+            break;
+          case 'ArrowRight':
+            targetIndex = (index + 1) % tabs.length;
+            break;
+          case 'Home':
+            targetIndex = 0;
+            break;
+          case 'End':
+            targetIndex = tabs.length - 1;
+            break;
+          default:
+            return;
+        }
+        event.preventDefault();
+        var target = tabs[targetIndex];
+        selectTab(target);
+        target.focus();
       });
     });
   });
@@ -118,25 +144,105 @@
     });
   }
 
-  // 6. Lightweight scroll-spy for top navigation
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
-  var sections = navLinks
-    .map(function (link) {
-      var id = link.getAttribute('href').slice(1);
-      return { link: link, el: document.getElementById(id) };
-    })
-    .filter(function (item) { return Boolean(item.el); });
+  // 6. The compact navigation uses the same links as the desktop header.
+  var nav = document.getElementById('page-nav');
+  var navToggle = document.getElementById('nav-toggle');
+  var mobile = window.matchMedia('(max-width: 720px)');
+  var navLinks = Array.from(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function (link) {
+    return { link: link, el: document.getElementById(link.hash.slice(1)) };
+  });
 
-  if ('IntersectionObserver' in window && sections.length) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        sections.forEach(function (s) {
-          s.link.classList.toggle('active', s.el === entry.target);
-        });
+  function setMenu(open) {
+    navToggle.hidden = !mobile.matches;
+    navToggle.setAttribute('aria-expanded', String(open));
+    nav.hidden = mobile.matches && !open;
+  }
+
+  setMenu(false);
+  mobile.addEventListener('change', function () { setMenu(false); });
+  navToggle.addEventListener('click', function () { setMenu(nav.hidden); });
+  nav.addEventListener('click', function (event) {
+    var item = sections.find(function (section) { return section.link === event.target.closest('a'); });
+    if (item && mobile.matches) {
+      setMenu(false);
+      window.requestAnimationFrame(function () { item.el.focus({ preventScroll: true }); });
+    }
+  });
+  document.addEventListener('pointerdown', function (event) {
+    if (mobile.matches && !nav.hidden && !nav.contains(event.target) && !navToggle.contains(event.target)) {
+      setMenu(false);
+    }
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && mobile.matches && !nav.hidden) {
+      setMenu(false);
+      navToggle.focus();
+    }
+  });
+
+  // A section near the footer can land at the maximum scroll position.
+  function updateCurrentSection() {
+    var offset = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+    var scroll = window.scrollY;
+    var maxScroll = root.scrollHeight - root.clientHeight;
+    var current = null;
+    sections.forEach(function (item) {
+      if (item.el.getBoundingClientRect().top <= offset + 2) current = item.el;
+    });
+    if (maxScroll > 0 && scroll >= maxScroll - 2) current = sections[sections.length - 1].el;
+
+    var target = document.getElementById(window.location.hash.slice(1));
+    if (target) {
+      var targetScroll = scroll + target.getBoundingClientRect().top - offset;
+      var clampedScroll = Math.max(0, Math.min(maxScroll, targetScroll));
+      if (Math.abs(scroll - clampedScroll) <= 2) current = target.closest('section.section');
+    }
+    sections.forEach(function (item) {
+      var active = item.el === current;
+      if (item.link.classList.toggle('active', active)) {
+        item.link.setAttribute('aria-current', 'location');
+      } else {
+        item.link.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  var navFrame = null;
+  function queueNavUpdate() {
+    if (navFrame !== null) return;
+    navFrame = window.requestAnimationFrame(function () {
+      navFrame = null;
+      updateCurrentSection();
+    });
+  }
+  ['hashchange', 'resize', 'scroll', 'load'].forEach(function (event) {
+    window.addEventListener(event, queueNavUpdate);
+  });
+  queueNavUpdate();
+
+  // 7. Only show a scroll hint when the diagram or table overflows.
+  var scrollAreas = document.querySelectorAll('.diagram-wrap, .table-scroll');
+  function updateScrollHint(area) {
+    var hint = document.getElementById(area.getAttribute('aria-describedby'));
+    var needsScroll = area.clientWidth > 0 && area.scrollWidth > area.clientWidth;
+    hint.hidden = !needsScroll;
+    area.tabIndex = needsScroll ? 0 : -1;
+  }
+  if ('ResizeObserver' in window) {
+    var sizeObserver = new ResizeObserver(function (entries) {
+      entries.forEach(function (entry) { updateScrollHint(entry.target); });
+      queueNavUpdate();
+    });
+    scrollAreas.forEach(function (area) { sizeObserver.observe(area); });
+  } else {
+    function refreshScrollHints() {
+      window.requestAnimationFrame(function () {
+        scrollAreas.forEach(updateScrollHint);
       });
-    }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
-
-    sections.forEach(function (s) { observer.observe(s.el); });
+    }
+    window.addEventListener('resize', refreshScrollHints);
+    document.addEventListener('click', refreshScrollHints);
+    refreshScrollHints();
   }
 })();

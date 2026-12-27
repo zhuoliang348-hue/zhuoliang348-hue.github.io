@@ -11,7 +11,7 @@
     (function () {
       try {
         var saved = localStorage.getItem('theme');
-        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
       } catch (e) {}
@@ -26,283 +26,119 @@
         <span>梁卓</span>
         <span class="brand-en">Liang Zhuo</span>
       </a>
-      <nav class="nav-links" aria-label="页面导航">
-        <a href="#internship">实习经历</a>
+      <button id="nav-toggle" class="nav-toggle icon-btn" type="button" aria-controls="page-nav" aria-expanded="false" hidden>目录</button>
+      <nav id="page-nav" class="nav-links" aria-label="页面导航">
         <a href="#projects">核心项目</a>
+        <a href="#internship">实习经历</a>
         <a href="#engineering">工程主线</a>
         <a href="#education">教育与科研</a>
         <a href="#skills">技术栈</a>
       </nav>
       <div class="nav-actions">
         <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换浅色或深色主题">深色</button>
-        <button id="print-btn" class="icon-btn" type="button" aria-label="打印页面">打印</button>
+        <button id="print-btn" class="icon-btn" type="button" aria-label="打印页面" title="打印个人资料与项目摘要">打印</button>
       </div>
     </div>
   </header>
 
   <main id="top" class="container">
     <!-- Hero / Profile -->
-    <section class="hero" aria-label="个人信息">
-      <div>
-        <div class="hero-eyebrow">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>即刻到岗 · 每周 5 天 · 可实习 6 个月</span>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-identity">
+          <div class="avatar-wrap">
+            <img src="assets/avatar.jpg" alt="梁卓个人头像" width="48" height="48">
+          </div>
+          <div>
+            <p class="hero-name">梁卓 <span>Liang Zhuo</span></p>
+            <p class="hero-affiliation">同济大学硕士在读 · 上海</p>
+          </div>
         </div>
-        <h1 class="hero-title">
-          梁卓
-          <span class="hero-title-en">Liang Zhuo</span>
-        </h1>
-        <p class="hero-role">AI Agent 开发 · Python 后端 · AI 应用工程</p>
+        <h1 id="hero-title" class="hero-title">AI Agent 与 <span>Python 后端</span></h1>
         <p class="hero-summary">
-          同济大学控制科学与工程硕士在读（保研，预计 2028.06 毕业），河海大学自动化本科（GPA 4.84/5.0，Top 5%，国家奖学金）。
-          专注于将大模型能力接入受控业务闭环——关注状态一致性、权限边界、幂等执行与可复核的工程评测。
+          把大模型接进可审批、可追踪的业务流程，关注权限隔离、幂等执行与可复核的工程评测。
         </p>
+        <div class="hero-actions">
+          <a class="hero-cta" href="#projects">查看项目 <span aria-hidden="true">↓</span></a>
+          <a class="hero-github" href="https://github.com/zhuoliang348-hue" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </div>
         <div class="hero-meta">
-          <button id="copy-email-btn" class="meta-pill" type="button" data-email="zhuoliang_lz@163.com" title="点击复制邮箱">
+          <span class="hero-availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            即刻到岗 · 每周 5 天 · 可实习 6 个月
+          </span>
+          <button id="copy-email-btn" class="contact-button" type="button" data-email="zhuoliang_lz@163.com" title="点击复制邮箱">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="4" width="20" height="16" rx="2"/>
               <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
             </svg>
-            <span class="mono">zhuoliang_lz@163.com</span>
+            <span>zhuoliang_lz@163.com</span>
             <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
           </button>
-          <a class="meta-pill" href="https://github.com/zhuoliang348-hue" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-            </svg>
-            <span class="mono">github.com/zhuoliang348-hue</span>
-          </a>
-          <span class="meta-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-            <span>上海 · 同济大学</span>
-          </span>
         </div>
       </div>
 
-      <div class="avatar-wrap">
-        <img src="assets/avatar.jpg" alt="梁卓个人头像" width="112" height="112">
-      </div>
-    </section>
-
-    <!-- Top-Line Quantified Evidence Strip -->
-    <section class="metrics-strip" aria-label="核心量化成果">
-      <a class="metric-card" href="#project-aftercare">
-        <div class="metric-value">-58.7% Token · 36/36</div>
-        <div class="metric-label">售后协作台单次自检较全链路多 Agent 节省输出 Token，故障注入全拦截，20 并发同键仅生 1 单</div>
-      </a>
-      <a class="metric-card" href="#project-rag">
-        <div class="metric-value">288 次零越权 · 0.59 s</div>
-        <div class="metric-label">团队知识库 1,000 份合成文档三级权限与 MCP 零越权；RRF 混合检索 P95 0.59 s 命中全部可答证据</div>
-      </a>
-      <a class="metric-card" href="#project-dms">
-        <div class="metric-value">235 ms → 94 ms</div>
-        <div class="metric-label">DMS 实习项目分频调度优化，30 FPS 驾驶视频回放采集至取数 P95 延迟降低 60%</div>
+      <a class="hero-visual" href="#project-aftercare">
+        <img src="assets/demos/aftercare-approval.jpg" alt="售后客服坐席复核客户已确认的退货方案" width="1440" height="900" fetchpriority="high">
+        <span class="hero-visual-caption">售后协作台 · 客服审批 <span aria-hidden="true">↘</span></span>
       </a>
     </section>
 
-    <!-- Section 1: Internship -->
-    <section id="internship" class="section">
-      <div class="section-head">
-        <h2 class="section-title">
-          <strong>实习经历</strong>
-          <span>Internship</span>
-        </h2>
+    <!-- Section 1: Selected Projects -->
+    <section id="projects" class="section" tabindex="-1">
+      <div class="section-head work-heading">
+        <h2 class="section-title"><strong>精选作品</strong></h2>
       </div>
 
-      <div class="card-stack">
-        <article id="project-dms" class="entry-card">
-          <div class="entry-top">
-            <div class="entry-title-group">
-              <div class="entry-kicker">
-                <span class="entry-badge">实习项目</span>
-                <span>上海睿驾坊智能科技有限公司</span>
-              </div>
-              <h3 class="entry-title">驾驶员状态监测系统（DMS）研发实习生</h3>
-              <p class="entry-subtitle">实时视觉感知管线 · 分频多线程调度 · SQLite 告警回放与统计口径治理</p>
-            </div>
-            <div class="entry-right">
-              <span class="entry-date">2026.09 – 2026.11</span>
-              <a class="repo-link" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-                <span>dms-driver-monitoring ↗</span>
-              </a>
+      <div class="work-grid">
+        <article class="work-card work-card-featured">
+          <div class="work-cover work-cover-aftercare">
+            <img src="assets/demos/aftercare-receipt.jpg" alt="售后买家工作台里的审批结果和业务回执" width="1440" height="900" loading="lazy">
+          </div>
+          <div class="work-copy">
+            <p class="work-category">个人项目 · LangGraph / FastAPI</p>
+            <h3>电商智能售后协作台</h3>
+            <p>从理解售后诉求、客户确认，到客服审批和生成回执。</p>
+            <p class="work-metric"><strong>−58.7%</strong><span>单次自检在合成评测中的输出 Token 降幅<br>对照全链路多 Agent</span></p>
+            <div class="work-actions">
+              <a class="case-link" href="#project-aftercare" aria-label="查看案例：电商智能售后协作台">查看案例 <span aria-hidden="true">↓</span></a>
+              <a class="metric-source" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/docs/risk-routing-results-20261216.md" target="_blank" rel="noopener noreferrer">四策略评测报告 ↗</a>
             </div>
           </div>
-
-          <div class="tag-row">
-            <span class="tag">Python</span>
-            <span class="tag">OpenCV</span>
-            <span class="tag">MediaPipe</span>
-            <span class="tag">YOLO</span>
-            <span class="tag">PySide6</span>
-            <span class="tag">SQLite</span>
+        </article>
+        <article class="work-card">
+          <div class="work-cover work-cover-rag">
+            <img src="assets/demos/rag-citations.jpg" alt="知识问答的回答和展开后的检索依据" width="1440" height="1050" loading="lazy">
           </div>
-
-          <ul class="bullet-list">
-            <li><strong>驾驶状态识别</strong>：用 OpenCV 标定相机内参，结合 MediaPipe 面部/手部关键点、头部偏转角与个人睁眼基线监测分心与疲劳；融合 YOLO 检测框及动作持续时间规则，识别疑似通话和吸烟行为。</li>
-            <li><strong>实时分频优化</strong>：用多线程与有界队列解耦视频采集、推理与 PySide6 展示，断流恢复后重置计时防误判；改为人脸高频、手部与目标低频的分频调度，30 FPS 驾驶视频回放的采集至取数 P95 延迟由 <span class="mono">235 ms</span> 降至 <span class="mono">94 ms</span>。</li>
-            <li><strong>告警回放统计</strong>：用 SQLite 关联告警与录像，缓存事发前最多 3 秒画面并支持按事件逐帧复核；历史统计时合并重叠异常区间，按有效观测时长计算闭眼占比（PERCLOS），避免断流或卡顿拉偏结果。</li>
-          </ul>
-
-          <details class="deep-dive">
-            <summary>
-              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-              <span>架构图与工程细节</span>
-              <span class="deep-dive-hint">数据流 · 设计权衡 · 核心源码入口</span>
-            </summary>
-            <div class="drawer-body" data-tabs>
-              <div class="tab-bar" role="tablist">
-                <button class="tab-btn active" type="button" data-tab="arch" role="tab" aria-selected="true">架构流程</button>
-                <button class="tab-btn" type="button" data-tab="eval" role="tab" aria-selected="false">指标与工程口径</button>
-                <button class="tab-btn" type="button" data-tab="files" role="tab" aria-selected="false">源码导览</button>
-              </div>
-
-              <div class="tab-panel active" data-panel="arch">
-                <div class="diagram-wrap">
-                  <svg class="arch-svg" viewBox="0 0 760 210" role="img" aria-label="DMS 实时分频检测与回放架构图">
-                    <defs>
-                      <marker id="arrow-dms" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
-                      </marker>
-                    </defs>
-                    <!-- Capture -->
-                    <rect x="10" y="54" width="116" height="68" rx="8" class="svg-box"/>
-                    <text x="68" y="81" text-anchor="middle" class="svg-title">视频采集线程</text>
-                    <text x="68" y="100" text-anchor="middle" class="svg-sub">OpenCV 30 FPS</text>
-                    <text x="68" y="114" text-anchor="middle" class="svg-sub">帧号 + 采集时间戳</text>
-
-                    <!-- Queue -->
-                    <rect x="150" y="54" width="112" height="68" rx="8" class="svg-box-accent"/>
-                    <text x="206" y="81" text-anchor="middle" class="svg-title">有界最新帧队列</text>
-                    <text x="206" y="100" text-anchor="middle" class="svg-sub">max_queue = 4</text>
-                    <text x="206" y="114" text-anchor="middle" class="svg-sub">满载优先丢旧帧</text>
-
-                    <!-- Split Inference -->
-                    <rect x="286" y="14" width="150" height="62" rx="8" class="svg-box-accent"/>
-                    <text x="361" y="39" text-anchor="middle" class="svg-title">高频：人脸与姿态</text>
-                    <text x="361" y="58" text-anchor="middle" class="svg-sub">MediaPipe 30 Hz / PnP</text>
-
-                    <rect x="286" y="98" width="150" height="62" rx="8" class="svg-box"/>
-                    <text x="361" y="123" text-anchor="middle" class="svg-title">低频：手部与目标</text>
-                    <text x="361" y="142" text-anchor="middle" class="svg-sub">Hand 12 Hz · YOLO 10 Hz</text>
-
-                    <!-- FSM -->
-                    <rect x="456" y="54" width="144" height="68" rx="8" class="svg-box-safe"/>
-                    <text x="528" y="79" text-anchor="middle" class="svg-title">有效性 & 状态机</text>
-                    <text x="528" y="98" text-anchor="middle" class="svg-sub">300ms 缓存 / 500ms 清屏</text>
-                    <text x="528" y="113" text-anchor="middle" class="svg-sub">持续时长 + 失败隔离</text>
-
-                    <!-- Outputs -->
-                    <rect x="622" y="14" width="128" height="62" rx="8" class="svg-box"/>
-                    <text x="686" y="39" text-anchor="middle" class="svg-title">PySide6 实时界面</text>
-                    <text x="686" y="58" text-anchor="middle" class="svg-sub">按帧配对 + 曲线展示</text>
-
-                    <rect x="622" y="98" width="128" height="62" rx="8" class="svg-box"/>
-                    <text x="686" y="123" text-anchor="middle" class="svg-title">SQLite & 录像</text>
-                    <text x="686" y="142" text-anchor="middle" class="svg-sub">3s 前情 + 区间去重统计</text>
-
-                    <!-- Arrows -->
-                    <g color="var(--text-muted)">
-                      <path d="M126 88 H150" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M262 76 L286 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M262 100 L286 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M436 45 L456 76" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M436 129 L456 100" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M600 76 L622 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                      <path d="M600 100 L622 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
-                    </g>
-                    <text x="380" y="192" text-anchor="middle" class="svg-note">所有模块围绕帧采集时间戳对齐：成功未检出 ≠ 推理失败 ≠ 结果过期</text>
-                  </svg>
-                </div>
-                <ul class="design-points">
-                  <li><strong>为什么不把推理异常当成空列表？</strong>推理报错或超时返回“不可用/未知”状态，与“正常观测未发现目标”严格区分，防止故障伪装成安全。</li>
-                  <li><strong>为什么按有效观测时长加权统计？</strong>通过 SQL 窗口函数 <code>LAG</code> 排除断流间隔，并对重叠异常事件做区间并集，避免卡顿或重复告警拉偏 PERCLOS。</li>
-                  <li><strong>参数热更新与安全停机</strong>设置变更封装为完整阈值快照在下一帧边界生效并重置持续计时；停止时依次等待采集、推理、写库与录像线程退出再释放设备。</li>
-                </ul>
-              </div>
-
-              <div class="tab-panel" data-panel="eval">
-                <div class="table-scroll">
-                  <table class="data-table">
-                    <thead>
-                      <tr>
-                        <th>验证维度</th>
-                        <th>优化前 / 基线</th>
-                        <th>优化后 / 当前实现</th>
-                        <th>工程保障与口径说明</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr class="row-highlight">
-                        <td>30 FPS 视频回放延迟（P95）</td>
-                        <td class="num">235 ms</td>
-                        <td class="num">94 ms</td>
-                        <td>人脸高频（30 Hz）与手部/YOLO 低频分频调度，统计采集至 <code>poll_result</code> 取数延迟</td>
-                      </tr>
-                      <tr>
-                        <td>状态时效边界</td>
-                        <td>旧框与新帧错位风险</td>
-                        <td class="num">缓存 ≤ 300 ms / 失效 500 ms</td>
-                        <td>低频框仅在对应推理帧绘制，超时清屏置未知，断流恢复自动重置状态机计时</td>
-                      </tr>
-                      <tr>
-                        <td>历史回放与录像</td>
-                        <td>变帧率直写导致时间失真</td>
-                        <td>定帧率重采样 + 3 秒前情缓存</td>
-                        <td>超过 500 ms 断流自动切分录像段；回放按时间戳匹配历史采样，不重新推理</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-                <p class="scope-note">
-                  验证工具：<code>tools/check_pipeline.py</code>（含 <code>--gui</code> 真实 Qt 帧对齐验证）与 <code>tools/benchmark_pipeline.py</code>（逐帧 vs 分频同源视频对照）。
-                </p>
-              </div>
-
-              <div class="tab-panel" data-panel="files">
-                <div class="file-list">
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/app/pipeline.py" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">dms/app/pipeline.py</span>
-                    <span class="file-desc">多线程采集/分析管线、分频调度、参数快照应用与安全停机</span>
-                  </a>
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/perception/headpose.py" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">dms/perception/headpose.py</span>
-                    <span class="file-desc">面部变换矩阵姿态提取与 solvePnP + LM 精细化回退</span>
-                  </a>
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/perception/eyes.py" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">dms/perception/eyes.py</span>
-                    <span class="file-desc">个人睁眼基线校准、迟滞闭眼阈值与眼部状态判断</span>
-                  </a>
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/behavior/fsm.py" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">dms/behavior/fsm.py</span>
-                    <span class="file-desc">基于有效证据与持续时间的行为状态机与事件生成</span>
-                  </a>
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/storage/statistics.py" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">dms/storage/statistics.py</span>
-                    <span class="file-desc">SQL LAG 窗口有效时长加权 PERCLOS 与重叠异常区间并集</span>
-                  </a>
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/storage/recorder.py" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">dms/storage/recorder.py</span>
-                    <span class="file-desc">3 秒事发前情缓冲、采集时间重采样与断流分段录像</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </details>
+          <div class="work-copy">
+            <p class="work-category">个人项目 · Milvus / PostgreSQL</p>
+            <h3>团队知识库与权限隔离问答平台</h3>
+            <p>按文档权限检索，回答附原文依据。</p>
+            <p class="work-metric"><strong>288 次</strong><span>合成权限测试零越权</span></p>
+            <a class="case-link" href="#project-rag" aria-label="查看案例：团队知识库与权限隔离问答平台">查看案例 <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-cover work-cover-dms">
+            <img src="assets/demos/dms-monitor.jpg" alt="DMS 界面中的人脸关键点、头部姿态和监测曲线" width="1620" height="917" loading="lazy">
+          </div>
+          <div class="work-copy">
+            <p class="work-category">实习项目 · OpenCV / PySide6</p>
+            <h3>驾驶员状态监测系统</h3>
+            <p>实时识别驾驶状态，关联告警与历史录像。</p>
+            <p class="work-metric"><strong>235 → 94 ms</strong><span>30 FPS 视频回放采集至取数 P95</span></p>
+            <a class="case-link" href="#project-dms" aria-label="查看案例：驾驶员状态监测系统">查看案例 <span aria-hidden="true">↓</span></a>
+          </div>
         </article>
       </div>
-    </section>
 
-    <!-- Section 2: Personal Projects -->
-    <section id="projects" class="section">
-      <div class="section-head">
-        <h2 class="section-title">
-          <strong>核心项目</strong>
-          <span>Selected Projects</span>
-        </h2>
+      <div class="project-detail-bar">
+        <p>项目详情</p>
         <button id="toggle-all-btn" class="section-action" type="button">展开全部架构细节</button>
       </div>
 
@@ -312,7 +148,7 @@
           <div class="entry-top">
             <div class="entry-title-group">
               <div class="entry-kicker">
-                <span class="entry-badge">个人项目 01</span>
+                <span class="entry-badge">个人项目</span>
                 <span>Multi-Agent 编排 · 审批管控 · 外部业务幂等</span>
               </div>
               <h3 class="entry-title">电商智能售后协作台（Multi-Agent 编排与执行管控）</h3>
@@ -342,24 +178,43 @@
           <ul class="bullet-list">
             <li><strong>编排与核算</strong>：用 LangGraph 编排售后流程，协调 Agent 提取诉求并在信息不全时追问，订单与政策核查仅调只读工具；优惠券、满减和积分分摊由后端按原单精确核算，冲突或修订方案转人工并须客户重确认。</li>
             <li><strong>审批与幂等</strong>：用检查点与调用预算管控流程，确认审批后先写本地 SQLite 回执，再凭幂等键调 Medusa 沙箱建退货单；桥接侧以 PostgreSQL 唯一索引与订单锁防重，超时按原键回查，SSE 推送进度并断线补发。</li>
-            <li><strong>策略与评测</strong>：在 24 个合成场景对比单 Agent、单次自检与多 Agent 策略，自检较全链路多 Agent 减少约 <span class="mono">58.7%</span> 输出 Token，并在 36 次故障注入测试中拦截全部错误提案；沙箱并发 20 个同键请求仅生成 1 单。</li>
+            <li><strong>策略与评测</strong>：在 24 个合成场景对比单 Agent、单次自检、多 Agent 和自适应路由四种策略。单次自检较全链路多 Agent 减少约 <span class="mono">58.7%</span> 输出 Token，并拦截 36/36 个注入的错误候选；沙箱并发 20 个同键请求仅生成 1 单。</li>
           </ul>
 
+          <details class="project-preview">
+            <summary>查看售后协作台演示</summary>
+            <div class="preview-gallery">
+              <figure>
+                <a href="assets/demos/aftercare-approval.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开售后客服审批原图">
+                  <img src="assets/demos/aftercare-approval.jpg" alt="客服工作台显示客户已确认的退货方案、工单队列和审批操作" width="1440" height="900" loading="lazy">
+                </a>
+                <figcaption>客服坐席 · 接单后复核客户已确认的退货方案</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/demos/aftercare-receipt.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开售后买家回执原图">
+                  <img src="assets/demos/aftercare-receipt.jpg" alt="买家工作台显示客服已批准、退货退款金额与本地回执" width="1440" height="900" loading="lazy">
+                </a>
+                <figcaption>买家工作台 · 审批完成后查看本地回执</figcaption>
+              </figure>
+            </div>
+            <p class="preview-note">本地规则演示，使用样例订单并生成本地回执。</p>
+          </details>
           <details class="deep-dive">
             <summary>
               <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
               <span>架构图与工程细节</span>
               <span class="deep-dive-hint">执行链路 · 四策略实测对照 · 核心源码入口</span>
             </summary>
-            <div class="drawer-body" data-tabs>
-              <div class="tab-bar" role="tablist">
-                <button class="tab-btn active" type="button" data-tab="arch" role="tab" aria-selected="true">架构流程</button>
-                <button class="tab-btn" type="button" data-tab="eval" role="tab" aria-selected="false">四策略与故障消融</button>
-                <button class="tab-btn" type="button" data-tab="files" role="tab" aria-selected="false">源码导览</button>
+            <div class="drawer-body">
+              <div class="tab-bar" role="tablist" aria-label="电商智能售后项目细节">
+                <button id="aftercare-tab-arch" class="tab-btn active" type="button" role="tab" aria-controls="aftercare-panel-arch" aria-selected="true">架构流程</button>
+                <button id="aftercare-tab-eval" class="tab-btn" type="button" role="tab" aria-controls="aftercare-panel-eval" aria-selected="false" tabindex="-1">四策略与故障消融</button>
+                <button id="aftercare-tab-files" class="tab-btn" type="button" role="tab" aria-controls="aftercare-panel-files" aria-selected="false" tabindex="-1">源码导览</button>
               </div>
 
-              <div class="tab-panel active" data-panel="arch">
-                <div class="diagram-wrap">
+              <div id="aftercare-panel-arch" class="tab-panel active" role="tabpanel" aria-labelledby="aftercare-tab-arch" tabindex="0">
+                <p id="aftercare-diagram-wrap-hint" class="scroll-hint" hidden>左右滑动查看完整架构图</p>
+                <div class="diagram-wrap" role="region" aria-label="电商智能售后架构图" aria-describedby="aftercare-diagram-wrap-hint">
                   <svg class="arch-svg" viewBox="0 0 760 212" role="img" aria-label="电商智能售后协作台架构图">
                     <defs>
                       <marker id="arrow-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -419,8 +274,9 @@
                 </ul>
               </div>
 
-              <div class="tab-panel" data-panel="eval">
-                <div class="table-scroll">
+              <div id="aftercare-panel-eval" class="tab-panel" role="tabpanel" aria-labelledby="aftercare-tab-eval" tabindex="0" hidden>
+                <p id="aftercare-table-scroll-hint" class="scroll-hint" hidden>左右滑动查看完整表格</p>
+                <div class="table-scroll" role="region" aria-label="电商智能售后评测表格" aria-describedby="aftercare-table-scroll-hint">
                   <table class="data-table eval-table">
                     <thead>
                       <tr>
@@ -469,11 +325,11 @@
                   </table>
                 </div>
                 <p class="scope-note">
-                  口径说明：24 个冻结开发者合成场景 × 3 次重复 × 4 策略 = 288 条端到端轨迹；另对 12 个场景做正确/错误固定候选 × 3 次 = 288 条故障消融（<code>deepseek-flash</code>，温度 0.2）。真实 Medusa + PostgreSQL 沙箱另行验收 20 并发同键仅生 1 单、超千条记录精确索引回查与响应丢失恢复。
+                  口径说明：24 个冻结开发者合成场景 × 3 次重复 × 4 策略 = 288 条端到端轨迹；故障消融为 12 个场景 × 2 类固定候选（正确、错误）× 3 次重复 × 4 策略 = 288 条轨迹（<code>deepseek-flash</code>，温度 0.2）。Medusa + PostgreSQL 沙箱另行验收 20 并发同键仅生 1 单、超千条记录精确索引回查与响应丢失恢复。
                 </p>
               </div>
 
-              <div class="tab-panel" data-panel="files">
+              <div id="aftercare-panel-files" class="tab-panel" role="tabpanel" aria-labelledby="aftercare-tab-files" hidden>
                 <div class="file-list">
                   <a class="file-item" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/app/workflow.py" target="_blank" rel="noopener noreferrer">
                     <span class="file-path">app/workflow.py</span>
@@ -510,7 +366,7 @@
           <div class="entry-top">
             <div class="entry-title-group">
               <div class="entry-kicker">
-                <span class="entry-badge">个人项目 02</span>
+                <span class="entry-badge">个人项目</span>
                 <span>混合检索 · 三级权限隔离 · 异步队列换版</span>
               </div>
               <h3 class="entry-title">团队知识库与权限隔离问答平台</h3>
@@ -542,21 +398,46 @@
             <li><strong>异步任务换版</strong>：用 PostgreSQL 队列与独立 Worker 异步处理入库和问答，行锁（<code>SKIP LOCKED</code>）领任务并租约续期，中断过期后接管且发布前验归属；新索引校验通过再事务切换版本，换版期间旧版可读。</li>
           </ul>
 
+          <details class="project-preview">
+            <summary>查看团队知识库演示</summary>
+            <div class="preview-gallery">
+              <figure class="preview-wide">
+                <a href="assets/demos/rag-citations.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开知识问答引用原图">
+                  <img src="assets/demos/rag-citations.jpg" alt="知识问答窗口展示关于混合检索的回答与可展开的来源文档片段" width="1440" height="1050" loading="lazy">
+                </a>
+                <figcaption>带引用问答 · 展开检索依据，核对回答引用的文档与片段</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/demos/rag-reader.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开知识库只读成员原图">
+                  <img src="assets/demos/rag-reader.jpg" alt="同一知识库的只读成员搜索内部计划，文档空间显示没有匹配的资料" width="1440" height="1050" loading="lazy">
+                </a>
+                <figcaption>只读成员 · 搜索不到未获授权的私有样例</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/demos/rag-owner.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开知识库文档所有者原图">
+                  <img src="assets/demos/rag-owner.jpg" alt="文档所有者在同一知识库搜索内部计划，找到并打开了自己的私有样例" width="1440" height="1050" loading="lazy">
+                </a>
+                <figcaption>文档所有者（库管理员）· 相同搜索可找到自己的私有文档</figcaption>
+              </figure>
+            </div>
+            <p class="preview-note">演示使用合成文档和离线检索及回答测试组件，界面与权限判断由项目运行产生。</p>
+          </details>
           <details class="deep-dive">
             <summary>
               <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
               <span>架构图与工程细节</span>
               <span class="deep-dive-hint">双路径架构 · 检索与权限微基准 · 核心源码入口</span>
             </summary>
-            <div class="drawer-body" data-tabs>
-              <div class="tab-bar" role="tablist">
-                <button class="tab-btn active" type="button" data-tab="arch" role="tab" aria-selected="true">架构流程</button>
-                <button class="tab-btn" type="button" data-tab="eval" role="tab" aria-selected="false">检索与权限评测</button>
-                <button class="tab-btn" type="button" data-tab="files" role="tab" aria-selected="false">源码导览</button>
+            <div class="drawer-body">
+              <div class="tab-bar" role="tablist" aria-label="团队知识库项目细节">
+                <button id="rag-tab-arch" class="tab-btn active" type="button" role="tab" aria-controls="rag-panel-arch" aria-selected="true">架构流程</button>
+                <button id="rag-tab-eval" class="tab-btn" type="button" role="tab" aria-controls="rag-panel-eval" aria-selected="false" tabindex="-1">检索与权限评测</button>
+                <button id="rag-tab-files" class="tab-btn" type="button" role="tab" aria-controls="rag-panel-files" aria-selected="false" tabindex="-1">源码导览</button>
               </div>
 
-              <div class="tab-panel active" data-panel="arch">
-                <div class="diagram-wrap">
+              <div id="rag-panel-arch" class="tab-panel active" role="tabpanel" aria-labelledby="rag-tab-arch" tabindex="0">
+                <p id="rag-diagram-wrap-hint" class="scroll-hint" hidden>左右滑动查看完整架构图</p>
+                <div class="diagram-wrap" role="region" aria-label="团队知识库架构图" aria-describedby="rag-diagram-wrap-hint">
                   <svg class="arch-svg" viewBox="0 0 760 228" role="img" aria-label="团队知识库与权限隔离问答平台架构图">
                     <defs>
                       <marker id="arrow-rag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -620,8 +501,9 @@
                 </ul>
               </div>
 
-              <div class="tab-panel" data-panel="eval">
-                <div class="table-scroll">
+              <div id="rag-panel-eval" class="tab-panel" role="tabpanel" aria-labelledby="rag-tab-eval" tabindex="0" hidden>
+                <p id="rag-table-scroll-hint" class="scroll-hint" hidden>左右滑动查看完整表格</p>
+                <div class="table-scroll" role="region" aria-label="团队知识库评测表格" aria-describedby="rag-table-scroll-hint">
                   <table class="data-table">
                     <thead>
                       <tr>
@@ -674,7 +556,7 @@
                 </p>
               </div>
 
-              <div class="tab-panel" data-panel="files">
+              <div id="rag-panel-files" class="tab-panel" role="tabpanel" aria-labelledby="rag-tab-files" hidden>
                 <div class="file-list">
                   <a class="file-item" href="https://github.com/zhuoliang348-hue/team-rag-milvus-platform/blob/main/rag_service/service.py" target="_blank" rel="noopener noreferrer">
                     <span class="file-path">rag_service/service.py</span>
@@ -708,8 +590,221 @@
       </div>
     </section>
 
+    <!-- Section 2: Internship -->
+    <section id="internship" class="section" tabindex="-1">
+      <div class="section-head">
+        <h2 class="section-title">
+          <strong>实习经历</strong>
+          <span>Internship</span>
+        </h2>
+      </div>
+
+      <div class="card-stack">
+        <article id="project-dms" class="entry-card">
+          <div class="entry-top">
+            <div class="entry-title-group">
+              <div class="entry-kicker">
+                <span class="entry-badge">实习项目</span>
+                <span>上海睿驾坊智能科技有限公司</span>
+              </div>
+              <h3 class="entry-title">驾驶员状态监测系统（DMS）研发实习生</h3>
+              <p class="entry-subtitle">实时视觉感知管线 · 分频多线程调度 · SQLite 告警回放与统计口径治理</p>
+            </div>
+            <div class="entry-right">
+              <span class="entry-date">2026.09 – 2026.11</span>
+              <a class="repo-link" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>dms-driver-monitoring ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">MediaPipe</span>
+            <span class="tag">YOLO</span>
+            <span class="tag">PySide6</span>
+            <span class="tag">SQLite</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>驾驶状态识别</strong>：用 OpenCV 标定相机内参，结合 MediaPipe 面部/手部关键点、头部偏转角与个人睁眼基线监测分心与疲劳；融合 YOLO 检测框及动作持续时间规则，识别疑似通话和吸烟行为。</li>
+            <li><strong>实时分频优化</strong>：用多线程与有界队列解耦视频采集、推理与 PySide6 展示，断流恢复后重置计时防误判；改为人脸高频、手部与目标低频的分频调度，30 FPS 驾驶视频回放的采集至取数 P95 延迟由 <span class="mono">235 ms</span> 降至 <span class="mono">94 ms</span>。</li>
+            <li><strong>告警回放统计</strong>：用 SQLite 关联告警与录像，缓存事发前最多 3 秒画面并支持按事件逐帧复核；历史统计时合并重叠异常区间，按有效观测时长计算闭眼占比（PERCLOS），避免断流或卡顿拉偏结果。</li>
+          </ul>
+
+          <details class="project-preview">
+            <summary>查看 DMS 演示</summary>
+            <div class="preview-gallery">
+              <figure>
+                <a href="assets/demos/dms-monitor.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开 DMS 监测原图">
+                  <img src="assets/demos/dms-monitor.jpg" alt="DMS 监测窗口显示驾驶画面中的人脸关键点、头部姿态与状态曲线" width="1620" height="917" loading="lazy">
+                </a>
+                <figcaption>监测界面 · 人脸关键点、头部姿态和状态曲线</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/demos/dms-replay.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开 DMS 历史回放原图">
+                  <img src="assets/demos/dms-replay.jpg" alt="DMS 历史记录窗口打开本次监测录像，显示播放进度和会话记录" width="1620" height="917" loading="lazy">
+                </a>
+                <figcaption>历史记录 · 打开监测录像并按时间轴回放</figcaption>
+              </figure>
+            </div>
+            <p class="preview-note">使用 Intel 的 <a href="https://github.com/intel-iot-devkit/sample-videos/blob/master/driver-action-recognition.mp4" target="_blank" rel="noopener noreferrer">驾驶样例视频</a>节选，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 署名。样例经过裁剪，监测画面包含程序生成的分析标注。</p>
+          </details>
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <span>架构图与工程细节</span>
+              <span class="deep-dive-hint">数据流 · 设计权衡 · 核心源码入口</span>
+            </summary>
+            <div class="drawer-body">
+              <div class="tab-bar" role="tablist" aria-label="驾驶员状态监测项目细节">
+                <button id="dms-tab-arch" class="tab-btn active" type="button" role="tab" aria-controls="dms-panel-arch" aria-selected="true">架构流程</button>
+                <button id="dms-tab-eval" class="tab-btn" type="button" role="tab" aria-controls="dms-panel-eval" aria-selected="false" tabindex="-1">指标与工程口径</button>
+                <button id="dms-tab-files" class="tab-btn" type="button" role="tab" aria-controls="dms-panel-files" aria-selected="false" tabindex="-1">源码导览</button>
+              </div>
+
+              <div id="dms-panel-arch" class="tab-panel active" role="tabpanel" aria-labelledby="dms-tab-arch" tabindex="0">
+                <p id="dms-diagram-wrap-hint" class="scroll-hint" hidden>左右滑动查看完整架构图</p>
+                <div class="diagram-wrap" role="region" aria-label="驾驶员状态监测架构图" aria-describedby="dms-diagram-wrap-hint">
+                  <svg class="arch-svg" viewBox="0 0 760 210" role="img" aria-label="DMS 实时分频检测与回放架构图">
+                    <defs>
+                      <marker id="arrow-dms" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
+                      </marker>
+                    </defs>
+                    <!-- Capture -->
+                    <rect x="10" y="54" width="116" height="68" rx="8" class="svg-box"/>
+                    <text x="68" y="81" text-anchor="middle" class="svg-title">视频采集线程</text>
+                    <text x="68" y="100" text-anchor="middle" class="svg-sub">OpenCV 30 FPS</text>
+                    <text x="68" y="114" text-anchor="middle" class="svg-sub">帧号 + 采集时间戳</text>
+
+                    <!-- Queue -->
+                    <rect x="150" y="54" width="112" height="68" rx="8" class="svg-box-accent"/>
+                    <text x="206" y="81" text-anchor="middle" class="svg-title">有界最新帧队列</text>
+                    <text x="206" y="100" text-anchor="middle" class="svg-sub">max_queue = 4</text>
+                    <text x="206" y="114" text-anchor="middle" class="svg-sub">满载优先丢旧帧</text>
+
+                    <!-- Split Inference -->
+                    <rect x="286" y="14" width="150" height="62" rx="8" class="svg-box-accent"/>
+                    <text x="361" y="39" text-anchor="middle" class="svg-title">高频：人脸与姿态</text>
+                    <text x="361" y="58" text-anchor="middle" class="svg-sub">MediaPipe 30 Hz / PnP</text>
+
+                    <rect x="286" y="98" width="150" height="62" rx="8" class="svg-box"/>
+                    <text x="361" y="123" text-anchor="middle" class="svg-title">低频：手部与目标</text>
+                    <text x="361" y="142" text-anchor="middle" class="svg-sub">Hand 12 Hz · YOLO 10 Hz</text>
+
+                    <!-- FSM -->
+                    <rect x="456" y="54" width="144" height="68" rx="8" class="svg-box-safe"/>
+                    <text x="528" y="79" text-anchor="middle" class="svg-title">有效性 & 状态机</text>
+                    <text x="528" y="98" text-anchor="middle" class="svg-sub">300ms 缓存 / 500ms 清屏</text>
+                    <text x="528" y="113" text-anchor="middle" class="svg-sub">持续时长 + 失败隔离</text>
+
+                    <!-- Outputs -->
+                    <rect x="622" y="14" width="128" height="62" rx="8" class="svg-box"/>
+                    <text x="686" y="39" text-anchor="middle" class="svg-title">PySide6 实时界面</text>
+                    <text x="686" y="58" text-anchor="middle" class="svg-sub">按帧配对 + 曲线展示</text>
+
+                    <rect x="622" y="98" width="128" height="62" rx="8" class="svg-box"/>
+                    <text x="686" y="123" text-anchor="middle" class="svg-title">SQLite & 录像</text>
+                    <text x="686" y="142" text-anchor="middle" class="svg-sub">3s 前情 + 区间去重统计</text>
+
+                    <!-- Arrows -->
+                    <g color="var(--text-muted)">
+                      <path d="M126 88 H150" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M262 76 L286 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M262 100 L286 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M436 45 L456 76" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M436 129 L456 100" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M600 76 L622 45" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                      <path d="M600 100 L622 129" class="svg-arrow" marker-end="url(#arrow-dms)"/>
+                    </g>
+                    <text x="380" y="192" text-anchor="middle" class="svg-note">所有模块围绕帧采集时间戳对齐：成功未检出 ≠ 推理失败 ≠ 结果过期</text>
+                  </svg>
+                </div>
+                <ul class="design-points">
+                  <li><strong>为什么不把推理异常当成空列表？</strong>推理报错或超时返回“不可用/未知”状态，与“正常观测未发现目标”严格区分，防止故障伪装成安全。</li>
+                  <li><strong>为什么按有效观测时长加权统计？</strong>通过 SQL 窗口函数 <code>LAG</code> 排除断流间隔，并对重叠异常事件做区间并集，避免卡顿或重复告警拉偏 PERCLOS。</li>
+                  <li><strong>参数热更新与安全停机</strong>设置变更封装为完整阈值快照在下一帧边界生效并重置持续计时；停止时依次等待采集、推理、写库与录像线程退出再释放设备。</li>
+                </ul>
+              </div>
+
+              <div id="dms-panel-eval" class="tab-panel" role="tabpanel" aria-labelledby="dms-tab-eval" tabindex="0" hidden>
+                <p id="dms-table-scroll-hint" class="scroll-hint" hidden>左右滑动查看完整表格</p>
+                <div class="table-scroll" role="region" aria-label="驾驶员状态监测评测表格" aria-describedby="dms-table-scroll-hint">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>验证维度</th>
+                        <th>优化前 / 基线</th>
+                        <th>优化后 / 当前实现</th>
+                        <th>工程保障与口径说明</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="row-highlight">
+                        <td>30 FPS 视频回放延迟（P95）</td>
+                        <td class="num">235 ms</td>
+                        <td class="num">94 ms</td>
+                        <td>人脸高频（30 Hz）与手部/YOLO 低频分频调度，统计采集至 <code>poll_result</code> 取数延迟</td>
+                      </tr>
+                      <tr>
+                        <td>状态时效边界</td>
+                        <td>旧框与新帧错位风险</td>
+                        <td class="num">缓存 ≤ 300 ms / 失效 500 ms</td>
+                        <td>低频框仅在对应推理帧绘制，超时清屏置未知，断流恢复自动重置状态机计时</td>
+                      </tr>
+                      <tr>
+                        <td>历史回放与录像</td>
+                        <td>变帧率直写导致时间失真</td>
+                        <td>定帧率重采样 + 3 秒前情缓存</td>
+                        <td>超过 500 ms 断流自动切分录像段；回放按时间戳匹配历史采样，不重新推理</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="scope-note">
+                  验证工具：<code>tools/check_pipeline.py</code>（含 <code>--gui</code> 真实 Qt 帧对齐验证）与 <code>tools/benchmark_pipeline.py</code>（逐帧 vs 分频同源视频对照）。
+                </p>
+              </div>
+
+              <div id="dms-panel-files" class="tab-panel" role="tabpanel" aria-labelledby="dms-tab-files" hidden>
+                <div class="file-list">
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/app/pipeline.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/app/pipeline.py</span>
+                    <span class="file-desc">多线程采集/分析管线、分频调度、参数快照应用与安全停机</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/perception/headpose.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/perception/headpose.py</span>
+                    <span class="file-desc">面部变换矩阵姿态提取与 solvePnP + LM 精细化回退</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/perception/eyes.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/perception/eyes.py</span>
+                    <span class="file-desc">个人睁眼基线校准、迟滞闭眼阈值与眼部状态判断</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/behavior/fsm.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/behavior/fsm.py</span>
+                    <span class="file-desc">基于有效证据与持续时间的行为状态机与事件生成</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/storage/statistics.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/storage/statistics.py</span>
+                    <span class="file-desc">SQL LAG 窗口有效时长加权 PERCLOS 与重叠异常区间并集</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/dms-driver-monitoring/blob/main/dms/storage/recorder.py" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">dms/storage/recorder.py</span>
+                    <span class="file-desc">3 秒事发前情缓冲、采集时间重采样与断流分段录像</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
     <!-- Section 3: Cross-Project Engineering Thread -->
-    <section id="engineering" class="section">
+    <section id="engineering" class="section" tabindex="-1">
       <div class="section-head">
         <h2 class="section-title">
           <strong>工程主线</strong>
@@ -717,7 +812,8 @@
         </h2>
       </div>
       <div class="synthesis-card">
-        <div class="table-scroll" style="border: none; border-radius: 0;">
+        <p id="engineering-table-hint" class="scroll-hint" hidden>左右滑动查看完整表格</p>
+        <div class="table-scroll" role="region" aria-label="项目工程对照表" aria-describedby="engineering-table-hint">
           <table class="data-table">
             <thead>
               <tr>
@@ -759,7 +855,7 @@
     </section>
 
     <!-- Section 4: Education & Research -->
-    <section id="education" class="section">
+    <section id="education" class="section" tabindex="-1">
       <div class="section-head">
         <h2 class="section-title">
           <strong>教育与科研</strong>
@@ -807,7 +903,7 @@
     </section>
 
     <!-- Section 5: Skills -->
-    <section id="skills" class="section">
+    <section id="skills" class="section" tabindex="-1">
       <div class="section-head">
         <h2 class="section-title">
           <strong>专业技能</strong>
@@ -837,7 +933,7 @@
         <a href="mailto:zhuoliang_lz@163.com" class="mono">zhuoliang_lz@163.com</a>
         <span>·</span>
         <a href="https://github.com/zhuoliang348-hue" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <span>·</span>
+        <span class="back-to-top-separator" aria-hidden="true">·</span>
         <a href="#top">返回顶部 ↑</a>
       </div>
     </footer>
