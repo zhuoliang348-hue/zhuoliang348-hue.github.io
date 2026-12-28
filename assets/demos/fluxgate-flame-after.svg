@@ -1,0 +1,1432 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 922" width="1600" height="922">
+<style>text{font:12px monospace;fill:#162031}g:hover rect{fill:#83e7d5}</style>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="30" y="35" style="font:bold 24px sans-serif">FluxGate / After · CPU</text>
+<text x="30" y="61">JSON + SSE  |  3,300 ms sampled  |  Width = share of CPU samples  |  Read bottom up  |  Hover for full names</text>
+<g><title>all stacks | 3300 ms (100.00%)</title><rect x="30.00" y="872" width="1539.40" height="19" rx="1" fill="#cbd5e1"/>
+<text x="34.00" y="886">all stacks</text>
+</g>
+<g><title>net/http.(*Transport).startDialConnForLocked.func1 | 70 ms (2.12%)</title><rect x="30.00" y="852" width="32.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).dialConnFor | 70 ms (2.12%)</title><rect x="30.00" y="832" width="32.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).dialConn | 70 ms (2.12%)</title><rect x="30.00" y="812" width="32.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).dial | 70 ms (2.12%)</title><rect x="30.00" y="792" width="32.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>net.(*Dialer).DialContext | 70 ms (2.12%)</title><rect x="30.00" y="772" width="32.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net.(*Resolver).resolveAddrList | 10 ms (0.30%)</title><rect x="30.00" y="752" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>net.(*Resolver).internetAddrList | 10 ms (0.30%)</title><rect x="30.00" y="732" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>net.(*Resolver).lookupIPAddr | 10 ms (0.30%)</title><rect x="30.00" y="712" width="4.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>net/netip.ParseAddr | 10 ms (0.30%)</title><rect x="30.00" y="692" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.newstack | 10 ms (0.30%)</title><rect x="30.00" y="672" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>runtime.copystack | 10 ms (0.30%)</title><rect x="30.00" y="652" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>runtime.(*unwinder).next | 10 ms (0.30%)</title><rect x="30.00" y="632" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.(*unwinder).resolveInternal | 10 ms (0.30%)</title><rect x="30.00" y="612" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>net.(*sysDialer).dialParallel | 60 ms (1.82%)</title><rect x="34.67" y="752" width="27.40" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net.(*sysDialer).dialSerial | 60 ms (1.82%)</title><rect x="34.67" y="732" width="27.40" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>net.(*sysDialer).dialSingle | 60 ms (1.82%)</title><rect x="34.67" y="712" width="27.40" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>net.(*sysDialer).dialTCP | 60 ms (1.82%)</title><rect x="34.67" y="692" width="27.40" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net.(*sysDialer).doDialTCP (inline) | 60 ms (1.82%)</title><rect x="34.67" y="672" width="27.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net.(*sysDialer).doDialTCPProto | 60 ms (1.82%)</title><rect x="34.67" y="652" width="27.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>net.internetSocket | 60 ms (1.82%)</title><rect x="34.67" y="632" width="27.40" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>net.socket | 60 ms (1.82%)</title><rect x="34.67" y="612" width="27.40" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).dial | 60 ms (1.82%)</title><rect x="34.67" y="592" width="27.40" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).connect | 60 ms (1.82%)</title><rect x="34.67" y="572" width="27.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).ConnectEx | 10 ms (0.30%)</title><rect x="34.67" y="552" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 10 ms (0.30%)</title><rect x="34.67" y="532" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).ConnectEx.func1 | 10 ms (0.30%)</title><rect x="34.67" y="512" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.ConnectEx | 10 ms (0.30%)</title><rect x="34.67" y="492" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>syscall.connectEx | 10 ms (0.30%)</title><rect x="34.67" y="472" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>syscall.Syscall9 | 10 ms (0.30%)</title><rect x="34.67" y="452" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 10 ms (0.30%)</title><rect x="34.67" y="432" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 10 ms (0.30%)</title><rect x="34.67" y="412" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>syscall.Bind | 50 ms (1.52%)</title><rect x="39.33" y="552" width="22.73" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>syscall.bind | 50 ms (1.52%)</title><rect x="39.33" y="532" width="22.73" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 50 ms (1.52%)</title><rect x="39.33" y="512" width="22.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 50 ms (1.52%)</title><rect x="39.33" y="492" width="22.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 50 ms (1.52%)</title><rect x="39.33" y="472" width="22.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*conn).serve | 1870 ms (56.67%)</title><rect x="62.67" y="852" width="872.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+<text x="66.67" y="866">net/http.(*conn).serve</text>
+</g>
+<g><title>bufio.(*Reader).Peek | 20 ms (0.61%)</title><rect x="62.67" y="832" width="8.73" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).fill | 20 ms (0.61%)</title><rect x="62.67" y="812" width="8.73" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>net/http.(*connReader).Read | 20 ms (0.61%)</title><rect x="62.67" y="792" width="8.73" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Read | 20 ms (0.61%)</title><rect x="62.67" y="772" width="8.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Read | 20 ms (0.61%)</title><rect x="62.67" y="752" width="8.73" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read | 20 ms (0.61%)</title><rect x="62.67" y="732" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 20 ms (0.61%)</title><rect x="62.67" y="712" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read.func2 | 20 ms (0.61%)</title><rect x="62.67" y="692" width="8.73" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>syscall.WSARecv | 20 ms (0.61%)</title><rect x="62.67" y="672" width="8.73" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 20 ms (0.61%)</title><rect x="62.67" y="652" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 20 ms (0.61%)</title><rect x="62.67" y="632" width="8.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 20 ms (0.61%)</title><rect x="62.67" y="612" width="8.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>context.WithCancel.func1 | 10 ms (0.30%)</title><rect x="72.00" y="832" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>context.(*cancelCtx).cancel | 10 ms (0.30%)</title><rect x="72.00" y="812" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.mapIterStart | 10 ms (0.30%)</title><rect x="72.00" y="792" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net/http.(*conn).readRequest | 50 ms (1.52%)</title><rect x="76.67" y="832" width="22.73" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>net/http.newBufioWriterSize | 10 ms (0.30%)</title><rect x="76.67" y="812" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>bufio.(*Writer).Reset (inline) | 10 ms (0.30%)</title><rect x="76.67" y="792" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>net/http.readRequestLimit | 40 ms (1.21%)</title><rect x="81.33" y="812" width="18.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net/http.putTextprotoReader | 10 ms (0.30%)</title><rect x="81.33" y="792" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>sync.(*Pool).Put | 10 ms (0.30%)</title><rect x="81.33" y="772" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>net/textproto.readMIMEHeader | 30 ms (0.91%)</title><rect x="86.00" y="792" width="13.40" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>runtime.makemap | 10 ms (0.30%)</title><rect x="86.00" y="772" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.NewMap | 10 ms (0.30%)</title><rect x="86.00" y="752" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.rand | 10 ms (0.30%)</title><rect x="86.00" y="732" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>runtime.rand | 10 ms (0.30%)</title><rect x="86.00" y="712" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>internal/chacha8rand.(*State).Refill | 10 ms (0.30%)</title><rect x="86.00" y="692" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>internal/chacha8rand.block | 10 ms (0.30%)</title><rect x="86.00" y="672" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>runtime.slicebytetostring | 10 ms (0.30%)</title><rect x="90.67" y="772" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgc | 10 ms (0.30%)</title><rect x="90.67" y="752" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgcSmallNoScanSC2 | 10 ms (0.30%)</title><rect x="90.67" y="732" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>net/http.(*response).finishRequest | 410 ms (12.42%)</title><rect x="100.00" y="832" width="190.73" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+<text x="104.00" y="846">…response).finishRequest</text>
+</g>
+<g><title>bufio.(*Writer).Flush | 410 ms (12.42%)</title><rect x="100.00" y="812" width="190.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="104.00" y="826">bufio.(*Writer).Flush</text>
+</g>
+<g><title>net/http.(*chunkWriter).Write | 20 ms (0.61%)</title><rect x="100.00" y="792" width="8.73" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).writeHeader | 20 ms (0.61%)</title><rect x="100.00" y="772" width="8.73" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>net/http.Header.WriteSubset (inline) | 10 ms (0.30%)</title><rect x="100.00" y="752" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net/http.Header.writeSubset | 10 ms (0.30%)</title><rect x="100.00" y="732" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.Header.sortedKeyValues | 10 ms (0.30%)</title><rect x="100.00" y="712" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>slices.SortFunc[go.shape.[]net/http.keyValues,go.shape.struct { net/http.key string; net/http.values []string }] (inline) | 10 ms (0.30%)</title><rect x="100.00" y="692" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>slices.pdqsortCmpFunc[go.shape.struct { net/http.key string; net/http.values []string }] | 10 ms (0.30%)</title><rect x="100.00" y="672" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>slices.insertionSortCmpFunc[go.shape.struct { net/http.key string; net/http.values []string }] (inline) | 10 ms (0.30%)</title><rect x="100.00" y="652" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>net/http.Header.sortedKeyValues.func1 | 10 ms (0.30%)</title><rect x="100.00" y="632" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>strings.Compare (inline) | 10 ms (0.30%)</title><rect x="100.00" y="612" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>internal/bytealg.CompareString (inline) | 10 ms (0.30%)</title><rect x="100.00" y="592" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>cmpbody | 10 ms (0.30%)</title><rect x="100.00" y="572" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>time.Time.AppendFormat | 10 ms (0.30%)</title><rect x="104.67" y="752" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>time.Time.appendFormat | 10 ms (0.30%)</title><rect x="104.67" y="732" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>time.nextStdChunk | 10 ms (0.30%)</title><rect x="104.67" y="712" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>net/http.checkConnErrorWriter.Write | 390 ms (11.82%)</title><rect x="109.33" y="792" width="181.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="113.33" y="806">…ConnErrorWriter.Write</text>
+</g>
+<g><title>net.(*conn).Write | 390 ms (11.82%)</title><rect x="109.33" y="772" width="181.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+<text x="113.33" y="786">net.(*conn).Write</text>
+</g>
+<g><title>net.(*netFD).Write | 390 ms (11.82%)</title><rect x="109.33" y="752" width="181.40" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+<text x="113.33" y="766">net.(*netFD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).Write | 390 ms (11.82%)</title><rect x="109.33" y="732" width="181.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="113.33" y="746">…rnal/poll.(*FD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).execIO | 390 ms (11.82%)</title><rect x="109.33" y="712" width="181.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="113.33" y="726">…nal/poll.(*FD).execIO</text>
+</g>
+<g><title>internal/poll.(*FD).Write.func2 | 370 ms (11.21%)</title><rect x="109.33" y="692" width="172.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="113.33" y="706">…ll.(*FD).Write.func2</text>
+</g>
+<g><title>syscall.WSASend | 360 ms (10.91%)</title><rect x="109.33" y="672" width="167.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="113.33" y="686">syscall.WSASend</text>
+</g>
+<g><title>syscall.SyscallN | 360 ms (10.91%)</title><rect x="109.33" y="652" width="167.40" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+<text x="113.33" y="666">syscall.SyscallN</text>
+</g>
+<g><title>syscall.syscalln | 360 ms (10.91%)</title><rect x="109.33" y="632" width="167.40" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="113.33" y="646">syscall.syscalln</text>
+</g>
+<g><title>runtime.cgocall | 360 ms (10.91%)</title><rect x="109.33" y="612" width="167.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+<text x="113.33" y="626">runtime.cgocall</text>
+</g>
+<g><title>internal/poll.(*pollDesc).prepare | 10 ms (0.30%)</title><rect x="282.00" y="692" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>internal/poll.runtime_pollReset | 10 ms (0.30%)</title><rect x="282.00" y="672" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.netpollcheckerr (inline) | 10 ms (0.30%)</title><rect x="282.00" y="652" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>net/http.serverHandler.ServeHTTP | 1380 ms (41.82%)</title><rect x="291.33" y="832" width="643.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="295.33" y="846">net/http.serverHandler.ServeHTTP</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).ServeHTTP | 910 ms (27.58%)</title><rect x="291.33" y="812" width="424.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="295.33" y="826">proxy.(*Server).ServeHTTP</text>
+</g>
+<g><title>net/http.HandlerFunc.ServeHTTP | 910 ms (27.58%)</title><rect x="291.33" y="792" width="424.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="295.33" y="806">net/http.HandlerFunc.ServeHTTP</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.RequestIDMiddleware.func1 | 910 ms (27.58%)</title><rect x="291.33" y="772" width="424.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+<text x="295.33" y="786">observability.RequestIDMiddleware.func1</text>
+</g>
+<g><title>net/http.HandlerFunc.ServeHTTP | 910 ms (27.58%)</title><rect x="291.33" y="752" width="424.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="295.33" y="766">net/http.HandlerFunc.ServeHTTP</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.(*Registry).AccessLog.func1 | 910 ms (27.58%)</title><rect x="291.33" y="732" width="424.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+<text x="295.33" y="746">observability.(*Registry).AccessLog.func1</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.(*Registry).observe | 30 ms (0.91%)</title><rect x="291.33" y="712" width="13.40" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.(*Registry).model (inline) | 10 ms (0.30%)</title><rect x="291.33" y="692" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess1_faststr | 10 ms (0.30%)</title><rect x="291.33" y="672" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess2_faststr | 10 ms (0.30%)</title><rect x="291.33" y="652" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.(*Map).getWithoutKeySmallFastStr | 10 ms (0.30%)</title><rect x="291.33" y="632" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>github.com/prometheus/client_golang/prometheus.(*CounterVec).WithLabelValues | 10 ms (0.30%)</title><rect x="296.00" y="692" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>github.com/prometheus/client_golang/prometheus.(*CounterVec).GetMetricWithLabelValues (inline) | 10 ms (0.30%)</title><rect x="296.00" y="672" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>github.com/prometheus/client_golang/prometheus.(*MetricVec).GetMetricWithLabelValues | 10 ms (0.30%)</title><rect x="296.00" y="652" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>github.com/prometheus/client_golang/prometheus.(*MetricVec).hashLabelValues | 10 ms (0.30%)</title><rect x="296.00" y="632" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>github.com/prometheus/client_golang/prometheus.hashAdd | 10 ms (0.30%)</title><rect x="296.00" y="612" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>strings.ToLower | 10 ms (0.30%)</title><rect x="300.67" y="692" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>strings.(*Builder).WriteByte (inline) | 10 ms (0.30%)</title><rect x="300.67" y="672" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>strings.(*Builder).copyCheck (inline) | 10 ms (0.30%)</title><rect x="300.67" y="652" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>net/http.HandlerFunc.ServeHTTP | 880 ms (26.67%)</title><rect x="305.33" y="712" width="410.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="309.33" y="726">net/http.HandlerFunc.ServeHTTP</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.PanicRecovery.func1 | 880 ms (26.67%)</title><rect x="305.33" y="692" width="410.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+<text x="309.33" y="706">observability.PanicRecovery.func1</text>
+</g>
+<g><title>net/http.(*ServeMux).ServeHTTP | 880 ms (26.67%)</title><rect x="305.33" y="672" width="410.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="309.33" y="686">net/http.(*ServeMux).ServeHTTP</text>
+</g>
+<g><title>net/http.HandlerFunc.ServeHTTP | 870 ms (26.36%)</title><rect x="305.33" y="652" width="405.40" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="309.33" y="666">net/http.HandlerFunc.ServeHTTP</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).chat | 870 ms (26.36%)</title><rect x="305.33" y="632" width="405.40" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+<text x="309.33" y="646">proxy.(*Server).chat</text>
+</g>
+<g><title>encoding/json/v2.Unmarshal | 10 ms (0.30%)</title><rect x="305.33" y="612" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.unmarshalDecode | 10 ms (0.30%)</title><rect x="305.33" y="592" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func3 | 10 ms (0.30%)</title><rect x="305.33" y="572" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeBoolArshaler.func2 | 10 ms (0.30%)</title><rect x="305.33" y="552" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/httpapi.WriteJSON | 40 ms (1.21%)</title><rect x="310.00" y="612" width="18.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.Marshal | 40 ms (1.21%)</title><rect x="310.00" y="592" width="18.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>bytes.Clone (inline) | 20 ms (0.61%)</title><rect x="310.00" y="572" width="8.73" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>runtime.growslice | 20 ms (0.61%)</title><rect x="310.00" y="552" width="8.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgc | 20 ms (0.61%)</title><rect x="310.00" y="532" width="8.73" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgcSmallNoscan | 20 ms (0.61%)</title><rect x="310.00" y="512" width="8.73" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>runtime.nextFreeFast (inline) | 20 ms (0.61%)</title><rect x="310.00" y="492" width="8.73" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.export.GetBufferedEncoder (inline) | 10 ms (0.30%)</title><rect x="319.33" y="572" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.getBufferedEncoder | 10 ms (0.30%)</title><rect x="319.33" y="552" width="4.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>sync.(*Pool).Get | 10 ms (0.30%)</title><rect x="319.33" y="532" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.marshalEncode | 10 ms (0.30%)</title><rect x="324.00" y="572" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func2 | 10 ms (0.30%)</title><rect x="324.00" y="552" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makePointerArshaler.func2 | 10 ms (0.30%)</title><rect x="324.00" y="532" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func2 | 10 ms (0.30%)</title><rect x="324.00" y="512" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeIntArshaler.func1 | 10 ms (0.30%)</title><rect x="324.00" y="492" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>strconv.AppendInt (inline) | 10 ms (0.30%)</title><rect x="324.00" y="472" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>internal/strconv.AppendInt | 10 ms (0.30%)</title><rect x="324.00" y="452" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>internal/strconv.AppendUint | 10 ms (0.30%)</title><rect x="324.00" y="432" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>runtime.memmove | 10 ms (0.30%)</title><rect x="324.00" y="412" width="4.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).attempts | 760 ms (23.03%)</title><rect x="328.67" y="612" width="354.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+<text x="332.67" y="626">proxy.(*Server).attempts</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/router.(*Router).Attempts | 760 ms (23.03%)</title><rect x="328.67" y="592" width="354.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+<text x="332.67" y="606">router.(*Router).Attempts</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).attempts.func1 | 750 ms (22.73%)</title><rect x="328.67" y="572" width="349.40" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+<text x="332.67" y="586">proxy.(*Server).attempts.func1</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).chat.func1 | 750 ms (22.73%)</title><rect x="328.67" y="552" width="349.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="332.67" y="566">proxy.(*Server).chat.func1</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).forwardStream | 750 ms (22.73%)</title><rect x="328.67" y="532" width="349.40" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+<text x="332.67" y="546">proxy.(*Server).forwardStream</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*Client).ChatCompletionStream | 20 ms (0.61%)</title><rect x="328.67" y="512" width="8.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*Client).send | 20 ms (0.61%)</title><rect x="328.67" y="492" width="8.73" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.Marshal | 10 ms (0.30%)</title><rect x="328.67" y="472" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.marshalEncode | 10 ms (0.30%)</title><rect x="328.67" y="452" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func2 | 10 ms (0.30%)</title><rect x="328.67" y="432" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeSliceArshaler.func2 | 10 ms (0.30%)</title><rect x="328.67" y="412" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>go.opentelemetry.io/otel/propagation.TraceContext.Inject | 10 ms (0.30%)</title><rect x="333.33" y="472" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>go.opentelemetry.io/otel/trace.SpanContextFromContext | 10 ms (0.30%)</title><rect x="333.33" y="452" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>go.opentelemetry.io/otel/trace.SpanFromContext | 10 ms (0.30%)</title><rect x="333.33" y="432" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*streamReader).Recv | 60 ms (1.82%)</title><rect x="338.00" y="512" width="27.40" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>bytes.CutPrefix (inline) | 10 ms (0.30%)</title><rect x="338.00" y="492" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>bytes.HasPrefix (inline) | 10 ms (0.30%)</title><rect x="338.00" y="472" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>bytes.Equal (inline) | 10 ms (0.30%)</title><rect x="338.00" y="452" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.memequal | 10 ms (0.30%)</title><rect x="338.00" y="432" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.Unmarshal | 30 ms (0.91%)</title><rect x="342.67" y="492" width="13.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.unmarshalDecode | 30 ms (0.91%)</title><rect x="342.67" y="472" width="13.40" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makePointerArshaler.func3 | 30 ms (0.91%)</title><rect x="342.67" y="452" width="13.40" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func3 | 30 ms (0.91%)</title><rect x="342.67" y="432" width="13.40" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeSliceArshaler.func3 | 10 ms (0.30%)</title><rect x="342.67" y="412" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeMethodArshaler.func6 | 10 ms (0.30%)</title><rect x="342.67" y="392" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*Decoder).ReadValue (inline) | 10 ms (0.30%)</title><rect x="342.67" y="372" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).ReadValue | 10 ms (0.30%)</title><rect x="342.67" y="352" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).consumeValue | 10 ms (0.30%)</title><rect x="342.67" y="332" width="4.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).consumeObject | 10 ms (0.30%)</title><rect x="342.67" y="312" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*objectNamespace).insertQuoted (inline) | 10 ms (0.30%)</title><rect x="342.67" y="292" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*objectNamespace).insert | 10 ms (0.30%)</title><rect x="342.67" y="272" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStringArshaler.func2 | 20 ms (0.61%)</title><rect x="347.33" y="412" width="8.73" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).ReadValue | 20 ms (0.61%)</title><rect x="347.33" y="392" width="8.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).consumeValue | 10 ms (0.30%)</title><rect x="347.33" y="372" width="4.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>encoding/json/internal/jsonwire.ConsumeSimpleString (inline) | 10 ms (0.30%)</title><rect x="347.33" y="352" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*streamReader).Recv.func1 | 10 ms (0.30%)</title><rect x="356.67" y="492" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>context.AfterFunc.func1 | 10 ms (0.30%)</title><rect x="356.67" y="472" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>context.(*afterFuncCtx).cancel | 10 ms (0.30%)</title><rect x="356.67" y="452" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>context.(*cancelCtx).cancel | 10 ms (0.30%)</title><rect x="356.67" y="432" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>sync/atomic.(*Value).Store | 10 ms (0.30%)</title><rect x="356.67" y="412" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>sync/atomic.StorePointer | 10 ms (0.30%)</title><rect x="356.67" y="392" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.readLine | 10 ms (0.30%)</title><rect x="361.33" y="492" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).ReadSlice | 10 ms (0.30%)</title><rect x="361.33" y="472" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).fill | 10 ms (0.30%)</title><rect x="361.33" y="452" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>net/http.(*bodyEOFSignal).Read | 10 ms (0.30%)</title><rect x="361.33" y="432" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net/http.(*body).Read | 10 ms (0.30%)</title><rect x="361.33" y="412" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.(*body).readLocked | 10 ms (0.30%)</title><rect x="361.33" y="392" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net/http/internal.(*chunkedReader).Read | 10 ms (0.30%)</title><rect x="361.33" y="372" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>net/http/internal.(*chunkedReader).beginChunk | 10 ms (0.30%)</title><rect x="361.33" y="352" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>net/http/internal.readChunkLine | 10 ms (0.30%)</title><rect x="361.33" y="332" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).ReadSlice | 10 ms (0.30%)</title><rect x="361.33" y="312" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).fill | 10 ms (0.30%)</title><rect x="361.33" y="292" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).Read | 10 ms (0.30%)</title><rect x="361.33" y="272" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Read | 10 ms (0.30%)</title><rect x="361.33" y="252" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Read | 10 ms (0.30%)</title><rect x="361.33" y="232" width="4.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read | 10 ms (0.30%)</title><rect x="361.33" y="212" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 10 ms (0.30%)</title><rect x="361.33" y="192" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read.func2 | 10 ms (0.30%)</title><rect x="361.33" y="172" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>syscall.WSARecv | 10 ms (0.30%)</title><rect x="361.33" y="152" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 10 ms (0.30%)</title><rect x="361.33" y="132" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 10 ms (0.30%)</title><rect x="361.33" y="112" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 10 ms (0.30%)</title><rect x="361.33" y="92" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.Upstream | 10 ms (0.30%)</title><rect x="366.00" y="512" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).forwardStream.func3 | 10 ms (0.30%)</title><rect x="370.67" y="512" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/router.(*Lease).Finish | 10 ms (0.30%)</title><rect x="370.67" y="492" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.writeEvent | 640 ms (19.39%)</title><rect x="375.33" y="512" width="298.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="379.33" y="526">proxy.writeEvent</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.encodeEvent | 640 ms (19.39%)</title><rect x="375.33" y="492" width="298.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+<text x="379.33" y="506">proxy.encodeEvent</text>
+</g>
+<g><title>encoding/json/v2.MarshalWrite | 10 ms (0.30%)</title><rect x="375.33" y="472" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.marshalEncode | 10 ms (0.30%)</title><rect x="375.33" y="452" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func2 | 10 ms (0.30%)</title><rect x="375.33" y="432" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStringArshaler.func1 | 10 ms (0.30%)</title><rect x="375.33" y="412" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).NeedFlush | 10 ms (0.30%)</title><rect x="375.33" y="392" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>net/http.(*ResponseController).Flush | 620 ms (18.79%)</title><rect x="380.00" y="472" width="288.73" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+<text x="384.00" y="486">net/http.(*ResponseController).Flush</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.(*recorder).FlushError | 620 ms (18.79%)</title><rect x="380.00" y="452" width="288.73" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+<text x="384.00" y="466">observability.(*recorder).FlushError</text>
+</g>
+<g><title>net/http.(*ResponseController).Flush | 620 ms (18.79%)</title><rect x="380.00" y="432" width="288.73" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+<text x="384.00" y="446">net/http.(*ResponseController).Flush</text>
+</g>
+<g><title>net/http.(*response).FlushError | 620 ms (18.79%)</title><rect x="380.00" y="412" width="288.73" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="384.00" y="426">net/http.(*response).FlushError</text>
+</g>
+<g><title>bufio.(*Writer).Flush | 20 ms (0.61%)</title><rect x="380.00" y="392" width="8.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).Write | 20 ms (0.61%)</title><rect x="380.00" y="372" width="8.73" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).writeHeader | 10 ms (0.30%)</title><rect x="380.00" y="352" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>net/http.Header.WriteSubset (inline) | 10 ms (0.30%)</title><rect x="380.00" y="332" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net/http.Header.writeSubset | 10 ms (0.30%)</title><rect x="380.00" y="312" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.Header.sortedKeyValues | 10 ms (0.30%)</title><rect x="380.00" y="292" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>slices.SortFunc[go.shape.[]net/http.keyValues,go.shape.struct { net/http.key string; net/http.values []string }] (inline) | 10 ms (0.30%)</title><rect x="380.00" y="272" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>slices.pdqsortCmpFunc[go.shape.struct { net/http.key string; net/http.values []string }] | 10 ms (0.30%)</title><rect x="380.00" y="252" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>slices.insertionSortCmpFunc[go.shape.struct { net/http.key string; net/http.values []string }] (inline) | 10 ms (0.30%)</title><rect x="380.00" y="232" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).flush | 600 ms (18.18%)</title><rect x="389.33" y="392" width="279.40" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+<text x="393.33" y="406">net/http.(*chunkWriter).flush</text>
+</g>
+<g><title>bufio.(*Writer).Flush | 600 ms (18.18%)</title><rect x="389.33" y="372" width="279.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="393.33" y="386">bufio.(*Writer).Flush</text>
+</g>
+<g><title>net/http.checkConnErrorWriter.Write | 600 ms (18.18%)</title><rect x="389.33" y="352" width="279.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="393.33" y="366">net/http.checkConnErrorWriter.Write</text>
+</g>
+<g><title>net.(*conn).Write | 600 ms (18.18%)</title><rect x="389.33" y="332" width="279.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+<text x="393.33" y="346">net.(*conn).Write</text>
+</g>
+<g><title>net.(*netFD).Write | 600 ms (18.18%)</title><rect x="389.33" y="312" width="279.40" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+<text x="393.33" y="326">net.(*netFD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).Write | 600 ms (18.18%)</title><rect x="389.33" y="292" width="279.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="393.33" y="306">internal/poll.(*FD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).execIO | 600 ms (18.18%)</title><rect x="389.33" y="272" width="279.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="393.33" y="286">internal/poll.(*FD).execIO</text>
+</g>
+<g><title>internal/poll.(*FD).Write.func2 | 560 ms (16.97%)</title><rect x="389.33" y="252" width="260.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="393.33" y="266">internal/poll.(*FD).Write.func2</text>
+</g>
+<g><title>syscall.WSASend | 560 ms (16.97%)</title><rect x="389.33" y="232" width="260.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="393.33" y="246">syscall.WSASend</text>
+</g>
+<g><title>syscall.SyscallN | 560 ms (16.97%)</title><rect x="389.33" y="212" width="260.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+<text x="393.33" y="226">syscall.SyscallN</text>
+</g>
+<g><title>syscall.syscalln | 560 ms (16.97%)</title><rect x="389.33" y="192" width="260.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="393.33" y="206">syscall.syscalln</text>
+</g>
+<g><title>runtime.cgocall | 560 ms (16.97%)</title><rect x="389.33" y="172" width="260.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+<text x="393.33" y="186">runtime.cgocall</text>
+</g>
+<g><title>runtime.(*Pinner).Pin | 20 ms (0.61%)</title><rect x="650.67" y="252" width="8.73" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.pinnerGetPtr | 20 ms (0.61%)</title><rect x="650.67" y="232" width="8.73" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>runtime.inUserArenaChunk | 10 ms (0.30%)</title><rect x="650.67" y="212" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>runtime.(*Pinner).Unpin | 20 ms (0.61%)</title><rect x="660.00" y="252" width="8.73" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>runtime.(*pinner).unpin | 10 ms (0.30%)</title><rect x="660.00" y="232" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>sync.OnceFunc.func1 | 10 ms (0.30%)</title><rect x="674.00" y="512" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>sync.(*Once).Do | 10 ms (0.30%)</title><rect x="674.00" y="492" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>sync.(*Once).doSlow | 10 ms (0.30%)</title><rect x="674.00" y="472" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>sync.OnceFunc.func1.1 | 10 ms (0.30%)</title><rect x="674.00" y="452" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).forwardStream.func2 | 10 ms (0.30%)</title><rect x="674.00" y="432" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*streamReader).Close | 10 ms (0.30%)</title><rect x="674.00" y="412" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/proxy.(*Server).complete | 60 ms (1.82%)</title><rect x="683.33" y="612" width="27.40" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/router.(*Router).Complete | 60 ms (1.82%)</title><rect x="683.33" y="592" width="27.40" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/router.(*Router).Attempts | 60 ms (1.82%)</title><rect x="683.33" y="572" width="27.40" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/router.(*Router).Complete.func1 | 60 ms (1.82%)</title><rect x="683.33" y="552" width="27.40" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*Client).ChatCompletion | 50 ms (1.52%)</title><rect x="683.33" y="532" width="22.73" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.UnmarshalRead | 20 ms (0.61%)</title><rect x="683.33" y="512" width="8.73" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.unmarshalDecode | 20 ms (0.61%)</title><rect x="683.33" y="492" width="8.73" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makePointerArshaler.func3 | 20 ms (0.61%)</title><rect x="683.33" y="472" width="8.73" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func3 | 20 ms (0.61%)</title><rect x="683.33" y="452" width="8.73" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makePointerArshaler.func3 | 10 ms (0.30%)</title><rect x="683.33" y="432" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func3 | 10 ms (0.30%)</title><rect x="683.33" y="412" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeIntArshaler.func2 | 10 ms (0.30%)</title><rect x="683.33" y="392" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>reflect.Value.SetInt | 10 ms (0.30%)</title><rect x="683.33" y="372" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess1_faststr | 10 ms (0.30%)</title><rect x="688.00" y="432" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess2_faststr | 10 ms (0.30%)</title><rect x="688.00" y="412" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/adapter/openai.(*Client).send | 30 ms (0.91%)</title><rect x="692.67" y="512" width="13.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).Do (inline) | 20 ms (0.61%)</title><rect x="692.67" y="492" width="8.73" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).do | 20 ms (0.61%)</title><rect x="692.67" y="472" width="8.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).send | 20 ms (0.61%)</title><rect x="692.67" y="452" width="8.73" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>net/http.send | 20 ms (0.61%)</title><rect x="692.67" y="432" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).RoundTrip | 20 ms (0.61%)</title><rect x="692.67" y="412" width="8.73" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).roundTrip | 20 ms (0.61%)</title><rect x="692.67" y="392" width="8.73" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>context.WithCancelCause | 20 ms (0.61%)</title><rect x="692.67" y="372" width="8.73" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>context.withCancel (inline) | 20 ms (0.61%)</title><rect x="692.67" y="352" width="8.73" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>context.(*cancelCtx).propagateCancel | 20 ms (0.61%)</title><rect x="692.67" y="332" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>runtime.mapassign | 20 ms (0.61%)</title><rect x="692.67" y="312" width="8.73" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.(*Map).growToSmall | 10 ms (0.30%)</title><rect x="692.67" y="292" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.newGroups (inline) | 10 ms (0.30%)</title><rect x="692.67" y="272" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.newarray | 10 ms (0.30%)</title><rect x="692.67" y="252" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>runtime.newarray | 10 ms (0.30%)</title><rect x="692.67" y="232" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgc | 10 ms (0.30%)</title><rect x="692.67" y="212" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgcSmallScanNoHeader | 10 ms (0.30%)</title><rect x="692.67" y="192" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.(*mcache).nextFree | 10 ms (0.30%)</title><rect x="692.67" y="172" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.(*mcache).refill | 10 ms (0.30%)</title><rect x="692.67" y="152" width="4.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>runtime.(*gcControllerState).update | 10 ms (0.30%)</title><rect x="692.67" y="132" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.interhash | 10 ms (0.30%)</title><rect x="697.33" y="292" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>runtime.typehash | 10 ms (0.30%)</title><rect x="697.33" y="272" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>net/http.NewRequestWithContext | 10 ms (0.30%)</title><rect x="702.00" y="492" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>net/url.Parse | 10 ms (0.30%)</title><rect x="702.00" y="472" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net/url.parse | 10 ms (0.30%)</title><rect x="702.00" y="452" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>net/url.parseAuthority | 10 ms (0.30%)</title><rect x="702.00" y="432" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>net/url.parseHost | 10 ms (0.30%)</title><rect x="702.00" y="412" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/observability.Upstream | 10 ms (0.30%)</title><rect x="706.67" y="532" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>net/http.(*ServeMux).ServeHTTP | 470 ms (14.24%)</title><rect x="716.00" y="812" width="218.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="720.00" y="826">…http.(*ServeMux).ServeHTTP</text>
+</g>
+<g><title>net/http.HandlerFunc.ServeHTTP | 470 ms (14.24%)</title><rect x="716.00" y="792" width="218.73" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="720.00" y="806">…http.HandlerFunc.ServeHTTP</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/mockllm.Config.chat | 470 ms (14.24%)</title><rect x="716.00" y="772" width="218.73" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+<text x="720.00" y="786">mockllm.Config.chat</text>
+</g>
+<g><title>encoding/json/v2.UnmarshalRead | 60 ms (1.82%)</title><rect x="716.00" y="752" width="27.40" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.unmarshalDecode | 60 ms (1.82%)</title><rect x="716.00" y="732" width="27.40" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func3 | 60 ms (1.82%)</title><rect x="716.00" y="712" width="27.40" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*Decoder).PeekKind | 10 ms (0.30%)</title><rect x="716.00" y="692" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).PeekKind | 10 ms (0.30%)</title><rect x="716.00" y="672" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*Decoder).ReadToken | 20 ms (0.61%)</title><rect x="720.67" y="692" width="8.73" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).ReadToken | 20 ms (0.61%)</title><rect x="720.67" y="672" width="8.73" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).consumeWhitespace | 20 ms (0.61%)</title><rect x="720.67" y="652" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).fetch | 20 ms (0.61%)</title><rect x="720.67" y="632" width="8.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*objectNameStack).copyQuotedBuffer | 10 ms (0.30%)</title><rect x="720.67" y="612" width="4.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>net/http.(*maxBytesReader).Read | 10 ms (0.30%)</title><rect x="725.33" y="612" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>net/http.(*body).Read | 10 ms (0.30%)</title><rect x="725.33" y="592" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.(*body).readLocked | 10 ms (0.30%)</title><rect x="725.33" y="572" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net/http.(*connReader).startBackgroundRead | 10 ms (0.30%)</title><rect x="725.33" y="552" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>runtime.newproc | 10 ms (0.30%)</title><rect x="725.33" y="532" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.systemstack | 10 ms (0.30%)</title><rect x="725.33" y="512" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>runtime.newproc.func1 | 10 ms (0.30%)</title><rect x="725.33" y="492" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.wakep | 10 ms (0.30%)</title><rect x="725.33" y="472" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.startm | 10 ms (0.30%)</title><rect x="725.33" y="452" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>runtime.mget (inline) | 10 ms (0.30%)</title><rect x="725.33" y="432" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>runtime.(*listHeadManual).pop | 10 ms (0.30%)</title><rect x="725.33" y="412" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makePointerArshaler.func3 | 10 ms (0.30%)</title><rect x="730.00" y="692" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeFloatArshaler.func2 | 10 ms (0.30%)</title><rect x="730.00" y="672" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeSliceArshaler.func3 | 10 ms (0.30%)</title><rect x="734.67" y="692" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func3 | 10 ms (0.30%)</title><rect x="734.67" y="672" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*Decoder).ReadToken | 10 ms (0.30%)</title><rect x="734.67" y="652" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*decoderState).ReadToken | 10 ms (0.30%)</title><rect x="734.67" y="632" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStringArshaler.func2 | 10 ms (0.30%)</title><rect x="739.33" y="692" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeString | 10 ms (0.30%)</title><rect x="739.33" y="672" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/httpapi.WriteJSON | 20 ms (0.61%)</title><rect x="744.00" y="752" width="8.73" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.Marshal | 20 ms (0.61%)</title><rect x="744.00" y="732" width="8.73" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.marshalEncode | 20 ms (0.61%)</title><rect x="744.00" y="712" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func2 | 20 ms (0.61%)</title><rect x="744.00" y="692" width="8.73" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makePointerArshaler.func2 | 10 ms (0.30%)</title><rect x="744.00" y="672" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeSliceArshaler.func2 | 10 ms (0.30%)</title><rect x="748.67" y="672" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*Encoder).WriteToken (inline) | 10 ms (0.30%)</title><rect x="748.67" y="652" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).WriteToken | 10 ms (0.30%)</title><rect x="748.67" y="632" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*stateMachine).pushArray (inline) | 10 ms (0.30%)</title><rect x="748.67" y="612" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>github.com/fluxgate/fluxgate/internal/mockllm.Config.chat.func1 | 330 ms (10.00%)</title><rect x="753.33" y="752" width="153.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+<text x="757.33" y="766">….Config.chat.func1</text>
+</g>
+<g><title>encoding/json/v2.Marshal | 20 ms (0.61%)</title><rect x="753.33" y="732" width="8.73" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.marshalEncode | 20 ms (0.61%)</title><rect x="753.33" y="712" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeStructArshaler.func2 | 20 ms (0.61%)</title><rect x="753.33" y="692" width="8.73" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeSliceArshaler.func2 | 10 ms (0.30%)</title><rect x="753.33" y="672" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>encoding/json/v2.makeMethodArshaler.func3 | 10 ms (0.30%)</title><rect x="753.33" y="652" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*Encoder).WriteValue (inline) | 10 ms (0.30%)</title><rect x="753.33" y="632" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).WriteValue | 10 ms (0.30%)</title><rect x="753.33" y="612" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).reformatValue | 10 ms (0.30%)</title><rect x="753.33" y="592" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).reformatObject | 10 ms (0.30%)</title><rect x="753.33" y="572" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).reformatValue | 10 ms (0.30%)</title><rect x="753.33" y="552" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*encoderState).reformatObject | 10 ms (0.30%)</title><rect x="753.33" y="532" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*objectNamespace).insertQuoted (inline) | 10 ms (0.30%)</title><rect x="753.33" y="512" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>encoding/json/jsontext.(*objectNamespace).insert | 10 ms (0.30%)</title><rect x="753.33" y="492" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>net/http.(*ResponseController).Flush | 300 ms (9.09%)</title><rect x="762.67" y="732" width="139.40" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+<text x="766.67" y="746">…ontroller).Flush</text>
+</g>
+<g><title>net/http.(*response).FlushError | 290 ms (8.79%)</title><rect x="762.67" y="712" width="134.73" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="766.67" y="726">…nse).FlushError</text>
+</g>
+<g><title>bufio.(*Writer).Flush | 20 ms (0.61%)</title><rect x="762.67" y="692" width="8.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).Write | 10 ms (0.30%)</title><rect x="762.67" y="672" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).writeHeader | 10 ms (0.30%)</title><rect x="762.67" y="652" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>net/http.Header.WriteSubset (inline) | 10 ms (0.30%)</title><rect x="762.67" y="632" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net/http.Header.writeSubset | 10 ms (0.30%)</title><rect x="762.67" y="612" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.Header.sortedKeyValues | 10 ms (0.30%)</title><rect x="762.67" y="592" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>slices.SortFunc[go.shape.[]net/http.keyValues,go.shape.struct { net/http.key string; net/http.values []string }] (inline) | 10 ms (0.30%)</title><rect x="762.67" y="572" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>slices.pdqsortCmpFunc[go.shape.struct { net/http.key string; net/http.values []string }] | 10 ms (0.30%)</title><rect x="762.67" y="552" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>slices.insertionSortCmpFunc[go.shape.struct { net/http.key string; net/http.values []string }] (inline) | 10 ms (0.30%)</title><rect x="762.67" y="532" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).flush | 270 ms (8.18%)</title><rect x="772.00" y="692" width="125.40" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+<text x="776.00" y="706">…kWriter).flush</text>
+</g>
+<g><title>bufio.(*Writer).Flush | 270 ms (8.18%)</title><rect x="772.00" y="672" width="125.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="776.00" y="686">…*Writer).Flush</text>
+</g>
+<g><title>net/http.checkConnErrorWriter.Write | 270 ms (8.18%)</title><rect x="772.00" y="652" width="125.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="776.00" y="666">…orWriter.Write</text>
+</g>
+<g><title>net.(*conn).Write | 270 ms (8.18%)</title><rect x="772.00" y="632" width="125.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+<text x="776.00" y="646">….(*conn).Write</text>
+</g>
+<g><title>net.(*netFD).Write | 270 ms (8.18%)</title><rect x="772.00" y="612" width="125.40" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+<text x="776.00" y="626">…(*netFD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).Write | 270 ms (8.18%)</title><rect x="772.00" y="592" width="125.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="776.00" y="606">…ll.(*FD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).execIO | 270 ms (8.18%)</title><rect x="772.00" y="572" width="125.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="776.00" y="586">…l.(*FD).execIO</text>
+</g>
+<g><title>internal/poll.(*FD).Write.func2 | 270 ms (8.18%)</title><rect x="772.00" y="552" width="125.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="776.00" y="566">…D).Write.func2</text>
+</g>
+<g><title>syscall.WSASend | 270 ms (8.18%)</title><rect x="772.00" y="532" width="125.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="776.00" y="546">syscall.WSASend</text>
+</g>
+<g><title>syscall.(*LazyProc).Addr (inline) | 10 ms (0.30%)</title><rect x="772.00" y="512" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>syscall.(*LazyProc).mustFind (inline) | 10 ms (0.30%)</title><rect x="772.00" y="492" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>syscall.(*LazyProc).Find | 10 ms (0.30%)</title><rect x="772.00" y="472" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 260 ms (7.88%)</title><rect x="776.67" y="512" width="120.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+<text x="780.67" y="526">…call.SyscallN</text>
+</g>
+<g><title>syscall.syscalln | 260 ms (7.88%)</title><rect x="776.67" y="492" width="120.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="780.67" y="506">…call.syscalln</text>
+</g>
+<g><title>runtime.cgocall | 260 ms (7.88%)</title><rect x="776.67" y="472" width="120.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+<text x="780.67" y="486">…ntime.cgocall</text>
+</g>
+<g><title>net/http.(*ResponseController).Flush | 60 ms (1.82%)</title><rect x="907.33" y="752" width="27.40" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>net/http.(*response).FlushError | 60 ms (1.82%)</title><rect x="907.33" y="732" width="27.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>net/http.(*chunkWriter).flush | 60 ms (1.82%)</title><rect x="907.33" y="712" width="27.40" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>bufio.(*Writer).Flush | 60 ms (1.82%)</title><rect x="907.33" y="692" width="27.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>net/http.checkConnErrorWriter.Write | 60 ms (1.82%)</title><rect x="907.33" y="672" width="27.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Write | 60 ms (1.82%)</title><rect x="907.33" y="652" width="27.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Write | 60 ms (1.82%)</title><rect x="907.33" y="632" width="27.40" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Write | 60 ms (1.82%)</title><rect x="907.33" y="612" width="27.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 60 ms (1.82%)</title><rect x="907.33" y="592" width="27.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Write.func2 | 60 ms (1.82%)</title><rect x="907.33" y="572" width="27.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>syscall.WSASend | 60 ms (1.82%)</title><rect x="907.33" y="552" width="27.40" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 60 ms (1.82%)</title><rect x="907.33" y="532" width="27.40" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 60 ms (1.82%)</title><rect x="907.33" y="512" width="27.40" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 60 ms (1.82%)</title><rect x="907.33" y="492" width="27.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*connReader).backgroundRead | 80 ms (2.42%)</title><rect x="935.33" y="852" width="36.73" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Read | 80 ms (2.42%)</title><rect x="935.33" y="832" width="36.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Read | 80 ms (2.42%)</title><rect x="935.33" y="812" width="36.73" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read | 80 ms (2.42%)</title><rect x="935.33" y="792" width="36.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 80 ms (2.42%)</title><rect x="935.33" y="772" width="36.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read.func2 | 50 ms (1.52%)</title><rect x="935.33" y="752" width="22.73" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>syscall.WSARecv | 50 ms (1.52%)</title><rect x="935.33" y="732" width="22.73" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 50 ms (1.52%)</title><rect x="935.33" y="712" width="22.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 50 ms (1.52%)</title><rect x="935.33" y="692" width="22.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 50 ms (1.52%)</title><rect x="935.33" y="672" width="22.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).waitIO | 20 ms (0.61%)</title><rect x="958.67" y="752" width="8.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>syscall.CancelIoEx | 20 ms (0.61%)</title><rect x="958.67" y="732" width="8.73" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 20 ms (0.61%)</title><rect x="958.67" y="712" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 20 ms (0.61%)</title><rect x="958.67" y="692" width="8.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 20 ms (0.61%)</title><rect x="958.67" y="672" width="8.73" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*pollDesc).prepare | 10 ms (0.30%)</title><rect x="968.00" y="752" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>internal/poll.runtime_pollReset | 10 ms (0.30%)</title><rect x="968.00" y="732" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.netpollcheckerr (inline) | 10 ms (0.30%)</title><rect x="968.00" y="712" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>runtime.pollInfo.closing (inline) | 10 ms (0.30%)</title><rect x="968.00" y="692" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).readLoop | 150 ms (4.55%)</title><rect x="972.67" y="852" width="69.40" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+<text x="976.67" y="866">…eadLoop</text>
+</g>
+<g><title>bufio.(*Reader).Peek | 60 ms (1.82%)</title><rect x="972.67" y="832" width="27.40" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).fill | 60 ms (1.82%)</title><rect x="972.67" y="812" width="27.40" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).Read | 60 ms (1.82%)</title><rect x="972.67" y="792" width="27.40" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Read | 60 ms (1.82%)</title><rect x="972.67" y="772" width="27.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Read | 60 ms (1.82%)</title><rect x="972.67" y="752" width="27.40" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read | 60 ms (1.82%)</title><rect x="972.67" y="732" width="27.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 60 ms (1.82%)</title><rect x="972.67" y="712" width="27.40" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read.func2 | 60 ms (1.82%)</title><rect x="972.67" y="692" width="27.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>syscall.WSARecv | 60 ms (1.82%)</title><rect x="972.67" y="672" width="27.40" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 60 ms (1.82%)</title><rect x="972.67" y="652" width="27.40" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 60 ms (1.82%)</title><rect x="972.67" y="632" width="27.40" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 60 ms (1.82%)</title><rect x="972.67" y="612" width="27.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).cancelRequest | 40 ms (1.21%)</title><rect x="1000.67" y="832" width="18.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).closeLocked | 40 ms (1.21%)</title><rect x="1000.67" y="812" width="18.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Close | 40 ms (1.21%)</title><rect x="1000.67" y="792" width="18.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Close | 40 ms (1.21%)</title><rect x="1000.67" y="772" width="18.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Close | 40 ms (1.21%)</title><rect x="1000.67" y="752" width="18.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).decref | 40 ms (1.21%)</title><rect x="1000.67" y="732" width="18.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).destroy | 40 ms (1.21%)</title><rect x="1000.67" y="712" width="18.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>syscall.Closesocket | 40 ms (1.21%)</title><rect x="1000.67" y="692" width="18.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 40 ms (1.21%)</title><rect x="1000.67" y="672" width="18.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 40 ms (1.21%)</title><rect x="1000.67" y="652" width="18.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 40 ms (1.21%)</title><rect x="1000.67" y="632" width="18.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).readLoop.func5 (inline) | 20 ms (0.61%)</title><rect x="1019.33" y="832" width="8.73" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).readLoop.func2 | 20 ms (0.61%)</title><rect x="1019.33" y="812" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).tryPutIdleConn | 20 ms (0.61%)</title><rect x="1019.33" y="792" width="8.73" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>runtime.growslice | 10 ms (0.30%)</title><rect x="1019.33" y="772" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgc | 10 ms (0.30%)</title><rect x="1019.33" y="752" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).readLoopPeekFailLocked | 10 ms (0.30%)</title><rect x="1028.67" y="832" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).closeLocked | 10 ms (0.30%)</title><rect x="1028.67" y="812" width="4.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Close | 10 ms (0.30%)</title><rect x="1028.67" y="792" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Close | 10 ms (0.30%)</title><rect x="1028.67" y="772" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Close | 10 ms (0.30%)</title><rect x="1028.67" y="752" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).decref | 10 ms (0.30%)</title><rect x="1028.67" y="732" width="4.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).destroy | 10 ms (0.30%)</title><rect x="1028.67" y="712" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>syscall.Closesocket | 10 ms (0.30%)</title><rect x="1028.67" y="692" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 10 ms (0.30%)</title><rect x="1028.67" y="672" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 10 ms (0.30%)</title><rect x="1028.67" y="652" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 10 ms (0.30%)</title><rect x="1028.67" y="632" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).readResponse | 20 ms (0.61%)</title><rect x="1033.33" y="832" width="8.73" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>net/http.ReadResponse | 20 ms (0.61%)</title><rect x="1033.33" y="812" width="8.73" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>net/textproto.(*Reader).ReadMIMEHeader (inline) | 10 ms (0.30%)</title><rect x="1033.33" y="792" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>net/textproto.readMIMEHeader | 10 ms (0.30%)</title><rect x="1033.33" y="772" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>runtime.mapassign_faststr | 10 ms (0.30%)</title><rect x="1033.33" y="752" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.(*Map).putSlotSmallFastStr | 10 ms (0.30%)</title><rect x="1033.33" y="732" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>internal/runtime/maps.(*groupReference).elem (inline) | 10 ms (0.30%)</title><rect x="1033.33" y="712" width="4.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>strings.Cut (inline) | 10 ms (0.30%)</title><rect x="1038.00" y="792" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>internal/stringslite.Cut | 10 ms (0.30%)</title><rect x="1038.00" y="772" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>internal/stringslite.Index | 10 ms (0.30%)</title><rect x="1038.00" y="752" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>internal/stringslite.IndexByte (inline) | 10 ms (0.30%)</title><rect x="1038.00" y="732" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>indexbytebody | 10 ms (0.30%)</title><rect x="1038.00" y="712" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).writeLoop | 510 ms (15.45%)</title><rect x="1042.67" y="852" width="237.40" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+<text x="1046.67" y="866">…http.(*persistConn).writeLoop</text>
+</g>
+<g><title>bufio.(*Writer).Flush | 400 ms (12.12%)</title><rect x="1042.67" y="832" width="186.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="1046.67" y="846">bufio.(*Writer).Flush</text>
+</g>
+<g><title>net/http.persistConnWriter.Write | 400 ms (12.12%)</title><rect x="1042.67" y="812" width="186.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+<text x="1046.67" y="826">…ersistConnWriter.Write</text>
+</g>
+<g><title>net.(*conn).Write | 400 ms (12.12%)</title><rect x="1042.67" y="792" width="186.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+<text x="1046.67" y="806">net.(*conn).Write</text>
+</g>
+<g><title>net.(*netFD).Write | 400 ms (12.12%)</title><rect x="1042.67" y="772" width="186.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+<text x="1046.67" y="786">net.(*netFD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).Write | 400 ms (12.12%)</title><rect x="1042.67" y="752" width="186.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="1046.67" y="766">…ernal/poll.(*FD).Write</text>
+</g>
+<g><title>internal/poll.(*FD).execIO | 400 ms (12.12%)</title><rect x="1042.67" y="732" width="186.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="1046.67" y="746">…rnal/poll.(*FD).execIO</text>
+</g>
+<g><title>internal/poll.(*FD).Write.func2 | 400 ms (12.12%)</title><rect x="1042.67" y="712" width="186.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+<text x="1046.67" y="726">…poll.(*FD).Write.func2</text>
+</g>
+<g><title>syscall.WSASend | 400 ms (12.12%)</title><rect x="1042.67" y="692" width="186.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="1046.67" y="706">syscall.WSASend</text>
+</g>
+<g><title>syscall.SyscallN | 400 ms (12.12%)</title><rect x="1042.67" y="672" width="186.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+<text x="1046.67" y="686">syscall.SyscallN</text>
+</g>
+<g><title>syscall.syscalln | 400 ms (12.12%)</title><rect x="1042.67" y="652" width="186.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="1046.67" y="666">syscall.syscalln</text>
+</g>
+<g><title>runtime.cgocall | 400 ms (12.12%)</title><rect x="1042.67" y="632" width="186.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+<text x="1046.67" y="646">runtime.cgocall</text>
+</g>
+<g><title>net/http.(*Request).write | 60 ms (1.82%)</title><rect x="1229.33" y="832" width="27.40" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>fmt.Fprintf | 10 ms (0.30%)</title><rect x="1229.33" y="812" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*transferWriter).writeBody | 30 ms (0.91%)</title><rect x="1234.00" y="812" width="13.40" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>net/http.(*readTrackingBody).Close | 10 ms (0.30%)</title><rect x="1234.00" y="792" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>net/http.(*transferWriter).doBodyCopy | 10 ms (0.30%)</title><rect x="1238.67" y="792" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>net/http.getCopyBuf (inline) | 10 ms (0.30%)</title><rect x="1238.67" y="772" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>sync.(*Pool).Get | 10 ms (0.30%)</title><rect x="1238.67" y="752" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>net/http.init.func2 | 10 ms (0.30%)</title><rect x="1238.67" y="732" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.newobject | 10 ms (0.30%)</title><rect x="1238.67" y="712" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgc | 10 ms (0.30%)</title><rect x="1238.67" y="692" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgcLarge | 10 ms (0.30%)</title><rect x="1238.67" y="672" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.memclrNoHeapPointersChunked | 10 ms (0.30%)</title><rect x="1238.67" y="652" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>runtime.memclrNoHeapPointers | 10 ms (0.30%)</title><rect x="1238.67" y="632" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>net/http.(*transferWriter).writeBody.func1 | 10 ms (0.30%)</title><rect x="1243.33" y="792" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>net/http.Header.write (inline) | 10 ms (0.30%)</title><rect x="1248.00" y="812" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>net/http.Header.writeSubset | 10 ms (0.30%)</title><rect x="1248.00" y="792" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.Header.sortedKeyValues | 10 ms (0.30%)</title><rect x="1248.00" y="772" width="4.07" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>runtime.chansend1 | 20 ms (0.61%)</title><rect x="1257.33" y="832" width="8.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.chansend | 20 ms (0.61%)</title><rect x="1257.33" y="812" width="8.73" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>runtime.send | 10 ms (0.30%)</title><rect x="1257.33" y="792" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.goready (inline) | 10 ms (0.30%)</title><rect x="1257.33" y="772" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.systemstack | 10 ms (0.30%)</title><rect x="1257.33" y="752" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>_.goready.func1 | 10 ms (0.30%)</title><rect x="1257.33" y="732" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.ready | 10 ms (0.30%)</title><rect x="1257.33" y="712" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>runtime.wakep | 10 ms (0.30%)</title><rect x="1257.33" y="692" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.startm | 10 ms (0.30%)</title><rect x="1257.33" y="672" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>runtime.notewakeup | 10 ms (0.30%)</title><rect x="1257.33" y="652" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.semawakeup | 10 ms (0.30%)</title><rect x="1257.33" y="632" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.selectgo | 30 ms (0.91%)</title><rect x="1266.67" y="832" width="13.40" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.releaseSudog | 10 ms (0.30%)</title><rect x="1266.67" y="812" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>runtime.sellock | 10 ms (0.30%)</title><rect x="1271.33" y="812" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.lock (inline) | 10 ms (0.30%)</title><rect x="1271.33" y="792" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>runtime.lockWithRank (inline) | 10 ms (0.30%)</title><rect x="1271.33" y="772" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>runtime.lock2 | 10 ms (0.30%)</title><rect x="1271.33" y="752" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>runtime.semasleep | 10 ms (0.30%)</title><rect x="1271.33" y="732" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.selunlock | 10 ms (0.30%)</title><rect x="1276.00" y="812" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>net/http/httptest.(*Server).goServe.func1 | 10 ms (0.30%)</title><rect x="1280.67" y="852" width="4.07" height="19" rx="1" fill="hsl(41,90%,72%)"/>
+</g>
+<g><title>net/http.(*Server).Serve | 10 ms (0.30%)</title><rect x="1280.67" y="832" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net.(*TCPListener).Accept | 10 ms (0.30%)</title><rect x="1280.67" y="812" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>net.(*TCPListener).accept | 10 ms (0.30%)</title><rect x="1280.67" y="792" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).accept | 10 ms (0.30%)</title><rect x="1280.67" y="772" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Accept | 10 ms (0.30%)</title><rect x="1280.67" y="752" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).accept.func1 | 10 ms (0.30%)</title><rect x="1280.67" y="732" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>net.sysSocket | 10 ms (0.30%)</title><rect x="1280.67" y="712" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>internal/syscall/windows.WSASocket | 10 ms (0.30%)</title><rect x="1280.67" y="692" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 10 ms (0.30%)</title><rect x="1280.67" y="672" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 10 ms (0.30%)</title><rect x="1280.67" y="652" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 10 ms (0.30%)</title><rect x="1280.67" y="632" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>runtime.gcBgMarkWorker | 80 ms (2.42%)</title><rect x="1285.33" y="852" width="36.73" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>runtime.systemstack | 80 ms (2.42%)</title><rect x="1285.33" y="832" width="36.73" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>runtime.gcBgMarkWorker.func2 | 80 ms (2.42%)</title><rect x="1285.33" y="812" width="36.73" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrainMarkWorkerDedicated (inline) | 50 ms (1.52%)</title><rect x="1285.33" y="792" width="22.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrain | 50 ms (1.52%)</title><rect x="1285.33" y="772" width="22.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.markroot | 20 ms (0.61%)</title><rect x="1285.33" y="752" width="8.73" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.markroot.func1 | 10 ms (0.30%)</title><rect x="1285.33" y="732" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.scanstack | 10 ms (0.30%)</title><rect x="1285.33" y="712" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>runtime.scanframeworker | 10 ms (0.30%)</title><rect x="1285.33" y="692" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>runtime.scanblock | 10 ms (0.30%)</title><rect x="1285.33" y="672" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>runtime.(*stackScanState).putPtr | 10 ms (0.30%)</title><rect x="1285.33" y="652" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.getempty | 10 ms (0.30%)</title><rect x="1285.33" y="632" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.markrootBlock | 10 ms (0.30%)</title><rect x="1290.00" y="732" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>runtime.scanblock | 10 ms (0.30%)</title><rect x="1290.00" y="712" width="4.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>runtime.scanObject | 10 ms (0.30%)</title><rect x="1294.67" y="752" width="4.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>runtime.(*mspan).typePointersOfUnchecked | 10 ms (0.30%)</title><rect x="1294.67" y="732" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.scanSpan | 20 ms (0.61%)</title><rect x="1299.33" y="752" width="8.73" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>runtime.scanObjectsSmall | 20 ms (0.61%)</title><rect x="1299.33" y="732" width="8.73" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrainMarkWorkerIdle (inline) | 30 ms (0.91%)</title><rect x="1308.67" y="792" width="13.40" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrain | 30 ms (0.91%)</title><rect x="1308.67" y="772" width="13.40" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.pollWork | 10 ms (0.30%)</title><rect x="1308.67" y="752" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>runtime.runqempty (inline) | 10 ms (0.30%)</title><rect x="1308.67" y="732" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.scanObject | 20 ms (0.61%)</title><rect x="1313.33" y="752" width="8.73" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>runtime.typePointers.next | 20 ms (0.61%)</title><rect x="1313.33" y="732" width="8.73" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>runtime.getGCMask (inline) | 10 ms (0.30%)</title><rect x="1313.33" y="712" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.mcall | 240 ms (7.27%)</title><rect x="1322.67" y="852" width="111.40" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+<text x="1326.67" y="866">runtime.mcall</text>
+</g>
+<g><title>runtime.park_m | 240 ms (7.27%)</title><rect x="1322.67" y="832" width="111.40" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+<text x="1326.67" y="846">…ntime.park_m</text>
+</g>
+<g><title>runtime.casgstatus | 10 ms (0.30%)</title><rect x="1322.67" y="812" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>runtime.schedule | 230 ms (6.97%)</title><rect x="1327.33" y="812" width="106.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+<text x="1331.33" y="826">…me.schedule</text>
+</g>
+<g><title>runtime.findRunnable | 220 ms (6.67%)</title><rect x="1327.33" y="792" width="102.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+<text x="1331.33" y="806">…indRunnable</text>
+</g>
+<g><title>runtime.(*timers).check | 10 ms (0.30%)</title><rect x="1327.33" y="772" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>runtime.checkRunqsNoP | 20 ms (0.61%)</title><rect x="1332.00" y="772" width="8.73" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.pMask.read (inline) | 20 ms (0.61%)</title><rect x="1332.00" y="752" width="8.73" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.injectglist | 10 ms (0.30%)</title><rect x="1341.33" y="772" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>runtime.injectglist.func1 | 10 ms (0.30%)</title><rect x="1341.33" y="752" width="4.07" height="19" rx="1" fill="hsl(24,90%,72%)"/>
+</g>
+<g><title>runtime.unlock (inline) | 10 ms (0.30%)</title><rect x="1341.33" y="732" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.unlockWithRank (inline) | 10 ms (0.30%)</title><rect x="1341.33" y="712" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.unlock2 | 10 ms (0.30%)</title><rect x="1341.33" y="692" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.unlock2Wake | 10 ms (0.30%)</title><rect x="1341.33" y="672" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>runtime.semawakeup | 10 ms (0.30%)</title><rect x="1341.33" y="652" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.lock (inline) | 20 ms (0.61%)</title><rect x="1346.00" y="772" width="8.73" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>runtime.lockWithRank (inline) | 20 ms (0.61%)</title><rect x="1346.00" y="752" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>runtime.lock2 | 20 ms (0.61%)</title><rect x="1346.00" y="732" width="8.73" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>runtime.semasleep | 20 ms (0.61%)</title><rect x="1346.00" y="712" width="8.73" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.netpoll | 110 ms (3.33%)</title><rect x="1355.33" y="772" width="50.73" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+<text x="1359.33" y="786">…poll</text>
+</g>
+<g><title>runtime.netpollQueueTimer | 60 ms (1.82%)</title><rect x="1355.33" y="752" width="27.40" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.netpollinited (inline) | 10 ms (0.30%)</title><rect x="1406.67" y="772" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>runtime.stealWork | 30 ms (0.91%)</title><rect x="1411.33" y="772" width="13.40" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>runtime.runqsteal | 20 ms (0.61%)</title><rect x="1411.33" y="752" width="8.73" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.runqgrab | 10 ms (0.30%)</title><rect x="1411.33" y="732" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>runtime.osyield (inline) | 10 ms (0.30%)</title><rect x="1411.33" y="712" width="4.07" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime.osyield.func1 | 10 ms (0.30%)</title><rect x="1411.33" y="692" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.resetspinning | 10 ms (0.30%)</title><rect x="1430.00" y="792" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.wakep | 10 ms (0.30%)</title><rect x="1430.00" y="772" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.startm | 10 ms (0.30%)</title><rect x="1430.00" y="752" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>runtime.notewakeup | 10 ms (0.30%)</title><rect x="1430.00" y="732" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.semawakeup | 10 ms (0.30%)</title><rect x="1430.00" y="712" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.systemstack | 180 ms (5.45%)</title><rect x="1434.67" y="852" width="83.40" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+<text x="1438.67" y="866">…temstack</text>
+</g>
+<g><title>_.goready.func1 | 140 ms (4.24%)</title><rect x="1434.67" y="832" width="64.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="1438.67" y="846">….func1</text>
+</g>
+<g><title>runtime.ready | 140 ms (4.24%)</title><rect x="1434.67" y="812" width="64.73" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+<text x="1438.67" y="826">….ready</text>
+</g>
+<g><title>runtime.wakep | 140 ms (4.24%)</title><rect x="1434.67" y="792" width="64.73" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+<text x="1438.67" y="806">….wakep</text>
+</g>
+<g><title>runtime.startm | 140 ms (4.24%)</title><rect x="1434.67" y="772" width="64.73" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+<text x="1438.67" y="786">…startm</text>
+</g>
+<g><title>runtime.notewakeup | 140 ms (4.24%)</title><rect x="1434.67" y="752" width="64.73" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+<text x="1438.67" y="766">…wakeup</text>
+</g>
+<g><title>runtime.semawakeup | 140 ms (4.24%)</title><rect x="1434.67" y="732" width="64.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+<text x="1438.67" y="746">…wakeup</text>
+</g>
+<g><title>runtime.gcBgMarkWorker.func2 | 40 ms (1.21%)</title><rect x="1500.00" y="832" width="18.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrainMarkWorkerDedicated (inline) | 30 ms (0.91%)</title><rect x="1500.00" y="812" width="13.40" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrain | 30 ms (0.91%)</title><rect x="1500.00" y="792" width="13.40" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.(*gcControllerState).enlistWorker | 30 ms (0.91%)</title><rect x="1500.00" y="772" width="13.40" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.preemptone | 20 ms (0.61%)</title><rect x="1500.00" y="752" width="8.73" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>runtime.preemptM | 20 ms (0.61%)</title><rect x="1500.00" y="732" width="8.73" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.wakep | 10 ms (0.30%)</title><rect x="1509.33" y="752" width="4.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>runtime.startm | 10 ms (0.30%)</title><rect x="1509.33" y="732" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>runtime.notewakeup | 10 ms (0.30%)</title><rect x="1509.33" y="712" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>runtime.semawakeup | 10 ms (0.30%)</title><rect x="1509.33" y="692" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrainMarkWorkerIdle (inline) | 10 ms (0.30%)</title><rect x="1514.00" y="812" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>runtime.gcDrain | 10 ms (0.30%)</title><rect x="1514.00" y="792" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.(*gcControllerState).enlistWorker | 10 ms (0.30%)</title><rect x="1514.00" y="772" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>runtime.preemptone | 10 ms (0.30%)</title><rect x="1514.00" y="752" width="4.07" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+</g>
+<g><title>runtime.preemptM | 10 ms (0.30%)</title><rect x="1514.00" y="732" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>runtime/pprof.profileWriter | 20 ms (0.61%)</title><rect x="1518.67" y="852" width="8.73" height="19" rx="1" fill="hsl(29,90%,72%)"/>
+</g>
+<g><title>runtime/pprof.newProfileBuilder | 20 ms (0.61%)</title><rect x="1518.67" y="832" width="8.73" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>runtime/pprof.(*profileBuilder).readMapping | 20 ms (0.61%)</title><rect x="1518.67" y="812" width="8.73" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>runtime/pprof.peBuildID | 20 ms (0.61%)</title><rect x="1518.67" y="792" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>time.Time.String | 20 ms (0.61%)</title><rect x="1518.67" y="772" width="8.73" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>time.Time.Format | 20 ms (0.61%)</title><rect x="1518.67" y="752" width="8.73" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>time.Time.AppendFormat | 20 ms (0.61%)</title><rect x="1518.67" y="732" width="8.73" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>time.Time.appendFormat | 20 ms (0.61%)</title><rect x="1518.67" y="712" width="8.73" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>time.Time.locabs | 10 ms (0.30%)</title><rect x="1518.67" y="692" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>time.(*Location).get | 10 ms (0.30%)</title><rect x="1518.67" y="672" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>sync.(*Once).Do (inline) | 10 ms (0.30%)</title><rect x="1518.67" y="652" width="4.07" height="19" rx="1" fill="hsl(42,90%,72%)"/>
+</g>
+<g><title>sync.(*Once).doSlow | 10 ms (0.30%)</title><rect x="1518.67" y="632" width="4.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>time.initLocal | 10 ms (0.30%)</title><rect x="1518.67" y="612" width="4.07" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>time.initLocalFromTZI | 10 ms (0.30%)</title><rect x="1518.67" y="592" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>time.abbrev | 10 ms (0.30%)</title><rect x="1518.67" y="572" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>time.toEnglishName | 10 ms (0.30%)</title><rect x="1518.67" y="552" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>time.matchZoneKey | 10 ms (0.30%)</title><rect x="1518.67" y="532" width="4.07" height="19" rx="1" fill="hsl(39,90%,72%)"/>
+</g>
+<g><title>internal/syscall/windows/registry.Key.GetMUIStringValue | 10 ms (0.30%)</title><rect x="1518.67" y="512" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>internal/syscall/windows/registry.regLoadMUIString | 10 ms (0.30%)</title><rect x="1518.67" y="492" width="4.07" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 10 ms (0.30%)</title><rect x="1518.67" y="472" width="4.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 10 ms (0.30%)</title><rect x="1518.67" y="452" width="4.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 10 ms (0.30%)</title><rect x="1518.67" y="432" width="4.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>time.nextStdChunk | 10 ms (0.30%)</title><rect x="1523.33" y="692" width="4.07" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>testing.(*B).run1.func1 | 90 ms (2.73%)</title><rect x="1528.00" y="852" width="41.40" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+<text x="1532.00" y="866">…nc1</text>
+</g>
+<g><title>testing.(*B).runN | 90 ms (2.73%)</title><rect x="1528.00" y="832" width="41.40" height="19" rx="1" fill="hsl(28,90%,72%)"/>
+<text x="1532.00" y="846">…unN</text>
+</g>
+<g><title>github.com/fluxgate/fluxgate/bench.BenchmarkProxyAB.func2 | 90 ms (2.73%)</title><rect x="1528.00" y="812" width="41.40" height="19" rx="1" fill="hsl(21,90%,72%)"/>
+<text x="1532.00" y="826">…nc2</text>
+</g>
+<g><title>io.ReadAll | 60 ms (1.82%)</title><rect x="1528.00" y="792" width="27.40" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>net/http.(*bodyEOFSignal).Read | 40 ms (1.21%)</title><rect x="1528.00" y="772" width="18.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>net/http.(*body).Read | 40 ms (1.21%)</title><rect x="1528.00" y="752" width="18.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>net/http.(*body).readLocked | 40 ms (1.21%)</title><rect x="1528.00" y="732" width="18.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net/http/internal.(*chunkedReader).Read | 40 ms (1.21%)</title><rect x="1528.00" y="712" width="18.07" height="19" rx="1" fill="hsl(27,90%,72%)"/>
+</g>
+<g><title>net/http/internal.(*chunkedReader).beginChunk | 40 ms (1.21%)</title><rect x="1528.00" y="692" width="18.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>net/http/internal.readChunkLine | 40 ms (1.21%)</title><rect x="1528.00" y="672" width="18.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).ReadSlice | 40 ms (1.21%)</title><rect x="1528.00" y="652" width="18.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>bufio.(*Reader).fill | 40 ms (1.21%)</title><rect x="1528.00" y="632" width="18.07" height="19" rx="1" fill="hsl(34,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).Read | 40 ms (1.21%)</title><rect x="1528.00" y="612" width="18.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net.(*conn).Read | 40 ms (1.21%)</title><rect x="1528.00" y="592" width="18.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net.(*netFD).Read | 40 ms (1.21%)</title><rect x="1528.00" y="572" width="18.07" height="19" rx="1" fill="hsl(33,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read | 40 ms (1.21%)</title><rect x="1528.00" y="552" width="18.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).execIO | 40 ms (1.21%)</title><rect x="1528.00" y="532" width="18.07" height="19" rx="1" fill="hsl(20,90%,72%)"/>
+</g>
+<g><title>internal/poll.(*FD).Read.func2 | 40 ms (1.21%)</title><rect x="1528.00" y="512" width="18.07" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>syscall.WSARecv | 40 ms (1.21%)</title><rect x="1528.00" y="492" width="18.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>syscall.SyscallN | 40 ms (1.21%)</title><rect x="1528.00" y="472" width="18.07" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>syscall.syscalln | 40 ms (1.21%)</title><rect x="1528.00" y="452" width="18.07" height="19" rx="1" fill="hsl(30,90%,72%)"/>
+</g>
+<g><title>runtime.cgocall | 40 ms (1.21%)</title><rect x="1528.00" y="432" width="18.07" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>runtime.makeslice | 10 ms (0.30%)</title><rect x="1546.67" y="772" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgc | 10 ms (0.30%)</title><rect x="1546.67" y="752" width="4.07" height="19" rx="1" fill="hsl(46,90%,72%)"/>
+</g>
+<g><title>runtime.mallocgcSmallNoscan | 10 ms (0.30%)</title><rect x="1546.67" y="732" width="4.07" height="19" rx="1" fill="hsl(45,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).Post | 30 ms (0.91%)</title><rect x="1556.00" y="792" width="13.40" height="19" rx="1" fill="hsl(32,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).Do (inline) | 30 ms (0.91%)</title><rect x="1556.00" y="772" width="13.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).do | 30 ms (0.91%)</title><rect x="1556.00" y="752" width="13.40" height="19" rx="1" fill="hsl(31,90%,72%)"/>
+</g>
+<g><title>net/http.(*Client).send | 30 ms (0.91%)</title><rect x="1556.00" y="732" width="13.40" height="19" rx="1" fill="hsl(26,90%,72%)"/>
+</g>
+<g><title>net/http.send | 30 ms (0.91%)</title><rect x="1556.00" y="712" width="13.40" height="19" rx="1" fill="hsl(37,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).RoundTrip | 30 ms (0.91%)</title><rect x="1556.00" y="692" width="13.40" height="19" rx="1" fill="hsl(43,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).roundTrip | 30 ms (0.91%)</title><rect x="1556.00" y="672" width="13.40" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).getConn | 10 ms (0.30%)</title><rect x="1556.00" y="652" width="4.07" height="19" rx="1" fill="hsl(35,90%,72%)"/>
+</g>
+<g><title>net/http.(*Transport).queueForIdleConn | 10 ms (0.30%)</title><rect x="1556.00" y="632" width="4.07" height="19" rx="1" fill="hsl(25,90%,72%)"/>
+</g>
+<g><title>net/http.(*connLRU).remove (inline) | 10 ms (0.30%)</title><rect x="1556.00" y="612" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess2_fast64 | 10 ms (0.30%)</title><rect x="1556.00" y="592" width="4.07" height="19" rx="1" fill="hsl(40,90%,72%)"/>
+</g>
+<g><title>net/http.(*persistConn).roundTrip | 20 ms (0.61%)</title><rect x="1560.67" y="652" width="8.73" height="19" rx="1" fill="hsl(44,90%,72%)"/>
+</g>
+<g><title>net/http.Header.Get (inline) | 10 ms (0.30%)</title><rect x="1560.67" y="632" width="4.07" height="19" rx="1" fill="hsl(23,90%,72%)"/>
+</g>
+<g><title>net/textproto.MIMEHeader.Get | 10 ms (0.30%)</title><rect x="1560.67" y="612" width="4.07" height="19" rx="1" fill="hsl(36,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess1_faststr | 10 ms (0.30%)</title><rect x="1560.67" y="592" width="4.07" height="19" rx="1" fill="hsl(22,90%,72%)"/>
+</g>
+<g><title>runtime.mapaccess2_faststr | 10 ms (0.30%)</title><rect x="1560.67" y="572" width="4.07" height="19" rx="1" fill="hsl(38,90%,72%)"/>
+</g>
+</svg>

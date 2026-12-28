@@ -502,6 +502,10 @@ code {
   background: color-mix(in srgb, #80b4ba 25%, var(--surface));
 }
 
+.work-cover-fluxgate {
+  background: color-mix(in srgb, #7ea4b8 25%, var(--surface));
+}
+
 .work-cover-rag {
   background: color-mix(in srgb, #8db99a 28%, var(--surface));
 }
@@ -773,6 +777,34 @@ code {
   color: var(--accent);
   background: var(--accent-soft);
   text-decoration: none;
+}
+
+.repo-links-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.repo-link-ci {
+  color: var(--positive);
+  background: var(--positive-soft);
+  border-color: color-mix(in srgb, var(--positive) 28%, transparent);
+}
+
+.repo-link-ci:hover {
+  border-color: var(--positive);
+  color: var(--positive);
+  background: var(--positive-soft);
+}
+
+.ci-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--positive);
+  flex-shrink: 0;
 }
 
 .repo-link svg {

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="梁卓（Liang Zhuo）个人主页 — AI Agent 开发、Python 后端与 AI 应用工程，同济大学硕士在读。展示多 Agent 编排、权限隔离 RAG 平台与 DMS 驾驶员状态监测系统项目细节。">
-  <title>梁卓 · Liang Zhuo | AI Agent / Python 后端</title>
+  <meta name="description" content="梁卓（Liang Zhuo）个人主页 — AI Agent 开发、Python / Go 后端与 AI 应用工程，同济大学硕士在读。展示电商多 Agent 售后协作台、Go 高并发 LLM 网关 FluxGate、权限隔离 RAG 平台与 DMS 驾驶员状态监测系统项目细节。">
+  <title>梁卓 · Liang Zhuo | AI Agent / Python &amp; Go 后端</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script>
@@ -54,9 +54,9 @@
             <p class="hero-affiliation">同济大学硕士在读 · 上海</p>
           </div>
         </div>
-        <h1 id="hero-title" class="hero-title">AI Agent 与 <span>Python 后端</span></h1>
+        <h1 id="hero-title" class="hero-title">AI Agent 与 <span>Python / Go 后端</span></h1>
         <p class="hero-summary">
-          把大模型接进可审批、可追踪的业务流程，关注权限隔离、幂等执行与可复核的工程评测。
+          把大模型接进可审批、可追踪的业务闭环与高并发网关基础设施，关注权限隔离、幂等账务与可复核的工程评测。
         </p>
         <div class="hero-actions">
           <a class="hero-cta" href="#projects">查看项目 <span aria-hidden="true">↓</span></a>
@@ -96,7 +96,7 @@
       </div>
 
       <div class="work-grid">
-        <article class="work-card work-card-featured">
+        <article class="work-card">
           <div class="work-cover work-cover-aftercare">
             <img src="assets/demos/aftercare-receipt.jpg" alt="售后买家工作台里的审批结果和业务回执" width="1440" height="900" loading="lazy">
           </div>
@@ -108,6 +108,21 @@
             <div class="work-actions">
               <a class="case-link" href="#project-aftercare" aria-label="查看案例：电商智能售后协作台">查看案例 <span aria-hidden="true">↓</span></a>
               <a class="metric-source" href="https://github.com/zhuoliang348-hue/aftercare-agent-workbench/blob/main/docs/risk-routing-results-20261216.md" target="_blank" rel="noopener noreferrer">四策略评测报告 ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-cover work-cover-fluxgate">
+            <img src="assets/demos/fluxgate-overview.svg" alt="FluxGate Go LLM 网关热路径 A/B 实测与四层架构总览" width="1440" height="900" loading="lazy">
+          </div>
+          <div class="work-copy">
+            <p class="work-category">个人项目 · Go / gRPC / Redis / PostgreSQL</p>
+            <h3>FluxGate · LLM 网关与批处理引擎</h3>
+            <p>单入口承载 JSON、逐帧 SSE 与租约式批处理，配合两阶段账本与全链路观测。</p>
+            <p class="work-metric"><strong>29.62×</strong><span>PostgreSQL 16.16 500 条事件批写吞吐提升<br>100 并发同键回源降低 99%</span></p>
+            <div class="work-actions">
+              <a class="case-link" href="#project-fluxgate" aria-label="查看案例：FluxGate LLM 网关与批处理引擎">查看案例 <span aria-hidden="true">↓</span></a>
+              <a class="metric-source" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/performance-report.md" target="_blank" rel="noopener noreferrer">性能与火焰图 ↗</a>
             </div>
           </div>
         </article>
@@ -361,7 +376,227 @@
           </details>
         </article>
 
-        <!-- Project 2: Team RAG Platform -->
+        <!-- Project 2: FluxGate LLM Gateway -->
+        <article id="project-fluxgate" class="entry-card">
+          <div class="entry-top">
+            <div class="entry-title-group">
+              <div class="entry-kicker">
+                <span class="entry-badge">个人项目</span>
+                <span>Go LLM 网关 · 多租户账本 · 租约式分布式批处理</span>
+              </div>
+              <h3 class="entry-title">FluxGate · 高并发 OpenAI 兼容 LLM 网关与分布式批处理引擎</h3>
+              <p class="entry-subtitle">单入口统一承载 JSON、逐帧 SSE 与异步批处理；数据面、gRPC 账本控制面与可恢复 Worker 解耦</p>
+            </div>
+            <div class="entry-right">
+              <span class="entry-date">2026.12</span>
+              <div class="repo-links-row">
+                <a class="repo-link repo-link-ci" href="https://github.com/zhuoliang348-hue/fluxgate/actions/runs/52323298088" target="_blank" rel="noopener noreferrer" title="查看 GitHub Actions 全绿 CI 运行记录">
+                  <span class="ci-dot" aria-hidden="true"></span>
+                  <span>CI Passing · MIT ↗</span>
+                </a>
+                <a class="repo-link" href="https://github.com/zhuoliang348-hue/fluxgate" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  <span>fluxgate ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">Go</span>
+            <span class="tag">gRPC</span>
+            <span class="tag">Redis + Lua</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">SSE</span>
+            <span class="tag">Circuit Breaker</span>
+            <span class="tag">OpenTelemetry</span>
+            <span class="tag">Prometheus</span>
+            <span class="tag">Docker Compose</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>流式代理与高可用路由</strong>：预读首条可解码 SSE 事件划定重试边界，提交后逐帧 Flush 并用 <code>sync.Pool</code> 复用读写缓冲；1,000 条并发流随机断开后上游残余活跃请求为 <span class="mono">0</span> 且通过 <code>goleak</code> 检查。环形时间桶熔断、半开代次与 EWMA 平滑加权轮询使延迟反转前后快节点各承接 <span class="mono">47/50</span> 次请求；租户隔离 L1/L2 与取消隔离 SingleFlight 使 100 并发冷启动回源从 <span class="mono">100</span> 降至 <span class="mono">1</span> 次（<span class="mono">−99%</span>）。</li>
+            <li><strong>多租户限流与两阶段账本</strong>：Redis Lua 单次原子校验 RPM 与 TPM 双令牌桶，支持实际 Token 差额校正与降级策略。独立 gRPC 控制面结合 PostgreSQL 事务行锁管理预扣、结算与退款，双网关 200 条事件实测账务差额为 <span class="mono">0</span>；有界内存队列 + <code>SendBatch</code> 将 500 条事件写入吞吐从 <span class="mono">230</span> 提升至 <span class="mono">6,813 events/s</span>（<span class="mono">29.62×</span>）。</li>
+            <li><strong>租约批处理与可观测交付</strong>：以 7 个 Redis Lua 原语构建优先级队列、租约续期与死信队列，配合双层 Fencing（Redis 单调令牌 + SQL 行锁）与 Outbox 修复扫描，强杀在途 Worker 后安全接管（执行 2 次、结算 1 次、悬挂预扣为 <span class="mono">0</span>）。集成独立 Prometheus 注册表、Grafana 9 面板、W3C OpenTelemetry 追踪、回环 pprof 与全绿 GitHub Actions CI。</li>
+          </ul>
+
+          <details class="project-preview">
+            <summary>查看 FluxGate 实测火焰图（Before / After）</summary>
+            <div class="preview-gallery">
+              <figure>
+                <a href="assets/demos/fluxgate-flame-before.svg" target="_blank" rel="noopener noreferrer" aria-label="打开优化前 CPU 火焰图">
+                  <img src="assets/demos/fluxgate-flame-before.svg" alt="FluxGate 优化前 4000 次请求 CPU 火焰图，采样总量 6570 毫秒" width="1600" height="922" loading="lazy">
+                </a>
+                <figcaption>优化前 CPU 火焰图 · 4,000 请求采样 6,570 ms（点击新窗悬停查栈）</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/demos/fluxgate-flame-after.svg" target="_blank" rel="noopener noreferrer" aria-label="打开优化后 CPU 火焰图">
+                  <img src="assets/demos/fluxgate-flame-after.svg" alt="FluxGate 优化后 4000 次请求 CPU 火焰图，采样总量 3300 毫秒" width="1600" height="922" loading="lazy">
+                </a>
+                <figcaption>优化后 CPU 火焰图 · 采样降至 3,300 ms（−49.8%，alloc_space −34.75%）</figcaption>
+              </figure>
+            </div>
+            <p class="preview-note">本机回环 MockLLM + 真实 Go pprof 生成（2,000 次 JSON + 2,000 次 5 分片 SSE），详见仓库 <code>docs/performance-report.md</code>。</p>
+          </details>
+          <details class="deep-dive">
+            <summary>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <span>架构图与工程细节</span>
+              <span class="deep-dive-hint">数据面/控制面/批处理架构 · A/B 性能与混沌验收 · 核心源码入口</span>
+            </summary>
+            <div class="drawer-body">
+              <div class="tab-bar" role="tablist" aria-label="FluxGate 项目细节">
+                <button id="fluxgate-tab-arch" class="tab-btn active" type="button" role="tab" aria-controls="fluxgate-panel-arch" aria-selected="true">架构流程</button>
+                <button id="fluxgate-tab-eval" class="tab-btn" type="button" role="tab" aria-controls="fluxgate-panel-eval" aria-selected="false" tabindex="-1">性能 A/B 与混沌验收</button>
+                <button id="fluxgate-tab-files" class="tab-btn" type="button" role="tab" aria-controls="fluxgate-panel-files" aria-selected="false" tabindex="-1">源码导览</button>
+              </div>
+
+              <div id="fluxgate-panel-arch" class="tab-panel active" role="tabpanel" aria-labelledby="fluxgate-tab-arch" tabindex="0">
+                <p id="fluxgate-diagram-wrap-hint" class="scroll-hint" hidden>左右滑动查看完整架构图</p>
+                <div class="diagram-wrap" role="region" aria-label="FluxGate 系统架构图" aria-describedby="fluxgate-diagram-wrap-hint">
+                  <svg class="arch-svg" viewBox="0 0 760 236" role="img" aria-label="FluxGate 数据面、控制面与分布式批处理架构图">
+                    <defs>
+                      <marker id="arrow-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
+                      </marker>
+                    </defs>
+                    <!-- Top row: Data Plane -->
+                    <text x="12" y="18" class="svg-sub">数据面 · OpenAI 兼容网关（JSON / 逐帧 SSE）</text>
+                    <rect x="10" y="26" width="144" height="60" rx="8" class="svg-box"/>
+                    <text x="82" y="50" text-anchor="middle" class="svg-title">Gateway 鉴权限流</text>
+                    <text x="82" y="68" text-anchor="middle" class="svg-sub">Redis Lua RPM/TPM</text>
+
+                    <rect x="180" y="26" width="166" height="60" rx="8" class="svg-box-accent"/>
+                    <text x="263" y="50" text-anchor="middle" class="svg-title">L1 / L2 + SingleFlight</text>
+                    <text x="263" y="68" text-anchor="middle" class="svg-sub">租户隔离 · 取消解绑合并</text>
+
+                    <rect x="372" y="26" width="176" height="60" rx="8" class="svg-box-accent"/>
+                    <text x="460" y="50" text-anchor="middle" class="svg-title">EWMA 路由 &amp; 熔断</text>
+                    <text x="460" y="68" text-anchor="middle" class="svg-sub">环形桶 · 半开代次 · 首帧切换</text>
+
+                    <rect x="574" y="26" width="176" height="60" rx="8" class="svg-box"/>
+                    <text x="662" y="50" text-anchor="middle" class="svg-title">OpenAI 兼容上游</text>
+                    <text x="662" y="68" text-anchor="middle" class="svg-sub">独立连接池 · sync.Pool</text>
+
+                    <!-- Bottom row: Control Plane & Batch Plane -->
+                    <text x="102" y="111" class="svg-sub">控制面账本 &amp; 租约式异步批处理</text>
+                    <rect x="10" y="122" width="218" height="64" rx="8" class="svg-box-safe"/>
+                    <text x="119" y="146" text-anchor="middle" class="svg-title">Control · gRPC 两阶段账本</text>
+                    <text x="119" y="162" text-anchor="middle" class="svg-sub">PG 行锁预扣 / 结算 / 退款</text>
+                    <text x="119" y="177" text-anchor="middle" class="svg-sub">有界 Flusher SendBatch 批写</text>
+
+                    <rect x="256" y="122" width="222" height="64" rx="8" class="svg-box-safe"/>
+                    <text x="367" y="146" text-anchor="middle" class="svg-title">7 Lua 队列 &amp; 租约 Worker</text>
+                    <text x="367" y="162" text-anchor="middle" class="svg-sub">优先级 / 续租 / 死信 / 过期回收</text>
+                    <text x="367" y="177" text-anchor="middle" class="svg-sub">双层 Fencing + Outbox 修复</text>
+
+                    <rect x="506" y="122" width="244" height="64" rx="8" class="svg-box"/>
+                    <text x="628" y="146" text-anchor="middle" class="svg-title">可观测性与安全交付</text>
+                    <text x="628" y="162" text-anchor="middle" class="svg-sub">Prometheus / Grafana · OTel W3C</text>
+                    <text x="628" y="177" text-anchor="middle" class="svg-sub">回环 pprof · 防 Rebinding Webhook</text>
+
+                    <g color="var(--text-muted)">
+                      <path d="M154 56 H180" class="svg-arrow" marker-end="url(#arrow-fg)"/>
+                      <path d="M346 56 H372" class="svg-arrow" marker-end="url(#arrow-fg)"/>
+                      <path d="M548 56 H574" class="svg-arrow" marker-end="url(#arrow-fg)"/>
+                      <path d="M82 86 V122" class="svg-arrow" marker-end="url(#arrow-fg)"/>
+                      <path d="M228 154 H256" class="svg-arrow" marker-end="url(#arrow-fg)"/>
+                      <path d="M478 154 H506" class="svg-arrow" marker-end="url(#arrow-fg)"/>
+                    </g>
+                    <text x="380" y="216" text-anchor="middle" class="svg-note">首帧前切换上游、提交后严禁重试；推理可重试但扣款凭服务端 Usage ID 幂等结算</text>
+                  </svg>
+                </div>
+                <ul class="design-points">
+                  <li><strong>为什么首帧决定重试边界？</strong>预读首条可解码事件前失败可自动切上游重试；一旦提交 200 则禁止切换防拼接两段回答，流中中断仅发错误事件并省略 <code>[DONE]</code>。</li>
+                  <li><strong>取消隔离 SingleFlight 与双层 Fencing</strong>共享加载解绑首个调用者取消信号，末位离开才取消上游且仅回源者结账；Worker 强杀接管时令牌递增，SQL 行锁校验 Fencing Token 拦截迟到写入。</li>
+                  <li><strong>观测与安全边界</strong>Prometheus 标签收敛至路由模板与配置模型防基数爆炸；Webhook 提交与拨号双重校验 IP 防 DNS Rebinding；pprof 严格限制回环端口。</li>
+                </ul>
+              </div>
+
+              <div id="fluxgate-panel-eval" class="tab-panel" role="tabpanel" aria-labelledby="fluxgate-tab-eval" tabindex="0" hidden>
+                <p id="fluxgate-table-scroll-hint" class="scroll-hint" hidden>左右滑动查看完整表格</p>
+                <div class="table-scroll" role="region" aria-label="FluxGate 性能与混沌验收表格" aria-describedby="fluxgate-table-scroll-hint">
+                  <table class="data-table eval-table">
+                    <thead>
+                      <tr>
+                        <th>对照 / 验收场景</th>
+                        <th>Before / 基线</th>
+                        <th>After / 实测结果</th>
+                        <th class="col-note">变化与边界说明</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="row-highlight">
+                        <td>JSON 串行热路径（3 轮中位数）</td>
+                        <td class="num">807,374 ns/op</td>
+                        <td class="num">446,846 ns/op</td>
+                        <td class="col-note">耗时 <span class="mono">−44.65%</span>，每轮新连接 <span class="mono">1,500 → 1</span></td>
+                      </tr>
+                      <tr>
+                        <td>5 分片 SSE 热路径（3 轮中位数）</td>
+                        <td class="num">1,483,290 ns/op</td>
+                        <td class="num">1,016,636 ns/op</td>
+                        <td class="col-note">耗时 <span class="mono">−31.46%</span>，内存分配 <span class="mono">−45.62%</span></td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td>100 并发同键冷启动防击穿</td>
+                        <td class="num">100 次回源</td>
+                        <td class="num">1 次回源</td>
+                        <td class="col-note">回源 <span class="mono">−99%</span>，墙钟耗时 <span class="mono">54.7 → 37.3 ms</span></td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td>PostgreSQL 16.16 写入 500 事件</td>
+                        <td class="num">230.0 events/s</td>
+                        <td class="num">6,813.1 events/s</td>
+                        <td class="col-note">含尾批排空提升 <span class="mono">29.62×</span>（同步 P99 8.35 ms / 异步入队 1 µs）</td>
+                      </tr>
+                      <tr>
+                        <td>M1–M5 混沌与全量竞态回归</td>
+                        <td>断流 / 强杀 / 余额竞态</td>
+                        <td>全部断言通过</td>
+                        <td class="col-note">1,000 流断连 0 残留；余额 100 并发 10 成功/90 拒；强杀接管结算 1 次；CI 全绿</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="scope-note">
+                  口径说明：数据测自 Windows amd64（Go 1.27.5）回环 MockLLM 与独立 Redis / PostgreSQL 16.16 容器，同步提交 P99 与异步入队 P99 确认点不同；两轮全量 <code>-race</code> 回归通过，观测包覆盖率 97.1%。详见 <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/performance-report.md" target="_blank" rel="noopener noreferrer">performance-report.md ↗</a> 与 <a href="https://github.com/zhuoliang348-hue/fluxgate/actions/runs/52323298088" target="_blank" rel="noopener noreferrer">GitHub Actions CI ↗</a>。
+                </p>
+              </div>
+
+              <div id="fluxgate-panel-files" class="tab-panel" role="tabpanel" aria-labelledby="fluxgate-tab-files" hidden>
+                <div class="file-list">
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/proxy/chat.go" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">internal/proxy/chat.go</span>
+                    <span class="file-desc">首帧重试边界、逐帧 SSE Flush、取消传播与 sync.Pool 事件缓冲</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/router/router.go" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">internal/router/router.go · circuitbreaker/breaker.go</span>
+                    <span class="file-desc">分组优先级、EWMA 平滑加权轮询、环形时间桶熔断与半开代次</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/cache/singleflight.go" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">internal/cache/singleflight.go · tiered.go</span>
+                    <span class="file-desc">取消隔离 SingleFlight、租户隔离 L1 LRU 与 Redis L2 缓存</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/ledger/postgres.go" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">internal/ledger/postgres.go · flusher.go</span>
+                    <span class="file-desc">两阶段预扣/结算锁序防死锁、宽整数计费与有界 SendBatch 批写</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/worker/runner.go" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">internal/worker/runner.go · queue/queue.go</span>
+                    <span class="file-desc">7 个 Redis Lua 队列原语、租约续期、双层 Fencing 与 Outbox 修复</span>
+                  </a>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/performance-report.md" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">docs/performance-report.md · observability/tracing.go</span>
+                    <span class="file-desc">A/B 性能实测、CPU 火焰图、Prometheus 指标与 W3C 链路追踪</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <!-- Project 3: Team RAG Platform -->
         <article id="project-rag" class="entry-card">
           <div class="entry-top">
             <div class="entry-title-group">
@@ -819,35 +1054,40 @@
             <thead>
               <tr>
                 <th>工程议题</th>
-                <th>DMS 驾驶员监测系统</th>
                 <th>电商智能售后协作台</th>
+                <th>FluxGate LLM 网关</th>
                 <th>团队知识库问答平台</th>
+                <th>DMS 驾驶员监测系统</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>过时数据语义</strong></td>
-                <td>旧视频帧、超时检测缓存（&gt;300ms）</td>
-                <td>旧订单版本、修订前已失效的客户确认</td>
+                <td>旧订单版本、修订前已失效确认</td>
+                <td>过期半开探测票、被接管的旧租约令牌</td>
                 <td>未发布/旧文档版本、撤权前旧权限快照</td>
+                <td>旧视频帧、超时检测缓存（&gt;300ms）</td>
               </tr>
               <tr>
                 <td><strong>权威事实来源</strong></td>
-                <td>有效观测时间段与 SQLite 落库事件</td>
-                <td>原单数据、确定性核算规则与本地/外部回执</td>
+                <td>原单数据、确定性核算与双端回执</td>
+                <td>PostgreSQL 预扣/结算账本与单调 Fencing</td>
                 <td>当前授权关系、已发布活跃版本指针</td>
+                <td>有效观测时间段与 SQLite 落库事件</td>
               </tr>
               <tr>
                 <td><strong>失败兜底边界</strong></td>
-                <td>推理报错置“未知”，绝不伪装成正常未检出</td>
                 <td>外部超时保留 <code>uncertain</code>，绝不伪称建单成功</td>
-                <td>返回前复核授权快照，发现变更时拒绝返回本轮检索结果</td>
+                <td>首帧后禁重试仅发错误帧；无用量全额退款</td>
+                <td>返回前复核授权快照，变更时拒绝返回本轮结果</td>
+                <td>推理报错置“未知”，绝不伪装成正常未检出</td>
               </tr>
               <tr>
                 <td><strong>幂等与并发</strong></td>
-                <td>有界队列丢旧帧 + 异步回放请求代际去重</td>
                 <td><code>run_id</code> 回执 + PG 唯一索引与订单锁防重</td>
+                <td>Lua 双桶 + 取消隔离 SingleFlight + 双层 Fencing</td>
                 <td><code>SKIP LOCKED</code> + 租约续期 + 发布前验归属</td>
+                <td>有界队列丢旧帧 + 异步回放请求代际去重</td>
               </tr>
             </tbody>
           </table>
@@ -918,12 +1158,12 @@
           <div class="skill-items">熟悉 LangGraph 编排、检查点与人工审批，Milvus 混合检索（BM25 + Dense + RRF）、Docling 结构化解析、鉴权 MCP 服务及故障注入/策略评测。</div>
         </div>
         <div class="skill-row">
-          <div class="skill-cat">Python 后端</div>
-          <div class="skill-items">熟悉 Python、FastAPI、Pydantic 与 SQLAlchemy，熟悉 PostgreSQL / SQLite 事务、行锁（<code>SKIP LOCKED</code>）、多级鉴权与持久化异步队列。</div>
+          <div class="skill-cat">Python / Go 后端</div>
+          <div class="skill-items">熟悉 Python（FastAPI、Pydantic、SQLAlchemy）与 Go（<code>net/http</code>、gRPC、并发与 <code>pprof</code> 剖析）；熟悉 PostgreSQL / SQLite 事务行锁（<code>SKIP LOCKED</code>）、Redis Lua 原子脚本、多级鉴权与持久化异步队列。</div>
         </div>
         <div class="skill-row">
-          <div class="skill-cat">视觉 / Web / 交付</div>
-          <div class="skill-items">具备 OpenCV、MediaPipe、YOLO 与 PySide6 实时检测应用经验；了解原生 JS / HTML / CSS 工作台与 SSE 断线补发；熟悉 Git、Docker Compose 部署与回归测试。</div>
+          <div class="skill-cat">网关、视觉与交付</div>
+          <div class="skill-items">具备 OpenAI 兼容流式网关（SSE、熔断器、EWMA 路由、SingleFlight）与 OpenTelemetry / Prometheus / Grafana 观测经验；具备 OpenCV / MediaPipe / YOLO / PySide6 实时检测应用经验；熟悉 Git、Docker Compose、GitHub Actions CI 与回归测试。</div>
         </div>
       </div>
     </section>
