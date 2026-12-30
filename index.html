@@ -118,11 +118,11 @@
           <div class="work-copy">
             <p class="work-category">个人项目 · Go / gRPC / Redis / PostgreSQL</p>
             <h3>FluxGate · LLM 网关与动态控制面</h3>
-            <p>接入 DeepSeek 与通义千问实测跨厂商故障转移，内置 Go 零依赖 Web 管理控制台。</p>
+            <p>接入 DeepSeek 与通义千问实测跨厂商故障转移，内置 Go 零依赖 Web 控制台、厂商余额监测与官网充值入口。</p>
             <p class="work-metric"><strong>29.62×</strong><span>PostgreSQL 16.16 500 条事件批写吞吐提升<br>真实跨厂商 Failover 686.7 ms · 0 差额对账</span></p>
             <div class="work-actions">
               <a class="case-link" href="#project-fluxgate" aria-label="查看案例：FluxGate LLM 网关与动态控制面">查看案例 <span aria-hidden="true">↓</span></a>
-              <a class="metric-source" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M6-acceptance.md" target="_blank" rel="noopener noreferrer">实测与验收记录 ↗</a>
+              <a class="metric-source" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M8-acceptance.md" target="_blank" rel="noopener noreferrer">实测与验收记录 ↗</a>
             </div>
           </div>
         </article>
@@ -390,9 +390,9 @@
             <div class="entry-right">
               <span class="entry-date">2026.12</span>
               <div class="repo-links-row">
-                <a class="repo-link repo-link-ci" href="https://github.com/zhuoliang348-hue/fluxgate/actions/runs/52533467073" target="_blank" rel="noopener noreferrer" title="查看最新 GitHub Actions 全绿 CI 运行记录（M1–M7）">
+                <a class="repo-link repo-link-ci" href="https://github.com/zhuoliang348-hue/fluxgate/actions/runs/52737145937" target="_blank" rel="noopener noreferrer" title="查看最新 GitHub Actions 全绿 CI 运行记录（M1–M8）">
                   <span class="ci-dot" aria-hidden="true"></span>
-                  <span>CI Passing · M1–M7 ↗</span>
+                  <span>CI Passing · M1–M8 ↗</span>
                 </a>
                 <a class="repo-link" href="https://github.com/zhuoliang348-hue/fluxgate" target="_blank" rel="noopener noreferrer">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
@@ -418,8 +418,8 @@
           <ul class="bullet-list">
             <li><strong>流式代理与双厂商实测</strong>：预读首条可解码 SSE 事件划定重试边界，提交后逐帧 Flush 并以 <code>sync.Pool</code> 复用缓冲，1,000 条并发流随机断连上游残余 <span class="mono">0</span>；环形时间桶熔断 + EWMA 路由使延迟反转前后快节点各承接 <span class="mono">47/50</span> 次请求，租户 L1/L2 与取消隔离 SingleFlight 使 100 并发回源 <span class="mono">100 → 1</span>（<span class="mono">−99%</span>）。完成 DeepSeek 与通义千问（DashScope）7 项真实端到端测试（含思考模式 <code>reasoning_content</code> 透传），主节点无效密钥时首包前跨厂商 Failover 至 <code>qwen-plus</code>（TTFT <span class="mono">686.7 ms</span>，0 差额对账）。</li>
             <li><strong>计费可靠性与批处理限流</strong>：Redis Lua 单次原子校验 RPM/TPM 双桶；gRPC 控制面 + PostgreSQL 行锁完成预扣、结算与退款（有界 <code>SendBatch</code> 将 500 事件吞吐从 <span class="mono">230</span> 提至 <span class="mono">6,813 events/s</span>、<span class="mono">29.62×</span>），并补齐预扣 TTL 过期回收 Reaper 与 SSE 断连按已发内容估算结算。批处理基于 Lua 原语实现租约续期、双层 Fencing、单租户 <span class="mono">5,000</span> 条未完成背压上限及独立 <code>batch:</code> / <code>upstream:</code> 限流与 <code>defer.lua</code> 无损退避重排（强杀 Worker 接管执行 2 次仅结算 1 次）。</li>
-            <li><strong>内嵌 Web 管理后台与原子热更</strong>：基于 Go <code>embed.FS</code> 内嵌零构建依赖控制台（<code>/admin/</code>），支持模型与上游配置（实时熔断/EWMA 观测与 <code>atomic.Pointer</code> 原子热更新，232 并发请求与 12 轮权重更新交错零异常）、<code>fg_</code> 密钥创建与吊销即时失效、租户余额及 <code>topup_id</code> 幂等充值（20 并发同编号仅入账 1 次），以及分模型/分小时 SVG 用量统计。</li>
-            <li><strong>生产安全配置与全链路观测</strong>：YAML 标量 <code>${ENV}</code> 展开与 <code>Config.Redacted()</code> 全量脱敏；控制面 gRPC 支持 TLS / 双向 mTLS 与 Bearer 鉴权；Webhook 支持防 DNS Rebinding 校验与 HMAC-SHA256 双向时间窗验签；独立指标端口鉴权与 64 KiB 请求头上限；集成 Prometheus、Grafana 9 面板、W3C OpenTelemetry 与回环 pprof，全量竞态回归 22 个受检包覆盖率 <span class="mono">87.5%–100%</span>，远端 PG16/Redis7 CI 全绿。</li>
+            <li><strong>内嵌 Web 管理后台与厂商余额监测</strong>：基于 Go <code>embed.FS</code> 内嵌零构建依赖控制台（<code>/admin/</code>），支持模型与上游配置（实时熔断/EWMA 观测与 <code>atomic.Pointer</code> 原子热更新，232 并发请求与 12 轮权重更新交错零异常）、<code>fg_</code> 密钥创建与吊销即时失效、租户余额及 <code>topup_id</code> 幂等充值（20 并发同编号仅入账 1 次），以及分模型/分上游/分小时 SVG 用量统计。新增零外部依赖的厂商余额探活（DeepSeek 余额接口 + 纯 Go 阿里云 ACS3-HMAC-SHA256 签名查询通义千问 BSS，实网均通过），支持 10 并发刷新 <code>singleflight</code> 合并、低余额预警及安全的<strong>厂商官网充值入口</strong>（区分网关内租户预算充值与厂商账户实付，仅放行 HTTP(S) 链接）。</li>
+            <li><strong>生产安全配置与全链路观测</strong>：YAML 标量 <code>${ENV}</code> 展开与 <code>Config.Redacted()</code> 全量脱敏；控制面 gRPC 支持 TLS / 双向 mTLS 与 Bearer 鉴权；Webhook 支持防 DNS Rebinding 校验与 HMAC-SHA256 双向时间窗验签；独立指标端口鉴权与 64 KiB 请求头上限；集成 Prometheus（含 5 项厂商余额与低余额告警 Gauge）、Grafana 9 面板、W3C OpenTelemetry 与回环 pprof，全量竞态回归 23 个核心包覆盖率 <span class="mono">87.7%–100%</span>，远端 PG16/Redis7 CI 全绿。</li>
           </ul>
 
           <details class="project-preview">
@@ -456,12 +456,12 @@
             <summary>
               <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
               <span>架构图与工程细节</span>
-              <span class="deep-dive-hint">数据面/控制面/管理台架构 · 双厂商实测与 M6/M7 验收 · 核心源码入口</span>
+              <span class="deep-dive-hint">数据面/控制面/管理台架构 · 实测与 M6–M8 验收 · 核心源码入口</span>
             </summary>
             <div class="drawer-body">
               <div class="tab-bar" role="tablist" aria-label="FluxGate 项目细节">
                 <button id="fluxgate-tab-arch" class="tab-btn active" type="button" role="tab" aria-controls="fluxgate-panel-arch" aria-selected="true">架构流程</button>
-                <button id="fluxgate-tab-eval" class="tab-btn" type="button" role="tab" aria-controls="fluxgate-panel-eval" aria-selected="false" tabindex="-1">性能、实测与 M6/M7 验收</button>
+                <button id="fluxgate-tab-eval" class="tab-btn" type="button" role="tab" aria-controls="fluxgate-panel-eval" aria-selected="false" tabindex="-1">性能、实测与 M6–M8 验收</button>
                 <button id="fluxgate-tab-files" class="tab-btn" type="button" role="tab" aria-controls="fluxgate-panel-files" aria-selected="false" tabindex="-1">源码导览</button>
               </div>
 
@@ -501,8 +501,8 @@
 
                     <rect x="262" y="122" width="226" height="64" rx="8" class="svg-box-accent"/>
                     <text x="375" y="146" text-anchor="middle" class="svg-title">内嵌 Web 控制台 (/admin)</text>
-                    <text x="375" y="162" text-anchor="middle" class="svg-sub">上游热更 · fg_ 密钥即时吊销</text>
-                    <text x="375" y="177" text-anchor="middle" class="svg-sub">幂等充值 · 分模型/小时统计</text>
+                    <text x="375" y="162" text-anchor="middle" class="svg-sub">上游热更 · 密钥 · 厂商余额/充值</text>
+                    <text x="375" y="177" text-anchor="middle" class="svg-sub">幂等充值 · 分模型/上游统计</text>
 
                     <rect x="512" y="122" width="238" height="64" rx="8" class="svg-box-safe"/>
                     <text x="631" y="146" text-anchor="middle" class="svg-title">Lua 队列 &amp; 限流 Worker</text>
@@ -523,7 +523,7 @@
                 <ul class="design-points">
                   <li><strong>首帧边界与断连结算</strong>预读首条可解码事件前失败可跨厂商重试（如 DeepSeek 401 切通义千问）；提交 200 后客户端中途断连按已成功 Flush 的内容估算结算（<code>usage_estimated=true</code>），首包前失败则全额退款。</li>
                   <li><strong>预扣过期回收与无损批处理限流</strong>Control 后台 Reaper 定期按预扣行 → 租户行锁序回收超时预扣；Worker 遇 <code>batch:</code> 或 <code>upstream:</code> 限流通过 <code>defer.lua</code> 无损延迟重排，不消耗重试次数也不产生多余预扣。</li>
-                  <li><strong>原子路由热更新与生产安全</strong>管理台修改上游后由 <code>atomic.Pointer</code> 发布新快照并保留未变节点的熔断与 EWMA 样本；密钥仅存 SHA-256 摘要，gRPC 支持 mTLS + Bearer，Webhook 具备防 DNS Rebinding 与 HMAC-SHA256 双向验签。</li>
+                  <li><strong>原子热更、余额探活与安全边界</strong>管理台修改上游后由 <code>atomic.Pointer</code> 发布新快照并保留熔断与 EWMA 样本；<code>billingprobe</code> 零新增依赖实现 DeepSeek / 阿里云 BSS 余额定时探活与低余额指标，官网充值链接仅放行 HTTP(S) 防脚本注入；gRPC 支持 mTLS + Bearer，Webhook 具备防 DNS Rebinding 与 HMAC-SHA256 验签。</li>
                 </ul>
               </div>
 
@@ -552,6 +552,12 @@
                         <td class="num">232 并发 0 异常</td>
                         <td class="col-note">新模型可用 <span class="mono">2.97 ms</span>；吊销下一次即 403；同 <code>topup_id</code> 20 并发仅入账 1 次</td>
                       </tr>
+                      <tr class="row-highlight">
+                        <td>厂商余额查询与充值入口（M8）</td>
+                        <td>DeepSeek + 阿里云 BSS 实网与并发刷新</td>
+                        <td class="num">10 并发 → 1 次探测</td>
+                        <td class="col-note">双厂商实网全通；快照读取 <span class="mono">~258 ns/op</span>；5 项低余额 Gauge 与安全官网充值跳转</td>
+                      </tr>
                       <tr>
                         <td>JSON / SSE 热路径 A/B（M5）</td>
                         <td class="num">807k / 1,483k ns/op</td>
@@ -567,14 +573,14 @@
                       <tr>
                         <td>全量竞态、混沌与 PG16/Redis7 CI</td>
                         <td>断流 / 强杀 / 过期回收 / 限流重排</td>
-                        <td class="num">22 包 87.5%–100%</td>
+                        <td class="num">23 包 87.7%–100%</td>
                         <td class="col-note">1,000 流断连 0 残留；强杀接管结算 1 次；无损限流 0 死信；远端 CI 全绿</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
                 <p class="scope-note">
-                  口径说明：双厂商实测经 <code>tests/live</code> 对真实 DeepSeek（<code>deepseek-flash</code>）与 DashScope（<code>qwen-plus</code>）发起付费调用并逐笔核对网关微美元结算；热路径与批写为本机回环 MockLLM + PostgreSQL 16.16 对照，不直接外推线上 QPS。详见 <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M6-acceptance.md" target="_blank" rel="noopener noreferrer">M6 验收 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M7-acceptance.md" target="_blank" rel="noopener noreferrer">M7 验收 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/performance-report.md" target="_blank" rel="noopener noreferrer">性能报告 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/actions/runs/52533467073" target="_blank" rel="noopener noreferrer">CI ↗</a>。
+                  口径说明：双厂商实测经 <code>tests/live</code> 对真实 DeepSeek（<code>deepseek-flash</code>）与 DashScope（<code>qwen-plus</code>）发起调用并核对网关微美元结算，另通过 <code>TestLiveDeepSeekBalance</code> / <code>TestLiveAliyunBSSBalance</code> 实网验证双厂商余额探活；热路径与批写为本机回环 MockLLM + PostgreSQL 16.16 对照，不直接外推线上 QPS。详见 <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M6-acceptance.md" target="_blank" rel="noopener noreferrer">M6 验收 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M7-acceptance.md" target="_blank" rel="noopener noreferrer">M7 验收 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/M8-acceptance.md" target="_blank" rel="noopener noreferrer">M8 验收 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/docs/performance-report.md" target="_blank" rel="noopener noreferrer">性能报告 ↗</a> · <a href="https://github.com/zhuoliang348-hue/fluxgate/actions/runs/52737145937" target="_blank" rel="noopener noreferrer">CI ↗</a>。
                 </p>
               </div>
 
@@ -586,23 +592,23 @@
                   </a>
                   <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/admin/admin.go" target="_blank" rel="noopener noreferrer">
                     <span class="file-path">internal/admin/admin.go · ui/app.js</span>
-                    <span class="file-desc">Go embed.FS 内嵌控制台与模型/密钥/幂等充值/用量统计 API</span>
+                    <span class="file-desc">Go embed.FS 内嵌控制台与模型/密钥/充值入口/分上游用量统计 API</span>
                   </a>
-                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/config/production.go" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">internal/config/production.go · control/security.go</span>
-                    <span class="file-desc">YAML 标量环境变量展开、全量脱敏、控制面 mTLS/Bearer 与 Webhook 验签</span>
+                  <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/billingprobe/monitor.go" target="_blank" rel="noopener noreferrer">
+                    <span class="file-path">internal/billingprobe/monitor.go · aliyun.go · deepseek.go</span>
+                    <span class="file-desc">DeepSeek 余额探活、纯 Go 阿里云 ACS3 签名查询、singleflight 与低余额监控</span>
                   </a>
                   <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/ledger/postgres.go" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">internal/ledger/postgres.go · flusher.go · stats.go</span>
-                    <span class="file-desc">两阶段预扣/结算与过期 Reaper、有界 SendBatch 批写及 SQL 多维聚合</span>
+                    <span class="file-path">internal/ledger/postgres.go · config/production.go</span>
+                    <span class="file-desc">两阶段预扣/结算与过期 Reaper、SendBatch 批写、脱敏与 mTLS/HMAC 安全配置</span>
                   </a>
                   <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/internal/worker/admission.go" target="_blank" rel="noopener noreferrer">
                     <span class="file-path">internal/worker/admission.go · queue/lua/defer.lua</span>
                     <span class="file-desc">批处理独立限流桶、单租户背压上限、无损退避重排与双层 Fencing</span>
                   </a>
                   <a class="file-item" href="https://github.com/zhuoliang348-hue/fluxgate/blob/main/tests/live/live_providers_test.go" target="_blank" rel="noopener noreferrer">
-                    <span class="file-path">tests/live/live_providers_test.go · docs/M6-acceptance.md</span>
-                    <span class="file-desc">DeepSeek 与通义千问 7 项端到端实测、跨厂商 Failover 与验收记录</span>
+                    <span class="file-path">tests/live/live_providers_test.go · docs/M8-acceptance.md</span>
+                    <span class="file-desc">DeepSeek 与通义千问端到端 Failover、实网余额查询与 M6–M8 验收记录</span>
                   </a>
                 </div>
               </div>
