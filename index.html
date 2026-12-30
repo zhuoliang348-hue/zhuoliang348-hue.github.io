@@ -432,10 +432,10 @@
                 <figcaption>内嵌控制台 · 用量统计（KPI、分小时 SVG 趋势图与分模型明细）</figcaption>
               </figure>
               <figure>
-                <a href="assets/demos/fluxgate-console-upstreams.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开 FluxGate 控制台模型与上游原图">
-                  <img src="assets/demos/fluxgate-console-upstreams.jpg" alt="FluxGate Go 内嵌管理控制台模型与上游页，显示上游拓扑版本、熔断状态 Closed 与 EWMA 延迟" width="1024" height="640" loading="lazy">
+                <a href="assets/demos/fluxgate-console-balances.jpg" target="_blank" rel="noopener noreferrer" aria-label="打开 FluxGate 控制台租户与厂商余额原图">
+                  <img src="assets/demos/fluxgate-console-balances.jpg" alt="FluxGate Go 内嵌管理控制台租户与余额页，展示 DeepSeek 与通义千问厂商余额、低余额预警、去官网充值入口及网关内部租户账户" width="1024" height="640" loading="lazy">
                 </a>
-                <figcaption>内嵌控制台 · 模型与上游（实时熔断状态、EWMA 延迟与原子热重载）</figcaption>
+                <figcaption>内嵌控制台 · 租户与余额（双厂商余额/低余额预警、官网充值入口与租户预算）</figcaption>
               </figure>
               <figure>
                 <a href="assets/demos/fluxgate-flame-before.svg" target="_blank" rel="noopener noreferrer" aria-label="打开优化前 CPU 火焰图">
@@ -450,7 +450,7 @@
                 <figcaption>优化后 CPU 火焰图 · 采样降至 3,300 ms（−49.8%，alloc_space −34.75%）</figcaption>
               </figure>
             </div>
-            <p class="preview-note">控制台截图采自 <code>cmd/allinone -admin-token</code> 本机运行实例（含真实密钥创建、幂等充值与缓存命中流量）；火焰图由本机回环 MockLLM + Go pprof 生成，详见仓库 <code>docs/M7-acceptance.md</code> 与 <code>docs/performance-report.md</code>。</p>
+            <p class="preview-note">控制台截图采自 <code>cmd/allinone -admin-token</code> 本机演示实例（用量页含模拟请求与缓存命中流量，余额页接入本地仿真厂商余额接口展示脱敏数据与低余额预警）；火焰图由本机回环 MockLLM + Go pprof 生成，详见仓库 <code>docs/M7-acceptance.md</code>、<code>docs/M8-acceptance.md</code> 与 <code>docs/performance-report.md</code>。</p>
           </details>
           <details class="deep-dive">
             <summary>
